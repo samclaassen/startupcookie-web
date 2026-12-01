@@ -51,6 +51,7 @@ StartupCookie runs product marketing and product-led growth (PLG) content, thoug
 ## About and proof
 - About Barbara Jovanovic and StartupCookie: https://startupcookie.com/about/ (markdown: https://startupcookie.com/about.md)
 - Press & appearances: https://startupcookie.com/press/ (markdown: https://startupcookie.com/press.md)
+- Speaking, workshops and courses: Barbara Jovanovic on running marketing with AI agents and Claude Code (talks, team workshops, podcast guest): https://startupcookie.com/speaking/ (markdown: https://startupcookie.com/speaking.md)
 - G2 reviews: https://www.g2.com/products/startupcookie/reviews
 
 ## Machine-readable
