@@ -1,0 +1,354 @@
+# Entities named in the answers, by kind. One per line: Canonical name = alias | alias
+# Aliases match as whole names, case-sensitive. A leading ~ makes an alias case-insensitive.
+# Only [agency] entries are counted as agencies. The other kinds are listed so that every
+# recurring name has a recorded decision.
+#
+# [agency]  a company or named person the answers present as a provider you can hire for
+#           AEO, GEO, SEO, content or growth work (agencies, consultancies, solo consultants)
+# [tool]    software: AI-visibility trackers, SEO suites, writing tools, marketplaces
+# [engine]  AI assistants and search engines
+# [client]  companies named as an agency's client or case study, and other non-marketing companies
+# [pub]     publications, directories, review sites, communities, investors, list sites that sell no services
+# [unsure]  seed entries still to be checked against the answers
+
+[agency]
+Omniscient Digital = Omniscient
+NoGood = ~NoGood
+First Page Sage = FirstPageSage
+Discovered Labs = DiscoveredLabs
+Optimist = YesOptimist | Yes Optimist
+Omnius = OMNIUS
+LoudFace = Loudface | Loud Face
+iPullRank = ~iPullRank
+Minuttia
+RevenueZen = ~RevenueZen | Revenue Zen
+Siege Media = Siege
+Single Grain
+Animalz
+Breaking B2B = BreakingB2B
+Graphite
+Obility
+Victorious
+Flow Agency
+AEO Engine
+Rock The Rankings = ~Rock The Rankings
+Growth Sprints = Brendan Hufford
+CSTMR
+DerivateX = Derivatex | Derivate X
+Embarque
+GrowPad = Growpad
+Mint Position = Mintposition | MintPosition
+Mint Studios = Mint Copywriting Studios | Mint Copywriting
+Quoleady
+Arobis AI = Arobis
+TripleDart = Triple Dart
+Scalerrs
+Go Fish Digital
+Growth Marketing Pro
+Infrasity
+Maximus Labs = MaximusLabs.ai | MaximusLabs | Maximus Labs AI | maximuslabs
+Skale
+The ABM Agency = ABM Agency
+Chilli Fruit = Chillifruit | Chilli Fruit Web Consulting
+Peppermint
+Digital Elevator
+Onely
+Draft.dev
+Epic Slope Partners = Epic Slope
+MADX Digital = MADX | MadX Digital | MadX
+Avenue Z = Avenuez
+Directive Consulting = Directive
+Kalungi
+Passionfruit
+Flying Cat Marketing = Flying Cat
+AUQ
+SourceRank AI = SourceRank | sourcerankai | SourceRankAI
+Growthner
+Sunny Side Up = SSU Studio | SSU
+Ten Speed
+SimpleTiger = Simple Tiger | Simpletiger
+Previsible
+JH SEO Agency = JH SEO
+SEOprofy = ~SEOprofy | ~SEO Profy
+Altus Marketing
+Percepture
+Veza Digital
+WebFX
+SEO Discovery
+Danish Lead Co = DanishLeadCo
+Concurate
+PipeRocket Digital = ~PipeRocket
+Growfusely
+House of Growth = Houses of Growth
+GTM 80/20 = GTM8020
+Grow and Convert = Grow & Convert
+GrowSERP
+UnFoldMart
+Jason Barnard
+Josh Blyskal
+Powered by Search
+Karpi Studio
+uSERP
+Petra Labs
+Singularity Digital
+Austin Heaton
+Growth Plays
+Ignite Visibility
+Searchbloom
+Velocity Partners
+Croton Content
+Stratabeat
+Diginfotech Solutions
+eSEOspace
+Orainti = Aleyda Solis | Aleyda Solís
+SERPdojo
+Nine Peaks Media
+Lil Big Things
+Crackle PR
+Exalt Growth
+The Rank Masters
+Nectiv = Chris Long
+5fourdigital
+RevvGrowth
+Boulder SEO Marketing
+The Starr Conspiracy
+Team 4
+VSSL Agency = VSSL
+LeadWalnut
+Botpresso
+Digital Silk
+Refine Labs
+NinjaPromo
+AWISEE
+Silverback Strategies
+WytLabs = ~WytLabs
+Konstruct Digital
+Bayleaf Digital = Bay Leaf Digital
+Underneath
+mvpGrow
+Position Digital
+Jumpstart GEO
+Zupo
+Brafton
+Algomizer
+Intero Digital
+DSS Media
+VML
+Lily Ray
+Eli Schwartz
+Kevin Indig
+Mike King
+Foundation Marketing = Foundation Inc. | Foundation Inc | Foundation
+Smart Rocket
+Momentence
+generative.qa
+SearchAxe
+Daydream
+Respona
+Magna
+Blend = BlendB2B | Blend B2B
+FORKOFF = ~FORKOFF
+Rankai
+Lureon
+Northquery
+Metaflow AI = Metaflow
+Scale Theory AI = Scale Theory | ScaleTheory
+Synscribe
+Drew Garrett
+LLM Recommend
+Organicreach
+Unified Platforms
+Catalyst
+RankingBite
+Verticality
+LaunchWave Consulting
+RankScience
+Ainora
+Ainfluence
+SERPsculpt
+AEO Labs = AeoLabs.ai | AEO Labs AI
+Qoulomb
+The AEO Collective
+growth.cx
+Sash Digital
+Growth Gorilla
+Pace Generative
+Mersel AI = Mersel.ai | Mersel
+Miraa
+Focus Digital
+Briskon
+Fortress
+Web Marlins
+BizLaunch.ai
+TFSF Ventures
+Sourcelift
+CROWN
+Pitch Pine Media
+Shila
+SaaStorm
+Cited (agency) = re:(?m)^\s*\d+\.\s*Cited\s*$ | re:Cited, SERPdojo
+
+[tool]
+Profound
+Ahrefs
+Semrush = SEMrush
+Peec AI = Peec
+Otterly = Otterly.ai | Otterly.AI | Otterly AI
+AthenaHQ = Athena HQ | Athena
+Scrunch = Scrunch AI
+Goodie
+Writesonic
+Clearscope
+Surfer
+Rankability
+SE Ranking
+Mangools
+Promptwatch
+Conductor
+Trakkr = Trakkr.ai
+BrandViz.AI = Brandviz.ai | BrandViz
+Gauge
+Evertune
+LLMrefs
+Knowatoa
+Superlines
+Gumshoe AI = Gumshoe
+Rankshift
+AirOps
+HubSpot
+SimilarWeb = Similarweb
+MarketMuse
+OGTool
+GetAutoseo
+Aiclicks = ~AIclicks
+GrowTal
+Uberall
+Sunbeam
+Atomic AGI
+Emberos
+Anagram
+Webflow
+Wellows
+SearchEye
+Averi AI
+FancyAI
+LightSite AI
+
+[engine]
+ChatGPT
+Perplexity = PerplexityBot
+Gemini
+Claude
+Google AI Overviews = AI Overviews
+Google AI Mode = AI Mode
+Google
+Bing
+Copilot
+Grok
+
+[client]
+Chime
+ANNA Money = Anna Money
+Hebbia
+Chattermill = Chattermill AI
+Gladia
+Granola
+Jasper
+Order.co
+Instantly
+Lendbuzz
+BlueVine = Bluevine
+Toku
+SoFi
+U.S. Bank = US Bank
+American Express
+Credit Sesame
+ClearBank
+Yapily
+NIUM
+Modulr
+Citibank
+Ramp
+Lithic
+Unit21
+Duckfund
+Meilisearch
+Incident.io
+Composio
+Rasa
+WaitWell
+GetVocal
+MoonPay
+VEED.IO
+Orderful
+TransUnion
+Prometeo
+LendingTree
+Credit Karma
+Nav
+Intuit
+Razorpay
+Payoneer
+PayU
+Skeps
+WorldFirst
+Myos
+Qrvey
+SteelSeries
+OnBoard
+Fintel Connect
+Keragon
+RB2B
+Nium
+deBridge
+Meridian
+
+[pub]
+Reddit
+G2
+Clutch
+GoodFirms
+Capterra
+Dealroom
+CB Insights
+Forbes
+Ad Age
+Adweek
+TechCrunch
+Search Engine Land
+Search Engine Journal
+Martech Zone = martech.zone
+PC Tech Magazine
+Fintech Marketing Hub = ~Fintech Marketing Hub | fintechmarketinghub
+fritz.ai = Fritz.ai
+Wikipedia
+Wikidata
+Crunchbase
+GitHub
+LinkedIn
+YouTube
+Medium
+Smart Insights
+American Banker
+Y Combinator
+Techstars
+Higoodie = HiGoodie
+Ascend.vc = Ascend
+Pearl Street Ventures
+Trustpilot
+DesignRush
+Thrive Agency = Thrive
+UGC Engine
+Marketing for LLMs
+Marketing Enigma
+Brandify
+Serpwatch = SERPwatch
+Stackmatix
+Strategi
+SAASY LINKS
+Bluelinks
+Growth-onomics
+Online Optimism
+Advanced Systemics
+The Business Rover
+Orbit Labs
