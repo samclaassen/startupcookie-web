@@ -29,24 +29,6 @@
 
   <!-- Fonts + Tailwind (matches index.html) -->
   <link href="https://fonts.googleapis.com/css2?family=Lustria&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            lustria: ['Lustria', 'serif'],
-            sans: ['ui-sans-serif', 'system-ui', 'sans-serif']
-          },
-          colors: {
-            'green-highlight': 'transparent',
-            'blue-link': '#4f69eb',
-            'border-gray': '#dcdcdc',
-          },
-        }
-      }
-    }
-  </script>
   <link rel="stylesheet" href="/styles.css">
 
   <style>
@@ -113,6 +95,8 @@
   }
 }
   </script>
+  <!-- Compiled Tailwind 3.4.17 (scripts/build-css.sh). Last in <head> so it keeps the cascade position the Play CDN had. -->
+  <link rel="stylesheet" href="/assets/tailwind.css">
 </head>
 <body class="font-lustria bg-white text-[rgba(0,0,0,0.8)] text-[18px] leading-[1.18] tracking-[-0.36px] overflow-x-hidden">
 
