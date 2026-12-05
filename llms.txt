@@ -28,6 +28,7 @@ StartupCookie runs product marketing and product-led growth (PLG) content, thoug
 
 ## Guides
 - AEO for B2B SaaS (2026 playbook): https://startupcookie.com/guides/aeo-for-b2b-saas/ (markdown: https://startupcookie.com/guides/aeo-for-b2b-saas.md)
+- AEO Agency Pricing in 2026 (published prices from 19 agencies, First Page Sage medians, minimum terms): https://startupcookie.com/guides/aeo-agency-pricing/ (markdown: https://startupcookie.com/guides/aeo-agency-pricing.md)
 - Product-Led Growth Content (2026 playbook): https://startupcookie.com/guides/product-led-growth-content/ (markdown: https://startupcookie.com/guides/product-led-growth-content.md)
 - Founder-Led Content for B2B SaaS: https://startupcookie.com/guides/founder-led-content/ (markdown: https://startupcookie.com/guides/founder-led-content.md)
 - Thought Leadership Marketing for B2B SaaS: https://startupcookie.com/guides/thought-leadership-marketing/ (markdown: https://startupcookie.com/guides/thought-leadership-marketing.md)
