@@ -60,6 +60,10 @@
     .article-body table { width: 100%; border-collapse: collapse; margin: 32px 0; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 16px; }
     .article-body th, .article-body td { border: 1px solid #DCDCDC; padding: 10px 14px; text-align: left; vertical-align: top; }
     .article-body th { background: transparent; font-weight: 600; }
+    .article-body .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .article-body .table-scroll table { font-size: 14px; line-height: 1.45; }
+    .article-body .table-scroll th, .article-body .table-scroll td { padding: 8px 10px; }
+    .article-body .table-scroll td a { word-break: normal; }
     .article-body figure { margin: 32px 0; }
     .article-body figure img { width: 100%; height: auto; border: 1px solid #DCDCDC; border-radius: 8px; display: block; }
     .article-body figure figcaption { font-size: 14px; color: rgba(0,0,0,0.5); margin-top: 8px; text-align: center; }
@@ -194,7 +198,7 @@
 
 <h2>Quick picks: the best AEO agency for your situation</h2>
 <p>Each row names the agencies on this list that fit a situation, based only on what the agency publishes about itself. Where no agency here verifiably fits a segment, we left the segment out.</p>
-<div style="overflow-x:auto">
+<div class="table-scroll">
 <table>
   <thead>
     <tr><th>Your situation</th><th>Agencies to look at</th><th>What their own sites say</th></tr>
@@ -220,7 +224,7 @@
 </div>
 
 <h2>Comparison at a glance</h2>
-<div style="overflow-x:auto">
+<div class="table-scroll">
 <table>
   <thead>
     <tr><th>Agency</th><th>AEO focus</th><th>Best for</th><th>Published pricing</th><th>Minimum term</th><th>Source</th></tr>
