@@ -1,0 +1,15 @@
+# Own website(s) of the agencies that make any engine's top 6. Name = domain | domain
+Omniscient Digital = omniscientdigital.com | beomniscient.com
+NoGood = nogood.io
+Discovered Labs = discoveredlabs.com
+First Page Sage = firstpagesage.com
+Optimist = yesoptimist.com
+Omnius = omnius.so
+LoudFace = loudface.co
+iPullRank = ipullrank.com
+RevenueZen = revenuezen.com
+Growth Sprints = growthsprints.co
+AEO Engine = aeoengine.ai
+Single Grain = singlegrain.com
+Victorious = victorious.com
+Previsible = previsible.io

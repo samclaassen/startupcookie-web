@@ -1,0 +1,2530 @@
+{
+ "window": {
+  "start": "2026-11-04",
+  "end": "2026-12-04",
+  "basis": "UTC date of each answer's createdAt"
+ },
+ "pulled": "2026-12-04T23:40Z (responses, 3 fanout questions); 2026-12-05T00:50Z (GEO fanouts)",
+ "answers": {
+  "total": 278,
+  "by_engine": {
+   "claude_code": 69,
+   "chatgpt": 71,
+   "google_aio": 68,
+   "claude_chat": 70
+  },
+  "by_engine_question": {
+   "claude_code": {
+    "b2b_saas": 19,
+    "ai_startups": 15,
+    "fintech": 15,
+    "geo_early_stage": 20
+   },
+   "chatgpt": {
+    "b2b_saas": 20,
+    "ai_startups": 15,
+    "fintech": 15,
+    "geo_early_stage": 21
+   },
+   "google_aio": {
+    "b2b_saas": 20,
+    "ai_startups": 14,
+    "fintech": 14,
+    "geo_early_stage": 20
+   },
+   "claude_chat": {
+    "b2b_saas": 20,
+    "ai_startups": 15,
+    "fintech": 15,
+    "geo_early_stage": 20
+   }
+  },
+  "by_question": {
+   "b2b_saas": 79,
+   "ai_startups": 59,
+   "fintech": 59,
+   "geo_early_stage": 81
+  },
+  "run_days": {
+   "claude_code": [
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "chatgpt": [
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "google_aio": [
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-18",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "claude_chat": [
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ]
+  },
+  "run_days_all": [
+   "2026-11-04",
+   "2026-11-05",
+   "2026-11-06",
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04"
+  ]
+ },
+ "agencies": {
+  "all": {
+   "answers": 278,
+   "answers_naming_any_agency": 245,
+   "distinct_agencies": 166,
+   "mean_agencies_per_answer": 5.7,
+   "top": [
+    {
+     "name": "Omniscient Digital",
+     "answers": 105,
+     "share": 37.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "NoGood",
+     "answers": 99,
+     "share": 35.6,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 80,
+     "share": 28.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 79,
+     "share": 28.4,
+     "credit_only_answers": 1
+    },
+    {
+     "name": "Optimist",
+     "answers": 75,
+     "share": 27.0,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Omnius",
+     "answers": 69,
+     "share": 24.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "LoudFace",
+     "answers": 58,
+     "share": 20.9,
+     "credit_only_answers": 2
+    },
+    {
+     "name": "iPullRank",
+     "answers": 54,
+     "share": 19.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Minuttia",
+     "answers": 47,
+     "share": 16.9,
+     "credit_only_answers": 2
+    },
+    {
+     "name": "RevenueZen",
+     "answers": 40,
+     "share": 14.4,
+     "credit_only_answers": 1
+    },
+    {
+     "name": "Siege Media",
+     "answers": 35,
+     "share": 12.6,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "GrowPad",
+     "answers": 29,
+     "share": 10.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Single Grain",
+     "answers": 27,
+     "share": 9.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Breaking B2B",
+     "answers": 26,
+     "share": 9.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Animalz",
+     "answers": 24,
+     "share": 8.6,
+     "credit_only_answers": 0
+    }
+   ],
+   "credit_only_mentions": 48
+  },
+  "claude_code": {
+   "answers": 69,
+   "answers_naming_any_agency": 69,
+   "distinct_agencies": 92,
+   "mean_agencies_per_answer": 9.1,
+   "top": [
+    {
+     "name": "NoGood",
+     "answers": 51,
+     "share": 73.9,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Optimist",
+     "answers": 46,
+     "share": 66.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "LoudFace",
+     "answers": 38,
+     "share": 55.1,
+     "credit_only_answers": 2
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 31,
+     "share": 44.9,
+     "credit_only_answers": 1
+    },
+    {
+     "name": "Omnius",
+     "answers": 31,
+     "share": 44.9,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 28,
+     "share": 40.6,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Minuttia",
+     "answers": 25,
+     "share": 36.2,
+     "credit_only_answers": 1
+    },
+    {
+     "name": "Omniscient Digital",
+     "answers": 23,
+     "share": 33.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Flow Agency",
+     "answers": 15,
+     "share": 21.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "iPullRank",
+     "answers": 15,
+     "share": 21.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Chilli Fruit",
+     "answers": 13,
+     "share": 18.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "DerivateX",
+     "answers": 13,
+     "share": 18.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Siege Media",
+     "answers": 13,
+     "share": 18.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Respona",
+     "answers": 12,
+     "share": 17.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Animalz",
+     "answers": 11,
+     "share": 15.9,
+     "credit_only_answers": 0
+    }
+   ],
+   "credit_only_mentions": 41
+  },
+  "chatgpt": {
+   "answers": 71,
+   "answers_naming_any_agency": 71,
+   "distinct_agencies": 60,
+   "mean_agencies_per_answer": 6.2,
+   "top": [
+    {
+     "name": "Omniscient Digital",
+     "answers": 45,
+     "share": 63.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 39,
+     "share": 54.9,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "NoGood",
+     "answers": 37,
+     "share": 52.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "iPullRank",
+     "answers": 28,
+     "share": 39.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "RevenueZen",
+     "answers": 27,
+     "share": 38.0,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Omnius",
+     "answers": 19,
+     "share": 26.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 18,
+     "share": 25.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Optimist",
+     "answers": 16,
+     "share": 22.5,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Siege Media",
+     "answers": 16,
+     "share": 22.5,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Minuttia",
+     "answers": 15,
+     "share": 21.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Breaking B2B",
+     "answers": 14,
+     "share": 19.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "GrowPad",
+     "answers": 13,
+     "share": 18.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "LoudFace",
+     "answers": 12,
+     "share": 16.9,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Rock The Rankings",
+     "answers": 11,
+     "share": 15.5,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Graphite",
+     "answers": 10,
+     "share": 14.1,
+     "credit_only_answers": 0
+    }
+   ],
+   "credit_only_mentions": 3
+  },
+  "google_aio": {
+   "answers": 68,
+   "answers_naming_any_agency": 63,
+   "distinct_agencies": 111,
+   "mean_agencies_per_answer": 5.5,
+   "top": [
+    {
+     "name": "Omniscient Digital",
+     "answers": 27,
+     "share": 39.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 22,
+     "share": 32.4,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Omnius",
+     "answers": 16,
+     "share": 23.5,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Growth Sprints",
+     "answers": 14,
+     "share": 20.6,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "AEO Engine",
+     "answers": 13,
+     "share": 19.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Optimist",
+     "answers": 13,
+     "share": 19.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "NoGood",
+     "answers": 11,
+     "share": 16.2,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 9,
+     "share": 13.2,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "GrowPad",
+     "answers": 9,
+     "share": 13.2,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Obility",
+     "answers": 9,
+     "share": 13.2,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "LoudFace",
+     "answers": 8,
+     "share": 11.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "AUQ",
+     "answers": 7,
+     "share": 10.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "DerivateX",
+     "answers": 7,
+     "share": 10.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Directive Consulting",
+     "answers": 7,
+     "share": 10.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Draft.dev",
+     "answers": 7,
+     "share": 10.3,
+     "credit_only_answers": 0
+    }
+   ],
+   "credit_only_mentions": 3
+  },
+  "claude_chat": {
+   "answers": 70,
+   "answers_naming_any_agency": 42,
+   "distinct_agencies": 41,
+   "mean_agencies_per_answer": 1.8,
+   "top": [
+    {
+     "name": "Single Grain",
+     "answers": 24,
+     "share": 34.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 12,
+     "share": 17.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Omniscient Digital",
+     "answers": 10,
+     "share": 14.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Victorious",
+     "answers": 7,
+     "share": 10.0,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Previsible",
+     "answers": 5,
+     "share": 7.1,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Animalz",
+     "answers": 4,
+     "share": 5.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Foundation Marketing",
+     "answers": 4,
+     "share": 5.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Go Fish Digital",
+     "answers": 4,
+     "share": 5.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Growth Sprints",
+     "answers": 4,
+     "share": 5.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "iPullRank",
+     "answers": 4,
+     "share": 5.7,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Concurate",
+     "answers": 3,
+     "share": 4.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Graphite",
+     "answers": 3,
+     "share": 4.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Omnius",
+     "answers": 3,
+     "share": 4.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Scalerrs",
+     "answers": 3,
+     "share": 4.3,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Bayleaf Digital",
+     "answers": 2,
+     "share": 2.9,
+     "credit_only_answers": 0
+    }
+   ],
+   "credit_only_mentions": 1
+  }
+ },
+ "agency_own_site_cited": {
+  "claude_code": [
+   {
+    "name": "NoGood",
+    "answers_naming": 51,
+    "also_cite_own_site": 2
+   },
+   {
+    "name": "Optimist",
+    "answers_naming": 46,
+    "also_cite_own_site": 18
+   },
+   {
+    "name": "LoudFace",
+    "answers_naming": 38,
+    "also_cite_own_site": 36
+   },
+   {
+    "name": "Discovered Labs",
+    "answers_naming": 31,
+    "also_cite_own_site": 19
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 31,
+    "also_cite_own_site": 13
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 28,
+    "also_cite_own_site": 15
+   }
+  ],
+  "chatgpt": [
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 45,
+    "also_cite_own_site": 41
+   },
+   {
+    "name": "Discovered Labs",
+    "answers_naming": 39,
+    "also_cite_own_site": 37
+   },
+   {
+    "name": "NoGood",
+    "answers_naming": 37,
+    "also_cite_own_site": 29
+   },
+   {
+    "name": "iPullRank",
+    "answers_naming": 28,
+    "also_cite_own_site": 21
+   },
+   {
+    "name": "RevenueZen",
+    "answers_naming": 27,
+    "also_cite_own_site": 24
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 19,
+    "also_cite_own_site": 16
+   }
+  ],
+  "google_aio": [
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 27,
+    "also_cite_own_site": 2
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 22,
+    "also_cite_own_site": 5
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 16,
+    "also_cite_own_site": 1
+   },
+   {
+    "name": "Growth Sprints",
+    "answers_naming": 14,
+    "also_cite_own_site": 14
+   },
+   {
+    "name": "AEO Engine",
+    "answers_naming": 13,
+    "also_cite_own_site": 13
+   },
+   {
+    "name": "Optimist",
+    "answers_naming": 13,
+    "also_cite_own_site": 9
+   }
+  ],
+  "claude_chat": [
+   {
+    "name": "Single Grain",
+    "answers_naming": 24,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 12,
+    "also_cite_own_site": 7
+   },
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 10,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "Victorious",
+    "answers_naming": 7,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "Previsible",
+    "answers_naming": 5,
+    "also_cite_own_site": 0
+   }
+  ]
+ },
+ "agencies_by_question": {
+  "b2b_saas": {
+   "answers": 79,
+   "top": [
+    {
+     "name": "Omniscient Digital",
+     "answers": 56,
+     "share": 70.9
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 44,
+     "share": 55.7
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 25,
+     "share": 31.6
+    },
+    {
+     "name": "Minuttia",
+     "answers": 22,
+     "share": 27.8
+    },
+    {
+     "name": "RevenueZen",
+     "answers": 19,
+     "share": 24.1
+    }
+   ]
+  },
+  "ai_startups": {
+   "answers": 59,
+   "top": [
+    {
+     "name": "Discovered Labs",
+     "answers": 30,
+     "share": 50.8
+    },
+    {
+     "name": "Omniscient Digital",
+     "answers": 29,
+     "share": 49.2
+    },
+    {
+     "name": "NoGood",
+     "answers": 26,
+     "share": 44.1
+    },
+    {
+     "name": "iPullRank",
+     "answers": 23,
+     "share": 39.0
+    },
+    {
+     "name": "Optimist",
+     "answers": 19,
+     "share": 32.2
+    }
+   ]
+  },
+  "fintech": {
+   "answers": 59,
+   "top": [
+    {
+     "name": "NoGood",
+     "answers": 32,
+     "share": 54.2
+    },
+    {
+     "name": "Omnius",
+     "answers": 29,
+     "share": 49.2
+    },
+    {
+     "name": "Optimist",
+     "answers": 28,
+     "share": 47.5
+    },
+    {
+     "name": "LoudFace",
+     "answers": 27,
+     "share": 45.8
+    },
+    {
+     "name": "CSTMR",
+     "answers": 23,
+     "share": 39.0
+    }
+   ]
+  },
+  "geo_early_stage": {
+   "answers": 81,
+   "top": [
+    {
+     "name": "NoGood",
+     "answers": 26,
+     "share": 32.1
+    },
+    {
+     "name": "Omnius",
+     "answers": 23,
+     "share": 28.4
+    },
+    {
+     "name": "Omniscient Digital",
+     "answers": 19,
+     "share": 23.5
+    },
+    {
+     "name": "RevenueZen",
+     "answers": 19,
+     "share": 23.5
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 18,
+     "share": 22.2
+    }
+   ]
+  }
+ },
+ "citations": {
+  "all": {
+   "answers": 278,
+   "answers_with_citations": 224,
+   "citations": 2912,
+   "mean_citations_per_citing_answer": 13.0,
+   "distinct_pages": 749,
+   "distinct_domains": 396,
+   "top_pages": [
+    {
+     "url": "orchly.ai/blog/best-aeo-agencies",
+     "title": "12 Best AEO Agencies (Nov 2026): Pricing, Results, Reviews",
+     "answers": 48
+    },
+    {
+     "url": "yesoptimist.com/best-aeo-agencies",
+     "title": "The Best AEO Agencies for Growing AI Visibility & Revenue (2026) | Optimist",
+     "answers": 45
+    },
+    {
+     "url": "makesuccessonline.com/best/aeo-agencies/startups",
+     "title": "Top 14 AEO Agencies for Startups (2026): Compared & Ranked",
+     "answers": 41
+    },
+    {
+     "url": "loudface.co/blog/best-aeo-agency-fintech-companies-2026",
+     "title": "Best AEO Agencies for Fintech Companies (2026) | LoudFace",
+     "answers": 37
+    },
+    {
+     "url": "discoveredlabs.com",
+     "title": "Discovered Labs | AEO/GEO Agency for B2B Companies",
+     "answers": 36
+    },
+    {
+     "url": "discoveredlabs.com/blog/6-best-aeo-agencies-for-b2b-saas-companies-2026-ranked",
+     "title": "9 Best AEO Agencies For B2B SaaS Companies (2026 ...",
+     "answers": 35
+    },
+    {
+     "url": "marketercoffee.com/ranking/best-aeo-agencies",
+     "title": "Best AEO Agencies in 2026: Answer Engine Optimization",
+     "answers": 35
+    },
+    {
+     "url": "scalerrs.co/blog/best-aeo-agency",
+     "title": "7 Best Answer Engine Optimization (AEO) Agencies in 2026",
+     "answers": 35
+    },
+    {
+     "url": "breakingb2b.com/blog/best-aeo-agency",
+     "title": "Best AEO Agency: 10 Top Picks for 2026 (Compared)",
+     "answers": 34
+    },
+    {
+     "url": "leadwalnut.com/blog/best-aeo-agencies-for-b2b-saas",
+     "title": "10 Best AEO Agencies for B2B SaaS (2026): Compared & Scored",
+     "answers": 32
+    },
+    {
+     "url": "ssustudio.com/blog/best-aeo-agencies-for-startups",
+     "title": "Best AEO Agencies for B2B SaaS and AI Startups (2026)",
+     "answers": 31
+    },
+    {
+     "url": "nogood.io",
+     "title": "NoGood™: Growth Marketing Agency",
+     "answers": 29
+    },
+    {
+     "url": "blendb2b.com/resources/best-aeo-agencies-for-saas-companies",
+     "title": "The 7 best AEO agencies for SaaS companies in 2026",
+     "answers": 26
+    },
+    {
+     "url": "fintechmarketinghub.com/post/best-aeo-geo-agencies-fintech",
+     "title": "10 best AEO and GEO agencies for fintech in 2026/2027",
+     "answers": 26
+    },
+    {
+     "url": "minuttia.com/best-geo-agencies",
+     "title": "10 Best Generative Engine Optimization (GEO) Agencies ...",
+     "answers": 26
+    }
+   ],
+   "top_domains": [
+    {
+     "domain": "loudface.co",
+     "class": "agency",
+     "answers": 88
+    },
+    {
+     "domain": "yesoptimist.com",
+     "class": "agency",
+     "answers": 63
+    },
+    {
+     "domain": "discoveredlabs.com",
+     "class": "agency",
+     "answers": 61
+    },
+    {
+     "domain": "scalerrs.co",
+     "class": "agency",
+     "answers": 59
+    },
+    {
+     "domain": "firstpagesage.com",
+     "class": "agency",
+     "answers": 58
+    },
+    {
+     "domain": "reddit.com",
+     "class": "platform",
+     "answers": 51
+    },
+    {
+     "domain": "orchly.ai",
+     "class": "tool",
+     "answers": 48
+    },
+    {
+     "domain": "makesuccessonline.com",
+     "class": "directory",
+     "answers": 44
+    },
+    {
+     "domain": "youtube.com",
+     "class": "platform",
+     "answers": 40
+    },
+    {
+     "domain": "minuttia.com",
+     "class": "agency",
+     "answers": 39
+    },
+    {
+     "domain": "breakingb2b.com",
+     "class": "agency",
+     "answers": 37
+    },
+    {
+     "domain": "omnius.so",
+     "class": "agency",
+     "answers": 37
+    },
+    {
+     "domain": "marketercoffee.com",
+     "class": "agency",
+     "answers": 35
+    },
+    {
+     "domain": "nogood.io",
+     "class": "agency",
+     "answers": 33
+    },
+    {
+     "domain": "revenuezen.com",
+     "class": "agency",
+     "answers": 33
+    }
+   ],
+   "source_types": [
+    {
+     "type": "agency_list",
+     "label": "Agency-written list",
+     "citations": 1458,
+     "share_of_citations": 50.1,
+     "distinct_pages": 332,
+     "answers_citing": 215,
+     "share_of_citing_answers": 96.0
+    },
+    {
+     "type": "independent_list",
+     "label": "List or directory not written by an agency",
+     "citations": 626,
+     "share_of_citations": 21.5,
+     "distinct_pages": 136,
+     "answers_citing": 180,
+     "share_of_citing_answers": 80.4
+    },
+    {
+     "type": "agency_site",
+     "label": "Agency's own site (other pages)",
+     "citations": 591,
+     "share_of_citations": 20.3,
+     "distinct_pages": 192,
+     "answers_citing": 137,
+     "share_of_citing_answers": 61.2
+    },
+    {
+     "type": "reddit",
+     "label": "Reddit",
+     "citations": 54,
+     "share_of_citations": 1.9,
+     "distinct_pages": 13,
+     "answers_citing": 51,
+     "share_of_citing_answers": 22.8
+    },
+    {
+     "type": "youtube",
+     "label": "YouTube",
+     "citations": 63,
+     "share_of_citations": 2.2,
+     "distinct_pages": 13,
+     "answers_citing": 40,
+     "share_of_citing_answers": 17.9
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn",
+     "citations": 35,
+     "share_of_citations": 1.2,
+     "distinct_pages": 18,
+     "answers_citing": 28,
+     "share_of_citing_answers": 12.5
+    },
+    {
+     "type": "media",
+     "label": "News and media (other pages)",
+     "citations": 10,
+     "share_of_citations": 0.3,
+     "distinct_pages": 6,
+     "answers_citing": 10,
+     "share_of_citing_answers": 4.5
+    },
+    {
+     "type": "other",
+     "label": "Other (software vendors' other pages, reference sites, unrelated)",
+     "citations": 75,
+     "share_of_citations": 2.6,
+     "distinct_pages": 39,
+     "answers_citing": 49,
+     "share_of_citing_answers": 21.9
+    }
+   ]
+  },
+  "claude_code": {
+   "answers": 69,
+   "answers_with_citations": 69,
+   "citations": 551,
+   "mean_citations_per_citing_answer": 8.0,
+   "distinct_pages": 133,
+   "distinct_domains": 103,
+   "top_pages": [
+    {
+     "url": "yesoptimist.com/best-aeo-agencies",
+     "title": "The Best AEO Agencies for Growing AI Visibility & Revenue (2026) | Optimist",
+     "answers": 22
+    },
+    {
+     "url": "discoveredlabs.com/blog/6-best-aeo-agencies-for-b2b-saas-companies-2026-ranked",
+     "title": "9 Best AEO Agencies For B2B SaaS Companies (2026 ...",
+     "answers": 19
+    },
+    {
+     "url": "martech.zone/best-aeo-agencies-b2b-saas",
+     "title": "Best AEO Agencies For B2B SaaS In 2026 (Martech Zone)",
+     "answers": 18
+    },
+    {
+     "url": "minuttia.com/best-geo-agencies",
+     "title": "10 Best Generative Engine Optimization (GEO) Agencies ...",
+     "answers": 18
+    },
+    {
+     "url": "goodfirms.co/generative-engine-optimization/startups",
+     "title": "Top Generative Engine Optimization Companies for Startups",
+     "answers": 16
+    },
+    {
+     "url": "loudface.co/blog/best-aeo-agency-fintech-companies-2026",
+     "title": "Best AEO Agencies for Fintech Companies (2026) | LoudFace",
+     "answers": 15
+    },
+    {
+     "url": "loudface.co/blog/best-seo-aeo-agencies-ai-startups-2026",
+     "title": "Best SEO and AEO agencies for AI startups (2026)",
+     "answers": 15
+    },
+    {
+     "url": "ssustudio.com/blog/best-aeo-agencies-for-startups",
+     "title": "Best AEO Agencies for B2B SaaS and AI Startups (2026)",
+     "answers": 14
+    },
+    {
+     "url": "fintechmarketinghub.com/post/best-aeo-geo-agencies-fintech",
+     "title": "10 best AEO and GEO agencies for fintech in 2026/2027",
+     "answers": 13
+    },
+    {
+     "url": "blendb2b.com/resources/best-aeo-agencies-for-saas-companies",
+     "title": "The 7 best AEO agencies for SaaS companies in 2026",
+     "answers": 12
+    },
+    {
+     "url": "danishleadco.io/blog/aeo-agencies-for-fintech",
+     "title": "AEO Agencies for Fintech: The 7 Best in 2026 (Danish Lead Co)",
+     "answers": 11
+    },
+    {
+     "url": "higoodie.com/blog/aeo-agencies",
+     "title": "How to Find an AEO Agency: Our Top 11 Picks for 2026 | Goodie",
+     "answers": 11
+    },
+    {
+     "url": "loudface.co/blog/best-aeo-agencies-b2b-saas-2026",
+     "title": "Best AEO & GEO Agencies for B2B SaaS in 2026 (Ranked)",
+     "answers": 11
+    },
+    {
+     "url": "seoprofy.com/blog/generative-engine-optimization-agencies",
+     "title": "Top 10 Generative Engine Optimization (GEO) Agencies ...",
+     "answers": 11
+    },
+    {
+     "url": "wellows.com/blog/generative-engine-optimization-agencies",
+     "title": "15+ Best Generative Engine Optimization Agencies (2026) – Top GEO Companies for AI Visibility",
+     "answers": 11
+    }
+   ],
+   "top_domains": [
+    {
+     "domain": "loudface.co",
+     "class": "agency",
+     "answers": 41
+    },
+    {
+     "domain": "yesoptimist.com",
+     "class": "agency",
+     "answers": 25
+    },
+    {
+     "domain": "discoveredlabs.com",
+     "class": "agency",
+     "answers": 20
+    },
+    {
+     "domain": "minuttia.com",
+     "class": "agency",
+     "answers": 20
+    },
+    {
+     "domain": "firstpagesage.com",
+     "class": "agency",
+     "answers": 18
+    },
+    {
+     "domain": "martech.zone",
+     "class": "media",
+     "answers": 18
+    },
+    {
+     "domain": "goodfirms.co",
+     "class": "directory",
+     "answers": 16
+    },
+    {
+     "domain": "seodiscovery.com",
+     "class": "agency",
+     "answers": 14
+    },
+    {
+     "domain": "ssustudio.com",
+     "class": "agency",
+     "answers": 14
+    },
+    {
+     "domain": "danishleadco.io",
+     "class": "agency",
+     "answers": 13
+    },
+    {
+     "domain": "fintechmarketinghub.com",
+     "class": "media",
+     "answers": 13
+    },
+    {
+     "domain": "omnius.so",
+     "class": "agency",
+     "answers": 13
+    },
+    {
+     "domain": "blendb2b.com",
+     "class": "agency",
+     "answers": 12
+    },
+    {
+     "domain": "higoodie.com",
+     "class": "tool",
+     "answers": 11
+    },
+    {
+     "domain": "quoleady.com",
+     "class": "agency",
+     "answers": 11
+    }
+   ],
+   "source_types": [
+    {
+     "type": "agency_list",
+     "label": "Agency-written list",
+     "citations": 387,
+     "share_of_citations": 70.2,
+     "distinct_pages": 85,
+     "answers_citing": 69,
+     "share_of_citing_answers": 100.0
+    },
+    {
+     "type": "independent_list",
+     "label": "List or directory not written by an agency",
+     "citations": 116,
+     "share_of_citations": 21.1,
+     "distinct_pages": 28,
+     "answers_citing": 61,
+     "share_of_citing_answers": 88.4
+    },
+    {
+     "type": "agency_site",
+     "label": "Agency's own site (other pages)",
+     "citations": 37,
+     "share_of_citations": 6.7,
+     "distinct_pages": 14,
+     "answers_citing": 28,
+     "share_of_citing_answers": 40.6
+    },
+    {
+     "type": "reddit",
+     "label": "Reddit",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "youtube",
+     "label": "YouTube",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "media",
+     "label": "News and media (other pages)",
+     "citations": 1,
+     "share_of_citations": 0.2,
+     "distinct_pages": 1,
+     "answers_citing": 1,
+     "share_of_citing_answers": 1.4
+    },
+    {
+     "type": "other",
+     "label": "Other (software vendors' other pages, reference sites, unrelated)",
+     "citations": 10,
+     "share_of_citations": 1.8,
+     "distinct_pages": 5,
+     "answers_citing": 10,
+     "share_of_citing_answers": 14.5
+    }
+   ]
+  },
+  "chatgpt": {
+   "answers": 71,
+   "answers_with_citations": 71,
+   "citations": 1751,
+   "mean_citations_per_citing_answer": 24.7,
+   "distinct_pages": 470,
+   "distinct_domains": 250,
+   "top_pages": [
+    {
+     "url": "orchly.ai/blog/best-aeo-agencies",
+     "title": "12 Best AEO Agencies (Nov 2026): Pricing, Results, Reviews",
+     "answers": 48
+    },
+    {
+     "url": "makesuccessonline.com/best/aeo-agencies/startups",
+     "title": "Top 14 AEO Agencies for Startups (2026): Compared & Ranked",
+     "answers": 41
+    },
+    {
+     "url": "discoveredlabs.com",
+     "title": "Discovered Labs | AEO/GEO Agency for B2B Companies",
+     "answers": 36
+    },
+    {
+     "url": "marketercoffee.com/ranking/best-aeo-agencies",
+     "title": "Best AEO Agencies in 2026: Answer Engine Optimization",
+     "answers": 35
+    },
+    {
+     "url": "scalerrs.co/blog/best-aeo-agency",
+     "title": "7 Best Answer Engine Optimization (AEO) Agencies in 2026",
+     "answers": 35
+    },
+    {
+     "url": "nogood.io",
+     "title": "NoGood™: Growth Marketing Agency",
+     "answers": 29
+    },
+    {
+     "url": "breakingb2b.com/blog/best-aeo-agency",
+     "title": "Best AEO Agency: 10 Top Picks for 2026 (Compared)",
+     "answers": 26
+    },
+    {
+     "url": "leadwalnut.com/blog/best-aeo-agencies-for-b2b-saas",
+     "title": "10 Best AEO Agencies for B2B SaaS (2026): Compared & Scored",
+     "answers": 26
+    },
+    {
+     "url": "omniscientdigital.com",
+     "title": "Omniscient Digital",
+     "answers": 26
+    },
+    {
+     "url": "dupple.com/learn/best-geo-and-aeo-agencies",
+     "title": "Best GEO and AEO Agencies (2026): 10 Compared",
+     "answers": 23
+    },
+    {
+     "url": "revenuezen.com",
+     "title": "RevenueZen: GEO Focused B2B SEO Agency for Pipeline Growth",
+     "answers": 23
+    },
+    {
+     "url": "yesoptimist.com/best-aeo-agencies",
+     "title": "The Best AEO Agencies for Growing AI Visibility & Revenue (2026) | Optimist",
+     "answers": 23
+    },
+    {
+     "url": "loudface.co/blog/best-aeo-agencies",
+     "title": "Best GEO, AEO & AI Search Agencies 2026",
+     "answers": 22
+    },
+    {
+     "url": "ipullrank.com",
+     "title": "Pioneering Enterprise and Mid-Market AI Search Agency",
+     "answers": 21
+    },
+    {
+     "url": "trellner.com/best/aeo-agencies",
+     "title": "Best Answer Engine Optimization (AEO) Agencies in 2026 | Trellner",
+     "answers": 21
+    }
+   ],
+   "top_domains": [
+    {
+     "domain": "orchly.ai",
+     "class": "tool",
+     "answers": 48
+    },
+    {
+     "domain": "makesuccessonline.com",
+     "class": "directory",
+     "answers": 44
+    },
+    {
+     "domain": "scalerrs.co",
+     "class": "agency",
+     "answers": 39
+    },
+    {
+     "domain": "discoveredlabs.com",
+     "class": "agency",
+     "answers": 38
+    },
+    {
+     "domain": "loudface.co",
+     "class": "agency",
+     "answers": 38
+    },
+    {
+     "domain": "marketercoffee.com",
+     "class": "agency",
+     "answers": 35
+    },
+    {
+     "domain": "nogood.io",
+     "class": "agency",
+     "answers": 30
+    },
+    {
+     "domain": "trellner.com",
+     "class": "media",
+     "answers": 30
+    },
+    {
+     "domain": "breakingb2b.com",
+     "class": "agency",
+     "answers": 28
+    },
+    {
+     "domain": "firstpagesage.com",
+     "class": "agency",
+     "answers": 27
+    },
+    {
+     "domain": "yesoptimist.com",
+     "class": "agency",
+     "answers": 27
+    },
+    {
+     "domain": "leadwalnut.com",
+     "class": "agency",
+     "answers": 26
+    },
+    {
+     "domain": "omniscientdigital.com",
+     "class": "agency",
+     "answers": 26
+    },
+    {
+     "domain": "revenuezen.com",
+     "class": "agency",
+     "answers": 24
+    },
+    {
+     "domain": "dupple.com",
+     "class": "media",
+     "answers": 23
+    }
+   ],
+   "source_types": [
+    {
+     "type": "agency_list",
+     "label": "Agency-written list",
+     "citations": 816,
+     "share_of_citations": 46.6,
+     "distinct_pages": 211,
+     "answers_citing": 71,
+     "share_of_citing_answers": 100.0
+    },
+    {
+     "type": "independent_list",
+     "label": "List or directory not written by an agency",
+     "citations": 429,
+     "share_of_citations": 24.5,
+     "distinct_pages": 88,
+     "answers_citing": 71,
+     "share_of_citing_answers": 100.0
+    },
+    {
+     "type": "agency_site",
+     "label": "Agency's own site (other pages)",
+     "citations": 475,
+     "share_of_citations": 27.1,
+     "distinct_pages": 150,
+     "answers_citing": 66,
+     "share_of_citing_answers": 93.0
+    },
+    {
+     "type": "reddit",
+     "label": "Reddit",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "youtube",
+     "label": "YouTube",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn",
+     "citations": 2,
+     "share_of_citations": 0.1,
+     "distinct_pages": 2,
+     "answers_citing": 2,
+     "share_of_citing_answers": 2.8
+    },
+    {
+     "type": "media",
+     "label": "News and media (other pages)",
+     "citations": 1,
+     "share_of_citations": 0.1,
+     "distinct_pages": 1,
+     "answers_citing": 1,
+     "share_of_citing_answers": 1.4
+    },
+    {
+     "type": "other",
+     "label": "Other (software vendors' other pages, reference sites, unrelated)",
+     "citations": 28,
+     "share_of_citations": 1.6,
+     "distinct_pages": 18,
+     "answers_citing": 20,
+     "share_of_citing_answers": 28.2
+    }
+   ]
+  },
+  "google_aio": {
+   "answers": 68,
+   "answers_with_citations": 68,
+   "citations": 507,
+   "mean_citations_per_citing_answer": 7.5,
+   "distinct_pages": 199,
+   "distinct_domains": 133,
+   "top_pages": [
+    {
+     "url": "youtube.com/watch?v=z4RDYhNrtSk",
+     "title": "How to find the best aeo/geo agency for your saas startup",
+     "answers": 24
+    },
+    {
+     "url": "growthsprints.co/best-saas-aeo-consultants",
+     "title": "Best SaaS AEO Consultants (Q4 2026 Update + How To ...",
+     "answers": 14
+    },
+    {
+     "url": "reddit.com/r/SaaS/comments/1scwc2o/who_is_the_best_answer_engine_optimization_aeo",
+     "title": "Who is the best Answer Engine Optimization (AEO) Agency ...",
+     "answers": 14
+    },
+    {
+     "url": "youtube.com/shorts/u0rBF2w93ig",
+     "title": "How to find the best aeo/geo agency for your saas startup",
+     "answers": 14
+    },
+    {
+     "url": "semrush.com/blog/generative-engine-optimization",
+     "title": "Generative Engine Optimization (GEO): A Practical Guide",
+     "answers": 12
+    },
+    {
+     "url": "dealroom.co/resources/generative-engine-optimization-startups",
+     "title": "Generative engine optimization startups: funding and exits ...",
+     "answers": 11
+    },
+    {
+     "url": "reddit.com/r/SaaS/comments/1s9xrwu/best_geo_aeo_agencies_for_saas_on_the_market_your",
+     "title": "Best GEO (AEO) agencies for SaaS on the market - Reddit",
+     "answers": 10
+    },
+    {
+     "url": "aeoengine.ai/industries/saas-seo",
+     "title": "Best AEO Experts for Enterprise SaaS (Not an Agency)",
+     "answers": 9
+    },
+    {
+     "url": "loudface.co/blog/best-aeo-agency-fintech-companies-2026",
+     "title": "Best AEO Agencies for Fintech Companies (2026) | LoudFace",
+     "answers": 9
+    },
+    {
+     "url": "yesoptimist.com/fintech-seo-agency",
+     "title": "The Fintech SEO Agency that Speaks ROI - Optimist",
+     "answers": 9
+    },
+    {
+     "url": "abmagency.com/2026-top-b2b-aeo-and-geo-agencies-for-fintech-organizations",
+     "title": "Top B2B AEO and GEO Agencies for FinTech",
+     "answers": 8
+    },
+    {
+     "url": "aeoengine.ai",
+     "title": "The AI SEO Agency That Wins Brands AI Citations | AEO Engine",
+     "answers": 8
+    },
+    {
+     "url": "geotoolbox.ai/blog/best-generative-engine-optimization-tools",
+     "title": "Best Generative Engine Optimization (GEO) Tools in 2026 - GEO Toolbox",
+     "answers": 8
+    },
+    {
+     "url": "obilityb2b.com/blog/best-aeo-agencies-b2b-saas-tech",
+     "title": "Best 11 AEO Agencies for B2B SaaS and Tech for 2027 - Obility",
+     "answers": 8
+    },
+    {
+     "url": "scalerrs.co/blog/best-aeo-agencies-for-fintech",
+     "title": "7 Best AEO Agencies for Fintech That Drive Pipeline (2026)",
+     "answers": 8
+    }
+   ],
+   "top_domains": [
+    {
+     "domain": "reddit.com",
+     "class": "platform",
+     "answers": 45
+    },
+    {
+     "domain": "youtube.com",
+     "class": "platform",
+     "answers": 40
+    },
+    {
+     "domain": "aeoengine.ai",
+     "class": "agency",
+     "answers": 24
+    },
+    {
+     "domain": "linkedin.com",
+     "class": "platform",
+     "answers": 19
+    },
+    {
+     "domain": "growthsprints.co",
+     "class": "agency",
+     "answers": 14
+    },
+    {
+     "domain": "scalerrs.co",
+     "class": "agency",
+     "answers": 12
+    },
+    {
+     "domain": "semrush.com",
+     "class": "tool",
+     "answers": 12
+    },
+    {
+     "domain": "dealroom.co",
+     "class": "directory",
+     "answers": 11
+    },
+    {
+     "domain": "loudface.co",
+     "class": "agency",
+     "answers": 9
+    },
+    {
+     "domain": "yesoptimist.com",
+     "class": "agency",
+     "answers": 9
+    },
+    {
+     "domain": "abmagency.com",
+     "class": "agency",
+     "answers": 8
+    },
+    {
+     "domain": "geotoolbox.ai",
+     "class": "tool",
+     "answers": 8
+    },
+    {
+     "domain": "obilityb2b.com",
+     "class": "agency",
+     "answers": 8
+    },
+    {
+     "domain": "tryprofound.com",
+     "class": "tool",
+     "answers": 7
+    },
+    {
+     "domain": "gtm8020.com",
+     "class": "agency",
+     "answers": 6
+    }
+   ],
+   "source_types": [
+    {
+     "type": "agency_list",
+     "label": "Agency-written list",
+     "citations": 190,
+     "share_of_citations": 37.5,
+     "distinct_pages": 76,
+     "answers_citing": 59,
+     "share_of_citing_answers": 86.8
+    },
+    {
+     "type": "independent_list",
+     "label": "List or directory not written by an agency",
+     "citations": 66,
+     "share_of_citations": 13.0,
+     "distinct_pages": 28,
+     "answers_citing": 39,
+     "share_of_citing_answers": 57.4
+    },
+    {
+     "type": "agency_site",
+     "label": "Agency's own site (other pages)",
+     "citations": 71,
+     "share_of_citations": 14.0,
+     "distinct_pages": 37,
+     "answers_citing": 39,
+     "share_of_citing_answers": 57.4
+    },
+    {
+     "type": "reddit",
+     "label": "Reddit",
+     "citations": 48,
+     "share_of_citations": 9.5,
+     "distinct_pages": 12,
+     "answers_citing": 45,
+     "share_of_citing_answers": 66.2
+    },
+    {
+     "type": "youtube",
+     "label": "YouTube",
+     "citations": 63,
+     "share_of_citations": 12.4,
+     "distinct_pages": 13,
+     "answers_citing": 40,
+     "share_of_citing_answers": 58.8
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn",
+     "citations": 26,
+     "share_of_citations": 5.1,
+     "distinct_pages": 12,
+     "answers_citing": 19,
+     "share_of_citing_answers": 27.9
+    },
+    {
+     "type": "media",
+     "label": "News and media (other pages)",
+     "citations": 7,
+     "share_of_citations": 1.4,
+     "distinct_pages": 3,
+     "answers_citing": 7,
+     "share_of_citing_answers": 10.3
+    },
+    {
+     "type": "other",
+     "label": "Other (software vendors' other pages, reference sites, unrelated)",
+     "citations": 36,
+     "share_of_citations": 7.1,
+     "distinct_pages": 18,
+     "answers_citing": 18,
+     "share_of_citing_answers": 26.5
+    }
+   ]
+  },
+  "claude_chat": {
+   "answers": 70,
+   "answers_with_citations": 16,
+   "citations": 103,
+   "mean_citations_per_citing_answer": 6.4,
+   "distinct_pages": 65,
+   "distinct_domains": 48,
+   "top_pages": [
+    {
+     "url": "dealroom.co/resources/generative-engine-optimization-startups",
+     "title": "Generative engine optimization startups: funding and exits ...",
+     "answers": 4
+    },
+    {
+     "url": "minuttia.com/best-geo-agencies",
+     "title": "10 Best Generative Engine Optimization (GEO) Agencies ...",
+     "answers": 4
+    },
+    {
+     "url": "revenuezen.com/top-geo-agencies-startups",
+     "title": "Best GEO Agencies for Startups in 2026",
+     "answers": 4
+    },
+    {
+     "url": "aikenhouse.com/post/best-generative-engine-optimization-geo-agencies-2026",
+     "title": "Best Generative Engine Optimization (GEO) Agencies in 2026",
+     "answers": 3
+    },
+    {
+     "url": "concurate.com/generative-engine-optimization-agencies-for-b2b-businesses",
+     "title": "11 Generative Engine Optimization Agencies for B2B Businesses in 2026",
+     "answers": 3
+    },
+    {
+     "url": "cracklepr.com/best-geo-agencies-2026",
+     "title": "Best GEO Agencies 2026: 10 Generative Engine ...",
+     "answers": 3
+    },
+    {
+     "url": "firstpagesage.com/seo-blog/the-best-generative-engine-optimization-geo-agencies",
+     "title": "The Best Generative Engine Optimization (GEO) Agencies of 2026 – First Page Sage",
+     "answers": 3
+    },
+    {
+     "url": "linkedin.com/pulse/10-best-ai-search-agencies-b2b-saas-2026-geo-aeo-visibility-ran-yosef-yctgf",
+     "title": "10 Best AI Search Agencies for B2B SaaS in 2026 (GEO, ...",
+     "answers": 3
+    },
+    {
+     "url": "team4.agency/post/top-10-b2b-saas-aeo-agencies-for-2026",
+     "title": "Top 10 B2B SaaS AEO Agencies for 2026 | Team 4",
+     "answers": 3
+    },
+    {
+     "url": "clutch.co/seo-firms/generative-engine-optimization",
+     "title": "Top Generative Engine Optimization (GEO) Companies - Clutch",
+     "answers": 2
+    },
+    {
+     "url": "firstpagesage.com/seo-blog/the-top-generative-engine-optimization-geo-agencies",
+     "title": "The Top GEO Agencies of 2026",
+     "answers": 2
+    },
+    {
+     "url": "growthsprints.co/best-saas-aeo-consultants",
+     "title": "Best SaaS AEO Consultants (Q4 2026 Update + How To ...",
+     "answers": 2
+    },
+    {
+     "url": "gtm8020.com/blog/best-growth-marketing-agencies-ai-startups",
+     "title": "7 Best Growth Marketing Agencies for AI Startups in 2026",
+     "answers": 2
+    },
+    {
+     "url": "linkedin.com/pulse/top-generative-engine-optimization-agencies-2026-lawrence-dauchy-uiwpf",
+     "title": "Top Generative Engine Optimization Agencies in 2026",
+     "answers": 2
+    },
+    {
+     "url": "obilityb2b.com/blog/best-aeo-agencies-b2b-saas-tech",
+     "title": "Best 11 AEO Agencies for B2B SaaS and Tech for 2027 - Obility",
+     "answers": 2
+    }
+   ],
+   "top_domains": [
+    {
+     "domain": "firstpagesage.com",
+     "class": "agency",
+     "answers": 8
+    },
+    {
+     "domain": "linkedin.com",
+     "class": "platform",
+     "answers": 7
+    },
+    {
+     "domain": "reddit.com",
+     "class": "platform",
+     "answers": 6
+    },
+    {
+     "domain": "revenuezen.com",
+     "class": "agency",
+     "answers": 5
+    },
+    {
+     "domain": "dealroom.co",
+     "class": "directory",
+     "answers": 4
+    },
+    {
+     "domain": "minuttia.com",
+     "class": "agency",
+     "answers": 4
+    },
+    {
+     "domain": "aikenhouse.com",
+     "class": "other",
+     "answers": 3
+    },
+    {
+     "domain": "concurate.com",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "cracklepr.com",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "growthsprints.co",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "omnius.so",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "onely.com",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "scalerrs.co",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "team4.agency",
+     "class": "agency",
+     "answers": 3
+    },
+    {
+     "domain": "clutch.co",
+     "class": "directory",
+     "answers": 2
+    }
+   ],
+   "source_types": [
+    {
+     "type": "agency_list",
+     "label": "Agency-written list",
+     "citations": 65,
+     "share_of_citations": 63.1,
+     "distinct_pages": 39,
+     "answers_citing": 16,
+     "share_of_citing_answers": 100.0
+    },
+    {
+     "type": "independent_list",
+     "label": "List or directory not written by an agency",
+     "citations": 15,
+     "share_of_citations": 14.6,
+     "distinct_pages": 9,
+     "answers_citing": 9,
+     "share_of_citing_answers": 56.2
+    },
+    {
+     "type": "agency_site",
+     "label": "Agency's own site (other pages)",
+     "citations": 8,
+     "share_of_citations": 7.8,
+     "distinct_pages": 7,
+     "answers_citing": 4,
+     "share_of_citing_answers": 25.0
+    },
+    {
+     "type": "reddit",
+     "label": "Reddit",
+     "citations": 6,
+     "share_of_citations": 5.8,
+     "distinct_pages": 4,
+     "answers_citing": 6,
+     "share_of_citing_answers": 37.5
+    },
+    {
+     "type": "youtube",
+     "label": "YouTube",
+     "citations": 0,
+     "share_of_citations": 0.0,
+     "distinct_pages": 0,
+     "answers_citing": 0,
+     "share_of_citing_answers": 0.0
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn",
+     "citations": 7,
+     "share_of_citations": 6.8,
+     "distinct_pages": 4,
+     "answers_citing": 7,
+     "share_of_citing_answers": 43.8
+    },
+    {
+     "type": "media",
+     "label": "News and media (other pages)",
+     "citations": 1,
+     "share_of_citations": 1.0,
+     "distinct_pages": 1,
+     "answers_citing": 1,
+     "share_of_citing_answers": 6.2
+    },
+    {
+     "type": "other",
+     "label": "Other (software vendors' other pages, reference sites, unrelated)",
+     "citations": 1,
+     "share_of_citations": 1.0,
+     "distinct_pages": 1,
+     "answers_citing": 1,
+     "share_of_citing_answers": 6.2
+    }
+   ]
+  },
+  "unlabelled_domains": {},
+  "top15_pages_by_type": {
+   "independent_list": 3,
+   "agency_list": 10,
+   "agency_site": 2
+  },
+  "list_citations_share_all": 71.6,
+  "startupcookie_pages_cited": []
+ },
+ "warning": {
+  "all": {
+   "answers": 278,
+   "warn": 81,
+   "share": 29.1
+  },
+  "claude_code": {
+   "answers": 69,
+   "warn": 69,
+   "share": 100.0
+  },
+  "chatgpt": {
+   "answers": 71,
+   "warn": 7,
+   "share": 9.9
+  },
+  "google_aio": {
+   "answers": 68,
+   "warn": 0,
+   "share": 0.0
+  },
+  "claude_chat": {
+   "answers": 70,
+   "warn": 5,
+   "share": 7.1
+  }
+ },
+ "prices": {
+  "all": {
+   "answers": 278,
+   "answers_with_price": 167,
+   "share": 60.1,
+   "amounts_total": 933,
+   "answers_with_monthly_price": 158,
+   "monthly_amounts": {
+    "n": 611,
+    "min": 29.0,
+    "p25": 2500,
+    "median": 4999,
+    "p75": 10000,
+    "max": 30000.0
+   },
+   "other_amounts": {
+    "n": 322,
+    "min": 37.0,
+    "median": 5000,
+    "max": 120000.0
+   }
+  },
+  "claude_code": {
+   "answers": 69,
+   "answers_with_price": 66,
+   "share": 95.7,
+   "amounts_total": 246,
+   "answers_with_monthly_price": 63,
+   "monthly_amounts": {
+    "n": 225,
+    "min": 129.0,
+    "p25": 2500,
+    "median": 4000,
+    "p75": 12000,
+    "max": 25000.0
+   },
+   "other_amounts": {
+    "n": 21,
+    "min": 37.0,
+    "median": 10000,
+    "max": 120000.0
+   }
+  },
+  "chatgpt": {
+   "answers": 71,
+   "answers_with_price": 66,
+   "share": 93.0,
+   "amounts_total": 582,
+   "answers_with_monthly_price": 61,
+   "monthly_amounts": {
+    "n": 287,
+    "min": 200.0,
+    "p25": 3000,
+    "median": 5000,
+    "p75": 10000,
+    "max": 30000.0
+   },
+   "other_amounts": {
+    "n": 295,
+    "min": 500.0,
+    "median": 5000,
+    "max": 120000.0
+   }
+  },
+  "google_aio": {
+   "answers": 68,
+   "answers_with_price": 34,
+   "share": 50.0,
+   "amounts_total": 103,
+   "answers_with_monthly_price": 33,
+   "monthly_amounts": {
+    "n": 97,
+    "min": 29.0,
+    "p25": 1597,
+    "median": 3000,
+    "p75": 7500,
+    "max": 25000.0
+   },
+   "other_amounts": {
+    "n": 6,
+    "min": 390.0,
+    "median": 7500,
+    "max": 10000.0
+   }
+  },
+  "claude_chat": {
+   "answers": 70,
+   "answers_with_price": 1,
+   "share": 1.4,
+   "amounts_total": 2,
+   "answers_with_monthly_price": 1,
+   "monthly_amounts": {
+    "n": 2,
+    "min": 29.0,
+    "p25": 46,
+    "median": 64,
+    "p75": 82,
+    "max": 99.0
+   },
+   "other_amounts": {
+    "n": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  }
+ },
+ "fanouts": {
+  "all": {
+   "searches": 291,
+   "answers_with_searches": 140,
+   "answers": 278,
+   "terms": {
+    "2026": {
+     "n": 142,
+     "share": 48.8
+    },
+    "case studies": {
+     "n": 107,
+     "share": 36.8
+    },
+    "reviews": {
+     "n": 35,
+     "share": 12.0
+    },
+    "pricing": {
+     "n": 34,
+     "share": 11.7
+    },
+    "answer engine optimization": {
+     "n": 135,
+     "share": 46.4
+    },
+    "generative engine optimization": {
+     "n": 121,
+     "share": 41.6
+    }
+   },
+   "top_searches": [
+    [
+     "generative engine optimization agency for early stage startups",
+     19
+    ],
+    [
+     "best aeo agency for fintech startups answer engine optimization",
+     15
+    ],
+    [
+     "best aeo agency for ai startups answer engine optimization 2026",
+     10
+    ],
+    [
+     "best aeo agency for b2b saas startups answer engine optimization 2026",
+     10
+    ],
+    [
+     "aeo agency fintech case study 2026",
+     9
+    ],
+    [
+     "best aeo agency for b2b saas startups answer engine optimization",
+     7
+    ],
+    [
+     "geo generative engine optimization consultant startups 2026",
+     6
+    ],
+    [
+     "best aeo agency for ai startups answer engine optimization",
+     5
+    ]
+   ]
+  },
+  "claude_code": {
+   "searches": 138,
+   "answers_with_searches": 69,
+   "answers": 69,
+   "terms": {
+    "2026": {
+     "n": 70,
+     "share": 50.7
+    },
+    "case studies": {
+     "n": 26,
+     "share": 18.8
+    },
+    "reviews": {
+     "n": 30,
+     "share": 21.7
+    },
+    "pricing": {
+     "n": 0,
+     "share": 0.0
+    },
+    "answer engine optimization": {
+     "n": 51,
+     "share": 37.0
+    },
+    "generative engine optimization": {
+     "n": 58,
+     "share": 42.0
+    }
+   },
+   "top_searches": [
+    [
+     "generative engine optimization agency for early stage startups",
+     19
+    ],
+    [
+     "best aeo agency for fintech startups answer engine optimization",
+     15
+    ],
+    [
+     "best aeo agency for ai startups answer engine optimization 2026",
+     10
+    ],
+    [
+     "best aeo agency for b2b saas startups answer engine optimization 2026",
+     10
+    ],
+    [
+     "aeo agency fintech case study 2026",
+     9
+    ],
+    [
+     "best aeo agency for b2b saas startups answer engine optimization",
+     7
+    ],
+    [
+     "geo generative engine optimization consultant startups 2026",
+     6
+    ],
+    [
+     "best aeo agency for ai startups answer engine optimization",
+     5
+    ]
+   ]
+  },
+  "chatgpt": {
+   "searches": 153,
+   "answers_with_searches": 71,
+   "answers": 71,
+   "terms": {
+    "2026": {
+     "n": 72,
+     "share": 47.1
+    },
+    "case studies": {
+     "n": 81,
+     "share": 52.9
+    },
+    "reviews": {
+     "n": 5,
+     "share": 3.3
+    },
+    "pricing": {
+     "n": 34,
+     "share": 22.2
+    },
+    "answer engine optimization": {
+     "n": 84,
+     "share": 54.9
+    },
+    "generative engine optimization": {
+     "n": 63,
+     "share": 41.2
+    }
+   },
+   "top_searches": [
+    [
+     "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+     4
+    ],
+    [
+     "best aeo answer engine optimization agencies b2b saas startups 2026",
+     4
+    ],
+    [
+     "best answer engine optimization aeo agencies for ai startups 2026 case studies pricing",
+     3
+    ],
+    [
+     "best aeo answer engine optimization agencies fintech startups case studies 2026",
+     3
+    ],
+    [
+     "best answer engine optimization aeo agencies b2b saas startups 2026",
+     3
+    ],
+    [
+     "best answer engine optimization aeo agencies fintech startups 2026 case studies",
+     2
+    ],
+    [
+     "aeo agency b2b saas case studies answer engine optimization agency",
+     2
+    ],
+    [
+     "best aeo answer engine optimization agencies b2b saas startups 2026 case studies pricing",
+     2
+    ]
+   ]
+  },
+  "google_aio": {
+   "searches": 0,
+   "answers_with_searches": 0,
+   "answers": 68,
+   "terms": {
+    "2026": {
+     "n": 0,
+     "share": 0.0
+    },
+    "case studies": {
+     "n": 0,
+     "share": 0.0
+    },
+    "reviews": {
+     "n": 0,
+     "share": 0.0
+    },
+    "pricing": {
+     "n": 0,
+     "share": 0.0
+    },
+    "answer engine optimization": {
+     "n": 0,
+     "share": 0.0
+    },
+    "generative engine optimization": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "top_searches": []
+  },
+  "claude_chat": {
+   "searches": 0,
+   "answers_with_searches": 0,
+   "answers": 70,
+   "terms": {
+    "2026": {
+     "n": 0,
+     "share": 0.0
+    },
+    "case studies": {
+     "n": 0,
+     "share": 0.0
+    },
+    "reviews": {
+     "n": 0,
+     "share": 0.0
+    },
+    "pricing": {
+     "n": 0,
+     "share": 0.0
+    },
+    "answer engine optimization": {
+     "n": 0,
+     "share": 0.0
+    },
+    "generative engine optimization": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "top_searches": []
+  }
+ },
+ "startupcookie": {
+  "all": {
+   "answers": 278,
+   "named": 0,
+   "named_anywhere_in_text": 0,
+   "cited": 0,
+   "promptwatch_flag": 1
+  },
+  "claude_code": {
+   "answers": 69,
+   "named": 0,
+   "named_anywhere_in_text": 0,
+   "cited": 0,
+   "promptwatch_flag": 0
+  },
+  "chatgpt": {
+   "answers": 71,
+   "named": 0,
+   "named_anywhere_in_text": 0,
+   "cited": 0,
+   "promptwatch_flag": 0
+  },
+  "google_aio": {
+   "answers": 68,
+   "named": 0,
+   "named_anywhere_in_text": 0,
+   "cited": 0,
+   "promptwatch_flag": 0
+  },
+  "claude_chat": {
+   "answers": 70,
+   "named": 0,
+   "named_anywhere_in_text": 0,
+   "cited": 0,
+   "promptwatch_flag": 1
+  }
+ }
+}

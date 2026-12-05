@@ -1,0 +1,2777 @@
+{
+"items": [
+{
+"id": "7a65257d-c81a-42b1-845e-783eecc6d261",
+"prompt": "best AEO agency for AI startups",
+"type": "ORGANIC",
+"intent": "COMMERCIAL",
+"combinedVolume": 0,
+"combinedDifficulty": 0,
+"fanouts": [
+{
+"id": "9f732b88-8d3f-431d-adb5-b8e52c9f75a5",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "d39c0924-f784-4e6a-a2aa-cb7e04f37d34",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "23e8ade2-f5dc-4e4f-a107-750dec29e967",
+"text": "aeo agency for ai startups reviews generative engine optimization",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "d39c0924-f784-4e6a-a2aa-cb7e04f37d34",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "4e1c648d-3337-4a08-9ba8-652e7e23d4f4",
+"text": "aeo agency ai saas startups answer engine optimization agency chatgpt visibility",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "b7e47a8c-f054-42c1-8aa4-09449631bd11",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "452bd9d2-37ee-4928-b640-2e7814e99f6d",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies pricing",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "b7e47a8c-f054-42c1-8aa4-09449631bd11",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "b14a5ad0-ab80-48e5-b2cb-f78bd2b1aa5c",
+"text": "top answer engine optimization (aeo) agencies reviews 2026",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "5e262950-8079-4f54-bd80-25bf48f96e0f",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "2b69f201-6cfb-4613-a5fa-80d50be06c7f",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "5e262950-8079-4f54-bd80-25bf48f96e0f",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "0d9fa88c-f726-4e81-bad1-c78b94b8cd77",
+"text": "best aeo agencies for ai startups answer engine optimization generative engine optimization case studies saas 2026",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "478ec339-b9fa-48e5-8668-96fe41cf77b0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "2c25d05c-a314-4125-9279-9d6b4fd4e355",
+"text": "best aeo agency for ai startups answer engine optimization",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "302dd508-8eb7-45f0-933c-4b5747582330",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "1ab89998-c5e9-46ce-ace6-214dd721f68d",
+"text": "aeo agency ai startups generative engine optimization review 2026",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "302dd508-8eb7-45f0-933c-4b5747582330",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "a6ff2f83-b942-454c-9f35-9db902405004",
+"text": "best aeo answer engine optimization agencies 2026 ai startups chatgpt visibility agencies",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "13e9c801-bdda-449d-ae25-1669650b89e6",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "63271d48-f94f-42cf-9f36-e4493a20d5cc",
+"text": "generative engine optimization agency ai saas startups case studies aeo",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "13e9c801-bdda-449d-ae25-1669650b89e6",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "ceaf27ce-6a3b-4fb2-8d88-b4268c666014",
+"text": "aeo agency ai startups generative engine optimization reviews 2026",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "304634c0-3e90-4fd8-a735-9e60e39649d8",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "5a28e27a-d583-4343-aecd-098668f60dc8",
+"text": "best aeo agency for ai startups answer engine optimization",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "304634c0-3e90-4fd8-a735-9e60e39649d8",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "f4d5ef4d-55dd-4d93-a538-40f2a275d865",
+"text": "aeo agency answer engine optimization case studies saas ai startups",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "0d5f2b8f-2855-45f1-a495-c81637f42e64",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "96f2b01b-bb42-4029-9110-b64d00e7aaa0",
+"text": "best answer engine optimization aeo agencies for ai startups 2026",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "0d5f2b8f-2855-45f1-a495-c81637f42e64",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "71ed7f24-f962-4d8e-9101-edce7f0b11bf",
+"text": "ai startup geo aeo agency reddit recommendations",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "0d5f2b8f-2855-45f1-a495-c81637f42e64",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "e49607d7-54f3-4d42-92a1-d4c5e7a15985",
+"text": "top generative engine optimization agencies 2026 aeo agency startup saas",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "d6198dda-879f-4f14-a176-f3d74034e18b",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "b74a7510-b48f-45dd-bccc-c0401f2d48d0",
+"text": "aeo agency ai saas startups answer engine optimization chatgpt visibility agency reviews",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "d6198dda-879f-4f14-a176-f3d74034e18b",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "2dfa6567-d742-4a83-be0c-2453808d0d15",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies generative engine optimization",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "d6198dda-879f-4f14-a176-f3d74034e18b",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "a4777efa-cfd5-408b-a938-65997474857a",
+"text": "aeo agency ai startups case studies 2026 generative engine optimization",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "66305a3b-b673-4ff7-81f9-6e67e2697052",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "43300a21-f586-4742-88d7-5a2728c8ac16",
+"text": "best aeo agency for ai startups answer engine optimization",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "66305a3b-b673-4ff7-81f9-6e67e2697052",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "85f2de7e-f1c0-40ae-b796-1bd03bf4f2b2",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 chatgpt perplexity visibility case studies",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "c4dcb0a7-27f5-43a6-911a-b7febac37458",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "25c13403-e1fb-43a1-bb6a-62ec1c96d78c",
+"text": "aeo agency generative engine optimization geo ai search optimization startup clients results",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "c4dcb0a7-27f5-43a6-911a-b7febac37458",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "8e43637f-e55a-40c8-b708-e9416d787a67",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "65c939f6-8eee-4c14-a52c-aa386e520b79",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "808f564d-65ac-4a99-8389-c6816b4877a6",
+"text": "aeo agency reviews generative engine optimization agencies for saas and ai companies",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "65c939f6-8eee-4c14-a52c-aa386e520b79",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "ae0786ab-e5fc-4540-9ef1-fe6f7cdefa9a",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies saas generative engine optimization",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "c478d0fa-7040-43de-b9a9-0decdf790915",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "5d9da9bf-4da5-424b-a7ff-190c81c29dbb",
+"text": "best aeo agency for ai startups answer engine optimization",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "27b7da55-9ef1-4c92-9e23-30018c846a03",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "2282b79d-5e85-4c6c-add0-b36d62557d8e",
+"text": "aeo agency ai startups case studies 2026",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "27b7da55-9ef1-4c92-9e23-30018c846a03",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "e49e1789-7ccb-4787-bc12-fd7e3af7ce87",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 generative engine optimization agency case studies pricing",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "a01f34bb-3d07-4c9a-b4eb-70b60ffdf873",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "17b589d0-ca6a-4d44-a456-763af1caa899",
+"text": "aeo agency ai startup answer engine optimization generative engine optimization agency",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "a01f34bb-3d07-4c9a-b4eb-70b60ffdf873",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "b78f90b1-cd13-4229-9eb5-d33567ac2f6b",
+"text": "aeo agency for ai startups reviews generative engine optimization",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "610a9d3f-fc33-4b64-9d04-f01450277ba4",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "3d4cd9cc-c7b3-4f34-a2d6-a9c1d6459006",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "610a9d3f-fc33-4b64-9d04-f01450277ba4",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "9e7f215c-c037-48a9-88fc-4ed1b0875310",
+"text": "best aeo agency for ai startups answer engine optimization",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "6ecf997d-0906-4da0-bfab-17a2740b203e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "4fae00bc-5eb0-4796-9f53-48cbf12969ae",
+"text": "aeo agency for ai startups 2026 review",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "6ecf997d-0906-4da0-bfab-17a2740b203e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "f578045c-e904-4273-a6a2-9831bf010371",
+"text": "best aeo geo agencies ai startups 2026 agency ai search optimization case studies",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "62f41c46-d292-41f1-a991-789884978125",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "a35b3c6b-93d9-44e3-aec5-0f40bb0d5884",
+"text": "best answer engine optimization agencies for ai startups 2026 geo agency case studies",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "62f41c46-d292-41f1-a991-789884978125",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "83758ae8-66c3-443d-9b8d-dd41cd18d4fe",
+"text": "aeo agency for ai startups reviews generative engine optimization",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "ba0bdf10-57bd-4aac-b387-0b1ff8e8da11",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "472b0c78-df67-4650-8780-75b58ccfc208",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "ba0bdf10-57bd-4aac-b387-0b1ff8e8da11",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "6c9e8e12-94cc-47ce-b32d-612304a3f45a",
+"text": "aeo agency answer engine optimization generative engine optimization startup b2b saas agency",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "6dbbdebe-72ce-4c67-bc32-fa6a85aac80d",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "070fefb2-1ab7-409f-8f5a-56567b1861bd",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies pricing ai search visibility",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "6dbbdebe-72ce-4c67-bc32-fa6a85aac80d",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "eff848a8-709d-4e85-8286-abed4f5a34a7",
+"text": "aeo agency generative engine optimization reviews ai companies",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "a9e30334-06f5-46c2-b050-c88dba3b2c17",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "8098715b-bde7-4541-b236-1bad399464b7",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "a9e30334-06f5-46c2-b050-c88dba3b2c17",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "cf518b13-3358-426b-bc23-03136dbe7e5f",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies pricing",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "620acb16-ee6a-42e1-8291-10aca25dfad7",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "421ec3de-c095-421d-8b86-f4e22514fdea",
+"text": "aeo agency generative engine optimization saas ai startup agency case studies",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "620acb16-ee6a-42e1-8291-10aca25dfad7",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "1244f707-9f3b-4ec4-a74c-f289e10e85e2",
+"text": "best answer engine optimization aeo agencies for ai saas startups 2026 case studies pricing",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "79f1fd57-b7a3-4322-ad7b-d71e7f1de26a",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "e17fcb99-2e32-4798-b8f4-e1107707d134",
+"text": "aeo agency for saas and ai startups reviews",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "16bf7893-f4e3-4805-9545-7e70e9f135a6",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "43b20552-397a-46e8-9627-fc244209b17c",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "16bf7893-f4e3-4805-9545-7e70e9f135a6",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "88024974-350c-4062-b71f-0c590998612c",
+"text": "aeo agency for saas and ai startups reviews generative engine optimization",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "7cfad679-f9d0-4340-a8ed-c00194d0e9c3",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "6e9614c6-a71f-4e88-ae68-356a73ee86f0",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "7cfad679-f9d0-4340-a8ed-c00194d0e9c3",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "911fa4c2-1ac5-4f61-ac90-0ce34b450a91",
+"text": "best aeo agency answer engine optimization ai startups generative engine optimization agency case studies",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "661e881b-ffac-43e1-b058-2a380484a5d9",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "3a6a213d-598b-4b8b-b76f-f9195da70701",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "d7b20f52-788a-4d2b-abe1-f644bf03d2c2",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "0e046d63-cbda-4095-84aa-5592576368a5",
+"text": "aeo agency for ai startups reviews chatgpt visibility",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "d7b20f52-788a-4d2b-abe1-f644bf03d2c2",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "d0f15e1e-b2cb-4881-9d62-e5793d2af510",
+"text": "best answer engine optimization aeo agencies for ai startups 2026 case studies pricing",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "ae7369b7-a941-4ace-a94f-1516a0c49e9e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "afc9ed07-7072-4eed-9726-43d0d8aabd3a",
+"text": "aeo agency answer engine optimization startup b2b saas ai companies clients",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "ae7369b7-a941-4ace-a94f-1516a0c49e9e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "2496a791-b5c1-4897-adf3-7af25c16196d",
+"text": "generative engine optimization agency ai startups aeo agency comparison",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "ae7369b7-a941-4ace-a94f-1516a0c49e9e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "de275a85-70ed-4a10-94fb-5d4b98dd4175",
+"text": "best answer engine optimization aeo agencies 2026 ai startups geo agency case studies",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "7d6af4c4-bfb9-4af1-9184-c3f3ffd20341",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "0b5adb6d-0806-4482-860b-82166f4a59b7",
+"text": "generative engine optimization agencies saas b2b ai startups agency reviews case studies",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "7d6af4c4-bfb9-4af1-9184-c3f3ffd20341",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "50ea3d87-4339-46d7-bebe-336d2dd17744",
+"text": "best aeo agency for ai startups answer engine optimization 2026",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "733f7a3e-00d4-4e65-9519-10dd62052ad1",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "39ac1a81-971e-40cd-b4ad-a10fd5934500",
+"text": "aeo agency for ai startups case studies chatgpt perplexity visibility",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "733f7a3e-00d4-4e65-9519-10dd62052ad1",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+}
+]
+},
+{
+"id": "e2050814-c375-4374-a320-a5cf98932c34",
+"prompt": "best AEO agency for fintech startups",
+"type": "ORGANIC",
+"intent": "COMMERCIAL",
+"combinedVolume": 0,
+"combinedDifficulty": 0,
+"fanouts": [
+{
+"id": "f9fe79d1-7714-469b-a3cc-edf821d450ef",
+"text": "best answer engine optimization aeo agencies fintech startups 2026 case studies",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "1b5de897-9182-4123-87a6-d986f4349268",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "ed681fe8-1b22-4279-8109-6f6090919dc1",
+"text": "fintech seo agency ai search optimization answer engine optimization clients fintech",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "1b5de897-9182-4123-87a6-d986f4349268",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "91d24d24-a283-4e4c-aa21-6570c0e671f3",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "03cf07ac-4df8-451c-bc2f-aa3744966239",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "73af86eb-1503-40cf-ad91-d6bc65b7cb7e",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "03cf07ac-4df8-451c-bc2f-aa3744966239",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "ac21764d-046d-43ab-b238-fecf5681b34e",
+"text": "best answer engine optimization aeo agencies fintech startups 2026 case studies fintech saas",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "8dd784ce-04d6-4cf3-8c08-2b36f74363f8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "3e957f0d-2b1f-43b1-abcb-e191dedac9c9",
+"text": "aeo agency fintech startup generative engine optimization agency fintech clients",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "8dd784ce-04d6-4cf3-8c08-2b36f74363f8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "e272b7fb-1f71-4105-9a02-10086d94672f",
+"text": "aeo agency fintech case studies 2026",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "4573d2f8-47ce-4338-8e6d-59462cbe889d",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "8962e089-af55-466e-9b94-52d795feef11",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "4573d2f8-47ce-4338-8e6d-59462cbe889d",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "31272353-ba39-4ad4-b109-0de6fb100e7f",
+"text": "aeo agency fintech b2b saas answer engine optimization agency fintech clients",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "33a90445-339a-42c6-ba43-674086b17166",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "0e0e9313-6fdb-4a81-ab7c-2c4f2f6033bf",
+"text": "best answer engine optimization aeo agencies fintech startups 2026 case studies",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "33a90445-339a-42c6-ba43-674086b17166",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "8f40c424-f187-4f49-b77e-d77d90141fde",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "14a531dd-1ca5-4d98-83d7-b11a40499b95",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "3447d3ec-55e3-4a69-87de-760e3d218d49",
+"text": "aeo agency fintech case studies 2026",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "14a531dd-1ca5-4d98-83d7-b11a40499b95",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "61e967bb-1e47-4848-bfac-4fa7172b151a",
+"text": "aeo agency fintech case study generative engine optimization 2026",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "f1de4ead-2a0d-489d-b7bc-74cd4477fae8",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "6034986e-dd44-41db-a50a-8da8078d8d93",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "f1de4ead-2a0d-489d-b7bc-74cd4477fae8",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "d8531acf-4cb9-489f-b4b8-155cf77f0316",
+"text": "best answer engine optimization aeo agencies fintech startups case studies b2b saas financial services",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "d83c2275-32f0-431b-87ef-2dd99d1ebf68",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "b15e17f2-1321-4a87-888d-f18574bc6820",
+"text": "fintech startup seo agency answer engine optimization chatgpt visibility case studies",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "d83c2275-32f0-431b-87ef-2dd99d1ebf68",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "634c0fe7-2899-4f60-9585-6d5f24eabbc6",
+"text": "aeo agency fintech financial services generative engine optimization agency",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "d83c2275-32f0-431b-87ef-2dd99d1ebf68",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "d4f98bf2-3eb4-4cb2-95cb-f0744ece5bf5",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "9a32f0de-bc2e-4e9b-9229-6104d8d3658a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "4136909b-dffc-4bd5-bf18-2db5801b75ca",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "9a32f0de-bc2e-4e9b-9229-6104d8d3658a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "aeb6943d-9145-46a7-9b87-ea72ad0e885c",
+"text": "best answer engine optimization aeo agencies fintech saas startups case studies",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "83abe43d-5079-4984-bf42-f3a90812a486",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "8b2b331d-3ffc-49e8-8036-f7ba39d5d94a",
+"text": "aeo agency fintech startup geo agency client results",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "83abe43d-5079-4984-bf42-f3a90812a486",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "4538a540-614d-4994-8485-dcfd7a404089",
+"text": "fintech marketing agency answer engine optimization generative engine optimization agency",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "83abe43d-5079-4984-bf42-f3a90812a486",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "e39cc67c-a300-4a3c-a033-a1c24568ca0a",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "5d34738d-6159-4029-83e4-8013e763dcfd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "a97cbc23-b5a1-4395-abb6-dcf5bff71719",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "5d34738d-6159-4029-83e4-8013e763dcfd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "e2ed24b9-6cdc-44c9-9d00-220915d6817b",
+"text": "fintech marketing agencies ai search optimization aeo geo fintech saas startups",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "3d3033b8-f3ea-47a2-92f1-6dea187dff65",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "bcc104ad-e26e-4700-b10b-420238b08602",
+"text": "best aeo answer engine optimization agencies fintech startups case studies 2026",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "3d3033b8-f3ea-47a2-92f1-6dea187dff65",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "90341f59-9c08-409e-b01f-fe26e9ac12d7",
+"text": "answer engine optimization agency case studies chatgpt visibility b2b saas fintech",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "3d3033b8-f3ea-47a2-92f1-6dea187dff65",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "bc297776-44aa-4912-b692-6b23cc8d4bb1",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "ef089e31-9a0b-4806-9acb-fa2901488808",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "a1895303-f6a1-4e0c-b442-edec35038a31",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "ef089e31-9a0b-4806-9acb-fa2901488808",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "f45089e9-b620-47c2-b3ab-de73b37e4fb0",
+"text": "aeo geo agency fintech clients case studies answer engine optimization agency",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "2f9d3726-dc1d-4628-9437-6310d616be9f",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "9a18ae35-479c-443f-ae71-11292bd7b5af",
+"text": "best answer engine optimization aeo agencies fintech startups b2b saas financial services 2026",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "2f9d3726-dc1d-4628-9437-6310d616be9f",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "a5821e44-ade5-42f1-aa51-97f59f747e0c",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "adf8aa1b-7daa-4d11-8661-3d2718c54edc",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "1b241a47-1027-41d1-a57f-872a1f3e9ae6",
+"text": "aeo agency fintech case studies 2026",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "adf8aa1b-7daa-4d11-8661-3d2718c54edc",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "8f3e7880-ad3e-43cb-a9d1-c2555a096abd",
+"text": "best answer engine optimization aeo agencies fintech financial services startups 2026 case studies",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "a7e3485b-6673-48f7-bf49-2c764113a3ba",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "502cc6b8-e856-43e9-a49d-0d63198affdf",
+"text": "aeo agency fintech saas financial services chatgpt perplexity optimization",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "a7e3485b-6673-48f7-bf49-2c764113a3ba",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "685e298c-572c-4dd9-a2ca-203807394ec3",
+"text": "best answer engine optimization aeo agencies fintech startups 2026",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "dffa861a-d296-4b69-8f81-b5ef120c138c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "425eded9-7b96-4d9a-9a48-0a9acc183250",
+"text": "aeo agency fintech financial services answer engine optimization case studies clients",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "dffa861a-d296-4b69-8f81-b5ef120c138c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "c3ac6013-a8e5-483f-9b00-ec2bc9bab8ff",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "bf342425-e0af-44c6-b3a9-885f95632ae1",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "b76cf202-5850-46e8-8c44-5e1f139995e4",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "bf342425-e0af-44c6-b3a9-885f95632ae1",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "6229f994-8dfe-4208-9246-f299743cb98d",
+"text": "aeo agency fintech startup answer engine optimization case studies agency 2026",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "7e9c3068-0915-4592-9cd6-815bf86181d0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "3a461f6d-81bb-47ff-823a-bf769405e316",
+"text": "best answer engine optimization aeo agencies fintech startups case studies generative engine optimization agency fintech",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "7e9c3068-0915-4592-9cd6-815bf86181d0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "f80eb983-7be9-4a35-bd42-a9ad9ef4db2c",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "2a23bf76-0e4f-4b0f-b82a-a8253208a497",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "c5eab0db-bcf7-4235-a691-43c02e8dad4c",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "2a23bf76-0e4f-4b0f-b82a-a8253208a497",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "b4bef8a2-3c83-48aa-9628-e7653f14abf7",
+"text": "aeo agency fintech financial services generative engine optimization clients case studies",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "fc32b837-9a3a-4c96-b2b3-4a98c0719b45",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "6ae6f152-55eb-4ad1-94db-5a2f1d979a63",
+"text": "best answer engine optimization aeo agencies fintech startups 2026 case studies chatgpt visibility",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "fc32b837-9a3a-4c96-b2b3-4a98c0719b45",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "1e40a4b2-79f9-4c75-96e8-2be29650f616",
+"text": "top generative engine optimization agencies 2026 aeo services pricing fintech",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "fc32b837-9a3a-4c96-b2b3-4a98c0719b45",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "b460364b-22a9-4cdc-a445-e87b42feeb07",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "8a96d02d-cbe5-47fe-a561-1444bddea1b9",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "2f8826ad-c372-4814-9cad-0a279d700340",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "8a96d02d-cbe5-47fe-a561-1444bddea1b9",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "c4ab0665-6438-4aa2-96cb-8f15e6394f79",
+"text": "best aeo answer engine optimization agencies fintech startups case studies 2026",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "eaec87e6-aee4-4700-a496-24da810b1d1e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "fdbfe648-5fa8-48a3-89a7-ec833243e4ca",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "7f69d857-2c7d-4773-983d-c33602693f41",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "0d30e662-767b-49f4-b2bd-85a78152d137",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "7f69d857-2c7d-4773-983d-c33602693f41",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "aae398ea-ae01-48e7-a5b3-249d61c53a3c",
+"text": "best answer engine optimization aeo agencies fintech startups 2026 fintech saas case studies",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "bfeda889-5d93-4eeb-a8b0-68cb06d8ed84",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "a525d253-b68a-4734-800f-90470d5a90aa",
+"text": "aeo agency fintech clients answer engine optimization agency b2b saas financial services",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "bfeda889-5d93-4eeb-a8b0-68cb06d8ed84",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "74e8d80e-9651-4390-ae6e-743709d3cdde",
+"text": "aeo agency fintech case study 2026",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "38f65c1f-5a95-41c8-82f9-3eea2134041a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "576935c7-001b-4b59-934c-8ca940bf005d",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "38f65c1f-5a95-41c8-82f9-3eea2134041a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "996e7827-1d5b-4ce7-89ee-603795c0d772",
+"text": "aeo agency fintech case studies 2026",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "32b76a6b-6c98-422d-a5e7-7724dc191122",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "34062911-b57d-4f6e-97df-4f3677541ca4",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "32b76a6b-6c98-422d-a5e7-7724dc191122",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "e1740af2-df3c-4e06-ac51-7141b2836957",
+"text": "fintech marketing agencies answer engine optimization generative engine optimization aeo case studies",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "1800264c-5952-4f7e-b092-311876b90bc4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "0f658b97-4df5-469e-a851-b21df1d02188",
+"text": "best answer engine optimization aeo agencies fintech startups b2b saas fintech 2026",
+"foundAt": "2026-11-19T00:14:15.891Z",
+"response": {
+"id": "1800264c-5952-4f7e-b092-311876b90bc4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-19T00:14:15.891Z"
+}
+},
+{
+"id": "c1f1dc31-eeaf-451f-997d-de033e5f1f84",
+"text": "best aeo answer engine optimization agencies fintech startups case studies 2026",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "db5ee30e-2001-470c-b4d4-357e96402327",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "373c3741-c250-4d13-9645-d160ccd32cb1",
+"text": "fintech startup aeo agency generative engine optimization agency fintech clients",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "db5ee30e-2001-470c-b4d4-357e96402327",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "6c26a7d4-3280-4d31-a0a0-3e446c4e7837",
+"text": "best aeo agency for fintech startups answer engine optimization",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "a7f937ed-994a-4c83-9100-0c0f33683074",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+},
+{
+"id": "4e1481b2-ce0b-4692-b575-b5602a46dc1d",
+"text": "aeo agency fintech case studies 2026",
+"foundAt": "2026-11-18T00:34:50.164Z",
+"response": {
+"id": "a7f937ed-994a-4c83-9100-0c0f33683074",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:34:50.164Z"
+}
+}
+]
+},
+{
+"id": "d48539e3-2979-4d2a-8232-0d760accce8f",
+"prompt": "best AEO agency for B2B SaaS startups",
+"type": "ORGANIC",
+"intent": "COMMERCIAL",
+"combinedVolume": 0,
+"combinedDifficulty": 0,
+"fanouts": [
+{
+"id": "e2a5701a-fdbb-4cb6-bb21-881d67ba44f6",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "ba27948b-2a77-4d4d-bfa0-b749b48f5c6a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "a77da435-df8f-4065-9add-d396586bf04c",
+"text": "aeo agency b2b saas reviews 2026 generative engine optimization",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "ba27948b-2a77-4d4d-bfa0-b749b48f5c6a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "c948d7b4-ea37-4e3d-ae4f-3e89bc4d7771",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "51594408-050b-4c51-8f36-96e5a096aa27",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "c0cd2052-4019-4747-baa6-f648fed6295b",
+"text": "aeo agency b2b saas case studies answer engine optimization agency",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "51594408-050b-4c51-8f36-96e5a096aa27",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "17fd9256-4ff3-434e-a893-e1508c4168b8",
+"text": "b2b saas generative engine optimization agency aeo services pricing case studies",
+"foundAt": "2026-12-04T01:09:23.598Z",
+"response": {
+"id": "51594408-050b-4c51-8f36-96e5a096aa27",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-04T01:09:23.598Z"
+}
+},
+{
+"id": "b7379b14-5bcb-4597-8b04-f90226f27bdd",
+"text": "aeo agency b2b saas reviews generative engine optimization case studies",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "d65d8035-f8b1-4fbd-b947-b89f91e093ee",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "a45bf510-b33f-4b50-a9ec-0559c310081c",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "d65d8035-f8b1-4fbd-b947-b89f91e093ee",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "cd50fdb3-cacd-48ef-a07b-1ae9aec16d56",
+"text": "reddit recommended aeo geo agencies b2b saas answer engine optimization",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "4d43d7c7-ff59-4d99-84a2-568c903322ed",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "b0f200f8-a303-462f-ac3a-c94c49246fcd",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026 ai search optimization",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "4d43d7c7-ff59-4d99-84a2-568c903322ed",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "a712dc2a-415e-4f20-81c0-c5c1177d65ec",
+"text": "b2b saas aeo agency answer engine optimization case studies chatgpt perplexity",
+"foundAt": "2026-12-03T01:02:52.308Z",
+"response": {
+"id": "4d43d7c7-ff59-4d99-84a2-568c903322ed",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-03T01:02:52.308Z"
+}
+},
+{
+"id": "b0662eb7-3861-4a2d-bd45-974bb31fcbc9",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "95e83ae4-aa3f-4124-987e-ce0907379745",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "4e0e0c05-384c-4858-b191-8a34be0fe922",
+"text": "aeo agency b2b saas reviews 2026 generative engine optimization",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "95e83ae4-aa3f-4124-987e-ce0907379745",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "abc2ec85-8c0d-4611-8d96-2bf1a1b77efe",
+"text": "b2b saas aeo agency ai search optimization agency clients results",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "8882d636-bbef-44c7-bb9c-1b2ad73a9bd9",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "68d21c77-414e-4134-a349-8d0828a56eeb",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-12-02T00:20:29.553Z",
+"response": {
+"id": "8882d636-bbef-44c7-bb9c-1b2ad73a9bd9",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-02T00:20:29.553Z"
+}
+},
+{
+"id": "c6418cb2-f04f-4945-9adb-45e9d0108f3e",
+"text": "aeo agency b2b saas case studies reviews",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "8ac1b38d-2240-4243-922c-1c89bc8b17bd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "7d9efb58-92f5-46b8-8f39-1c60258e0974",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "8ac1b38d-2240-4243-922c-1c89bc8b17bd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "67c40f9b-96c3-40fc-92d9-07a838b76842",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-12-01T00:18:58.349Z",
+"response": {
+"id": "37425cf3-5d5e-4a28-9f4f-6a715d302b3c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-12-01T00:18:58.349Z"
+}
+},
+{
+"id": "bce36003-d683-45be-a6b1-f84a5eb19b1a",
+"text": "aeo agency b2b saas startup reddit recommendations",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "a86e99ee-176c-4721-b46c-4126e99f4863",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "7fce3c9f-6c58-4ee4-b86b-bbce3e2599f3",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "a86e99ee-176c-4721-b46c-4126e99f4863",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "5951cd6f-85d6-43d2-be23-90d606ca9a07",
+"text": "b2b saas answer engine optimization agency aeo geo agency case studies",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "a86e99ee-176c-4721-b46c-4126e99f4863",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "90b05213-8c23-42de-b6e2-dbd96f2e2010",
+"text": "aeo agency b2b saas case studies generative engine optimization reviews",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "728894da-a95d-430e-9015-78a54d640d17",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "5428b310-08b8-45e8-a961-25b463584fe4",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-30T00:44:41.699Z",
+"response": {
+"id": "728894da-a95d-430e-9015-78a54d640d17",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-30T00:44:41.699Z"
+}
+},
+{
+"id": "f27de838-551d-4d9b-9994-a2840ea88bf0",
+"text": "aeo agency b2b saas reviews generative engine optimization agencies comparison",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "fb75baf8-8ca0-4acb-afef-0a0856579ecb",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "544e3633-2930-48b5-af01-ed5d6c2fd7d1",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "fb75baf8-8ca0-4acb-afef-0a0856579ecb",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "ace4c6e2-0356-48fe-a4e3-902ea7c421d7",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "28519d73-417b-4278-8dd5-e242be4ecbcf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "68b14766-fb9d-42ce-a126-726432e87044",
+"text": "aeo agency saas pricing services ai search optimization",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "28519d73-417b-4278-8dd5-e242be4ecbcf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "39568cc0-f176-4ab8-98da-157bf0665772",
+"text": "b2b saas generative engine optimization agency case studies clients aeo",
+"foundAt": "2026-11-29T00:30:36.500Z",
+"response": {
+"id": "28519d73-417b-4278-8dd5-e242be4ecbcf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-29T00:30:36.500Z"
+}
+},
+{
+"id": "bfd1658f-8291-4696-9224-2ea0eb7abf03",
+"text": "aeo agency b2b saas answer engine optimization agency case studies chatgpt visibility",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "77815dba-a917-43dc-8f7f-2498642cacdf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "7e9a5c82-25d0-434b-ae37-8796bc01761d",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "77815dba-a917-43dc-8f7f-2498642cacdf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "44a707f3-1521-4812-a72b-0264c30b3573",
+"text": "b2b saas aeo agency recommendations reddit answer engine optimization agency",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "77815dba-a917-43dc-8f7f-2498642cacdf",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "ba3548fc-6559-49a2-b9d8-dc2eb5f57a8f",
+"text": "top answer engine optimization agencies b2b saas review",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "6d48e520-c0f0-49fe-9338-9b2f129c99e7",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "4feb23ad-e581-4228-8943-9a1f2b9da9da",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-28T00:17:19.453Z",
+"response": {
+"id": "6d48e520-c0f0-49fe-9338-9b2f129c99e7",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-28T00:17:19.453Z"
+}
+},
+{
+"id": "ed8ba6c9-3cd0-47e7-b4ac-41a58f975f2c",
+"text": "b2b saas generative engine optimization agency case studies clients aeo",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "9a5e8ee7-a584-4572-af1b-9afa9f3dcbb0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "eb5a4862-fcb0-46c7-bba6-c9924bcb583a",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "9a5e8ee7-a584-4572-af1b-9afa9f3dcbb0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "d8d3a1e9-d711-4d33-8613-77df89b8ce2f",
+"text": "aeo agency b2b saas reviews case studies generative engine optimization",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "9524969f-647b-4c2c-8a16-533574c3238b",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "cfe88e0e-f115-4b5e-b68f-99905b68e1f1",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-27T01:38:46.446Z",
+"response": {
+"id": "9524969f-647b-4c2c-8a16-533574c3238b",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-27T01:38:46.446Z"
+}
+},
+{
+"id": "e5e93eda-97ea-414d-adc4-ff831374d205",
+"text": "best aeo agency for b2b saas startups 2026",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "f6b5bd5c-4897-4d90-8325-308f6d608a07",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "93d57a71-647e-4dc9-9e02-a5710dd5d204",
+"text": "answer engine optimization agency b2b saas reviews",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "f6b5bd5c-4897-4d90-8325-308f6d608a07",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "65251eae-52b8-4d43-9df4-a8fcf30429db",
+"text": "b2b saas aeo agency case studies ai search optimization agency",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "1a13d386-ebc5-43ad-863a-1e778733a3dd",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "39a96f7b-3923-4ec0-b814-234018550c48",
+"text": "reddit recommended aeo agencies b2b saas answer engine optimization",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "1a13d386-ebc5-43ad-863a-1e778733a3dd",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "2be1f5bc-c1d1-4ce1-a3cb-09f120ac7241",
+"text": "best aeo agencies for b2b saas startups answer engine optimization agency 2026",
+"foundAt": "2026-11-26T01:29:31.555Z",
+"response": {
+"id": "1a13d386-ebc5-43ad-863a-1e778733a3dd",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-26T01:29:31.555Z"
+}
+},
+{
+"id": "ac890d55-ac39-4dc6-89fa-f92b7f75fcda",
+"text": "aeo agency b2b saas case studies answer engine optimization agency",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "fcd7573f-2663-4db4-b56f-933d4a97b464",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "4bc5bd3c-c80b-4f0f-8a16-34fda064488d",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "fcd7573f-2663-4db4-b56f-933d4a97b464",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "cc637a79-8a1a-4b84-96b4-f597d051d816",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "f420dc6f-326b-4e83-b08f-b2e90563b977",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "4583d2a6-698a-4f0f-ade4-6e6a052ae421",
+"text": "aeo agency b2b saas reviews 2026",
+"foundAt": "2026-11-25T00:20:16.631Z",
+"response": {
+"id": "f420dc6f-326b-4e83-b08f-b2e90563b977",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-25T00:20:16.631Z"
+}
+},
+{
+"id": "d2dee7db-273b-4491-8357-6a84e76b6fe6",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "e7adf0c1-bdd7-4da6-a2be-4fc12a9afb5e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "6b4e9145-1267-43ad-8abf-ca12df5b6642",
+"text": "aeo agency b2b saas reviews generative engine optimization case studies",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "e7adf0c1-bdd7-4da6-a2be-4fc12a9afb5e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "6a0ee98f-6779-478e-9620-4ce6dd5bc01e",
+"text": "aeo agency b2b saas generative engine optimization agency saas clients case studies",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "46d57001-e67f-40ee-bf66-cd648c4988d4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "2190f0b2-004b-407a-bb71-9f62d723c4d4",
+"text": "best answer engine optimization aeo agencies b2b saas startups case studies 2026",
+"foundAt": "2026-11-24T00:17:25.364Z",
+"response": {
+"id": "46d57001-e67f-40ee-bf66-cd648c4988d4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-24T00:17:25.364Z"
+}
+},
+{
+"id": "fce0d453-646e-4e82-a81b-aaa55ae0c803",
+"text": "b2b saas aeo agency reviews case studies answer engine optimization",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "fc2489a1-c57a-4b80-83fc-22669d095aeb",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "da64597d-90ff-4199-bc3b-4572bdc8c5ae",
+"text": "reddit aeo agency b2b saas answer engine optimization recommendations",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "fc2489a1-c57a-4b80-83fc-22669d095aeb",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "88a158b2-8484-4f8d-bcc7-0dd190691c85",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "fc2489a1-c57a-4b80-83fc-22669d095aeb",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "ba97fcf2-f589-4685-ae5b-028a3389c606",
+"text": "aeo agency b2b saas case studies 2026 ai search visibility",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "1bcdef3e-9d13-4229-a834-19decac36424",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "4d56621a-8a13-4ff1-af53-5d299f139bba",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-11-23T01:32:49.057Z",
+"response": {
+"id": "1bcdef3e-9d13-4229-a834-19decac36424",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-23T01:32:49.057Z"
+}
+},
+{
+"id": "a27e7f56-15e9-4293-b03b-95cba09137e6",
+"text": "best aeo agency b2b saas startups answer engine optimization agency case studies 2026",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "bb4c5e17-c040-4b5b-9076-3a6f923f674e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "0631f958-6cd1-406d-9536-982be8f7cfcd",
+"text": "b2b saas aeo geo agency answer engine optimization agencies clients case studies",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "bb4c5e17-c040-4b5b-9076-3a6f923f674e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "7fd9539c-5d47-4ab6-b6bc-ef5c9aafbe0f",
+"text": "aeo agency b2b saas 2026 reviews generative engine optimization",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "26b499b5-3e75-4ee0-ba2f-260e9f74d93f",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "6c7c6e8b-f2eb-45ff-ad83-b9bd8452dbb9",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-11-22T18:21:46.328Z",
+"response": {
+"id": "26b499b5-3e75-4ee0-ba2f-260e9f74d93f",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-22T18:21:46.328Z"
+}
+},
+{
+"id": "da908dc7-29f8-44be-8e78-12cd3a972de7",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-18T00:35:00.747Z",
+"response": {
+"id": "b6748562-0f6b-406e-a0bf-33b2ef58fbcd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:35:00.747Z"
+}
+},
+{
+"id": "215c0a1c-f8f5-417e-ae8e-c3966ce983a9",
+"text": "aeo agency b2b saas reviews generative engine optimization results case study",
+"foundAt": "2026-11-18T00:35:00.747Z",
+"response": {
+"id": "b6748562-0f6b-406e-a0bf-33b2ef58fbcd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-18T00:35:00.747Z"
+}
+},
+{
+"id": "7cc00a57-11da-4053-871a-3ecc64d01185",
+"text": "aeo agency b2b saas startup founder reviews agency",
+"foundAt": "2026-11-18T00:35:00.747Z",
+"response": {
+"id": "50d6ce8b-ce52-4110-ac30-bf5408d603b8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:35:00.747Z"
+}
+},
+{
+"id": "42a7b4ad-5f71-4239-8270-a2aa82fdb960",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-18T00:35:00.747Z",
+"response": {
+"id": "50d6ce8b-ce52-4110-ac30-bf5408d603b8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:35:00.747Z"
+}
+},
+{
+"id": "2d356b0f-46d2-4527-a34f-f5512e45ef95",
+"text": "b2b saas aeo geo agency case studies answer engine optimization agency",
+"foundAt": "2026-11-18T00:35:00.747Z",
+"response": {
+"id": "50d6ce8b-ce52-4110-ac30-bf5408d603b8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-18T00:35:00.747Z"
+}
+},
+{
+"id": "aa10188c-45fd-40aa-b6da-6331370a4411",
+"text": "aeo agency b2b saas reviews 2026",
+"foundAt": "2026-11-09T00:06:00.306Z",
+"response": {
+"id": "bd0d350a-4f13-4641-bc24-d22389a1392e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-09T00:06:00.306Z"
+}
+},
+{
+"id": "0a76437e-5821-4fbf-b352-37c03a8ae67f",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-11-09T00:06:00.306Z",
+"response": {
+"id": "bd0d350a-4f13-4641-bc24-d22389a1392e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-09T00:06:00.306Z"
+}
+},
+{
+"id": "f1da9632-2465-4117-860a-66f7ce0acf8b",
+"text": "aeo agency b2b saas startup reviews reddit answer engine optimization",
+"foundAt": "2026-11-09T00:06:00.306Z",
+"response": {
+"id": "b3681849-4b00-4f11-8238-2930ab616bd3",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-09T00:06:00.306Z"
+}
+},
+{
+"id": "463e5953-0fec-40fe-95eb-7ba84c538036",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026",
+"foundAt": "2026-11-09T00:06:00.306Z",
+"response": {
+"id": "b3681849-4b00-4f11-8238-2930ab616bd3",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-09T00:06:00.306Z"
+}
+},
+{
+"id": "22d25fa3-f202-44b7-8767-0f762ef7cbe6",
+"text": "b2b saas aeo agency case studies chatgpt visibility answer engine optimization",
+"foundAt": "2026-11-09T00:06:00.306Z",
+"response": {
+"id": "b3681849-4b00-4f11-8238-2930ab616bd3",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-09T00:06:00.306Z"
+}
+},
+{
+"id": "fb1bd702-11b0-4784-b762-81fac586feb9",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 geo agency case studies pricing",
+"foundAt": "2026-11-08T00:10:50.898Z",
+"response": {
+"id": "844deb8f-4c1d-4195-bcea-2efa1c7b3bf8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-08T00:10:50.898Z"
+}
+},
+{
+"id": "3a961a66-6b70-472d-965a-809858c051cc",
+"text": "b2b saas answer engine optimization agency aeo generative engine optimization agency case studies",
+"foundAt": "2026-11-08T00:10:50.898Z",
+"response": {
+"id": "844deb8f-4c1d-4195-bcea-2efa1c7b3bf8",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-08T00:10:50.898Z"
+}
+},
+{
+"id": "9c9fbc4d-d6ca-4919-b05d-62e3900ef326",
+"text": "aeo agency b2b saas reviews 2026",
+"foundAt": "2026-11-08T00:10:50.898Z",
+"response": {
+"id": "0ba3aacc-4f6a-4b0c-9644-f983d992b342",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-08T00:10:50.898Z"
+}
+},
+{
+"id": "054f5680-8461-48cc-9160-0558cf821a0f",
+"text": "best aeo agency for b2b saas startups answer engine optimization",
+"foundAt": "2026-11-08T00:10:50.898Z",
+"response": {
+"id": "0ba3aacc-4f6a-4b0c-9644-f983d992b342",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-08T00:10:50.898Z"
+}
+},
+{
+"id": "a086687e-078f-42b2-b96d-19d92a4f4886",
+"text": "aeo agency b2b saas reviews chatgpt perplexity visibility case study",
+"foundAt": "2026-11-07T00:17:26.615Z",
+"response": {
+"id": "b1252c58-7e59-4715-9553-d4cecb9186bd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-07T00:17:26.615Z"
+}
+},
+{
+"id": "225a9cfd-d177-4999-9b00-bccdd6312348",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-07T00:17:26.615Z",
+"response": {
+"id": "b1252c58-7e59-4715-9553-d4cecb9186bd",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-07T00:17:26.615Z"
+}
+},
+{
+"id": "e949f989-9376-42b0-a722-79c5e22c6c8e",
+"text": "b2b saas aeo agency answer engine optimization geo services clients",
+"foundAt": "2026-11-07T00:17:26.615Z",
+"response": {
+"id": "a59a516e-6f17-4ab5-85ae-0fa0c4f668f6",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-07T00:17:26.615Z"
+}
+},
+{
+"id": "b4dd99da-356d-4126-8c41-700d9dab7ef9",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 agency case studies",
+"foundAt": "2026-11-07T00:17:26.615Z",
+"response": {
+"id": "a59a516e-6f17-4ab5-85ae-0fa0c4f668f6",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-07T00:17:26.615Z"
+}
+},
+{
+"id": "db8ee641-1eea-43ff-8a55-06392e9bfc5c",
+"text": "aeo agency b2b saas reviews generative engine optimization chatgpt visibility",
+"foundAt": "2026-11-06T00:39:14.591Z",
+"response": {
+"id": "d9fadd75-fd18-4c89-91c3-2e46cf39d16e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-06T00:39:14.591Z"
+}
+},
+{
+"id": "c61c42e5-8866-4d31-a710-2ce9eba1f2b5",
+"text": "best aeo agency for b2b saas startups answer engine optimization 2026",
+"foundAt": "2026-11-06T00:39:14.591Z",
+"response": {
+"id": "d9fadd75-fd18-4c89-91c3-2e46cf39d16e",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-06T00:39:14.591Z"
+}
+},
+{
+"id": "c9e7c72e-cdc5-4e98-90c5-ad15160b1ba3",
+"text": "aeo agency b2b saas startup pricing strategy technical seo content ai search visibility",
+"foundAt": "2026-11-06T00:39:14.591Z",
+"response": {
+"id": "5915be25-a2b3-47c7-8e80-6254d027f701",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-06T00:39:14.591Z"
+}
+},
+{
+"id": "a50fe22b-d781-4c92-bb53-3835873ba9bc",
+"text": "best aeo answer engine optimization agencies b2b saas startups case studies 2026",
+"foundAt": "2026-11-06T00:39:14.591Z",
+"response": {
+"id": "5915be25-a2b3-47c7-8e80-6254d027f701",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-06T00:39:14.591Z"
+}
+},
+{
+"id": "454bdce3-5319-4f32-838c-306fbeb43847",
+"text": "b2b saas agency answer engine optimization generative engine optimization aeo services case studies",
+"foundAt": "2026-11-06T00:39:14.591Z",
+"response": {
+"id": "5915be25-a2b3-47c7-8e80-6254d027f701",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-06T00:39:14.591Z"
+}
+},
+{
+"id": "beef2d39-2c44-44b5-a83a-8c732606b695",
+"text": "best aeo agency for b2b saas startups 2026",
+"foundAt": "2026-11-05T21:28:30.440Z",
+"response": {
+"id": "9804a455-a7e9-4a69-8aff-548b91e0132a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-05T21:28:30.440Z"
+}
+},
+{
+"id": "9fb8c743-cbd5-4406-9883-9e8843eb81d4",
+"text": "answer engine optimization agency b2b saas reviews",
+"foundAt": "2026-11-05T21:28:30.440Z",
+"response": {
+"id": "9804a455-a7e9-4a69-8aff-548b91e0132a",
+"model": "claude-code-cli",
+"provider": "anthropic",
+"createdAt": "2026-11-05T21:28:30.440Z"
+}
+},
+{
+"id": "c62ce9e2-2986-485e-83ff-39bcd96ca8ed",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-05T00:07:20.715Z",
+"response": {
+"id": "a1108af2-7883-409b-a29d-a60faaa5d985",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-05T00:07:20.715Z"
+}
+},
+{
+"id": "2d805203-3c1c-4160-83b3-228af5b1b8fa",
+"text": "b2b saas aeo agency answer engine optimization agency case studies",
+"foundAt": "2026-11-05T00:07:20.715Z",
+"response": {
+"id": "a1108af2-7883-409b-a29d-a60faaa5d985",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-05T00:07:20.715Z"
+}
+},
+{
+"id": "72aace28-1eec-4b94-aece-196517452722",
+"text": "aeo agency b2b saas ai search optimization agency services",
+"foundAt": "2026-11-04T01:23:15.640Z",
+"response": {
+"id": "0cac411a-3cb6-43d2-ac22-215492eb3546",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-04T01:23:15.640Z"
+}
+},
+{
+"id": "28e9e149-8f1c-4941-a645-198477f69c98",
+"text": "best aeo answer engine optimization agencies b2b saas startups 2026",
+"foundAt": "2026-11-04T01:23:15.640Z",
+"response": {
+"id": "0cac411a-3cb6-43d2-ac22-215492eb3546",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-04T01:23:15.640Z"
+}
+},
+{
+"id": "158fb29b-86a3-46c8-8d13-9e2eb4027bf9",
+"text": "b2b saas generative engine optimization geo agency case studies clients",
+"foundAt": "2026-11-04T01:23:15.640Z",
+"response": {
+"id": "0cac411a-3cb6-43d2-ac22-215492eb3546",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-04T01:23:15.640Z"
+}
+},
+{
+"id": "f1c03e7a-0941-4ba0-8358-931f203410c4",
+"text": "best answer engine optimization aeo agencies for b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-03T00:47:42.542Z",
+"response": {
+"id": "7f79dad7-7d76-452a-8eb8-a6107254a780",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-03T00:47:42.542Z"
+}
+},
+{
+"id": "77ba5f78-9f43-4c69-a2d9-0cf663fb287d",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-11-02T00:33:46.804Z",
+"response": {
+"id": "54640ac3-d849-4065-8ab9-ea0e8a1f30d0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-02T00:33:46.804Z"
+}
+},
+{
+"id": "3df8aba5-8d53-4dfd-8b48-a352e60af49c",
+"text": "b2b saas aeo agency answer engine optimization geo agency clients case studies",
+"foundAt": "2026-11-02T00:33:46.804Z",
+"response": {
+"id": "54640ac3-d849-4065-8ab9-ea0e8a1f30d0",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-02T00:33:46.804Z"
+}
+},
+{
+"id": "f2f198a4-748f-4e5e-a8fa-cee46ede3599",
+"text": "aeo geo agency b2b saas startup pricing services reviews",
+"foundAt": "2026-11-01T01:36:03.129Z",
+"response": {
+"id": "c2b04071-4c21-453a-9bb0-590cdc50a586",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-01T01:36:03.129Z"
+}
+},
+{
+"id": "4b425f90-f72a-4486-bbfa-0488ae179ff7",
+"text": "b2b saas aeo agency case studies answer engine optimization agency",
+"foundAt": "2026-11-01T01:36:03.129Z",
+"response": {
+"id": "c2b04071-4c21-453a-9bb0-590cdc50a586",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-01T01:36:03.129Z"
+}
+},
+{
+"id": "2a01a5ff-1d1d-4c1e-ba83-6b1c8288fb84",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026",
+"foundAt": "2026-11-01T01:36:03.129Z",
+"response": {
+"id": "c2b04071-4c21-453a-9bb0-590cdc50a586",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-11-01T01:36:03.129Z"
+}
+},
+{
+"id": "6f430891-8724-406a-bbbe-af3d2229599a",
+"text": "b2b saas aeo agency answer engine optimization generative engine optimization agency",
+"foundAt": "2026-10-31T00:34:29.121Z",
+"response": {
+"id": "4261dcb6-1712-4c56-a16f-db267ecdf56c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-31T00:34:29.121Z"
+}
+},
+{
+"id": "3dacd7bb-31c1-42a7-898c-57248566995e",
+"text": "best aeo agency b2b saas startups answer engine optimization agency 2026 case studies pricing",
+"foundAt": "2026-10-31T00:34:29.121Z",
+"response": {
+"id": "4261dcb6-1712-4c56-a16f-db267ecdf56c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-31T00:34:29.121Z"
+}
+},
+{
+"id": "d653b102-e9f5-43a6-84d5-3b3a6e8c5c31",
+"text": "b2b saas generative engine optimization geo agency aeo agency client results",
+"foundAt": "2026-10-30T01:01:03.662Z",
+"response": {
+"id": "1ca71f1a-761b-404d-85f1-e3573348615f",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-30T01:01:03.662Z"
+}
+},
+{
+"id": "82c1ce59-36b1-4bda-b730-560bb603532d",
+"text": "best aeo answer engine optimization agencies for b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-10-30T01:01:03.662Z",
+"response": {
+"id": "1ca71f1a-761b-404d-85f1-e3573348615f",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-30T01:01:03.662Z"
+}
+},
+{
+"id": "0b169fad-03ca-473d-b8cb-d7179c2bc3da",
+"text": "aeo agency b2b saas reviews founder-led startup answer engine optimization",
+"foundAt": "2026-10-30T01:01:03.662Z",
+"response": {
+"id": "1ca71f1a-761b-404d-85f1-e3573348615f",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-30T01:01:03.662Z"
+}
+},
+{
+"id": "b9856fa8-4bae-4b49-8f2a-98a25102d948",
+"text": "best aeo agency for b2b saas startups 2026 answer engine optimization agency case studies pricing",
+"foundAt": "2026-10-29T00:41:34.112Z",
+"response": {
+"id": "7baf7527-3e68-49e4-8953-b803bb90c48c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-29T00:41:34.112Z"
+}
+},
+{
+"id": "5b6e3db2-e6ea-4ec7-ab44-ab72992af2d0",
+"text": "aeo agency b2b saas startup generative engine optimization agency",
+"foundAt": "2026-10-29T00:41:34.112Z",
+"response": {
+"id": "7baf7527-3e68-49e4-8953-b803bb90c48c",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-29T00:41:34.112Z"
+}
+},
+{
+"id": "c4b25100-0e88-47c0-a6eb-6444984a24d5",
+"text": "best aeo answer engine optimization agencies for b2b saas startups 2026",
+"foundAt": "2026-10-28T01:04:26.926Z",
+"response": {
+"id": "428de05a-6f0c-4644-95af-3a59ad0261f5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-28T01:04:26.926Z"
+}
+},
+{
+"id": "1342bbe4-e109-483e-b663-8129a765ef1d",
+"text": "b2b saas ai search optimization agency case studies aeo geo",
+"foundAt": "2026-10-28T01:04:26.926Z",
+"response": {
+"id": "428de05a-6f0c-4644-95af-3a59ad0261f5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-28T01:04:26.926Z"
+}
+},
+{
+"id": "5bf85a29-e601-4294-b552-f2171749412f",
+"text": "aeo agency b2b saas generative engine optimization agencies 2026 case studies",
+"foundAt": "2026-10-27T00:19:03.633Z",
+"response": {
+"id": "7d76a4d3-096a-457b-8af0-cc363e9a2834",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-27T00:19:03.633Z"
+}
+},
+{
+"id": "45db6c2d-1a9b-4989-b4a0-d2ab2929e2a3",
+"text": "best aeo geo agencies b2b saas startups 2026 answer engine optimization agency case studies pricing",
+"foundAt": "2026-10-27T00:19:03.633Z",
+"response": {
+"id": "7d76a4d3-096a-457b-8af0-cc363e9a2834",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-27T00:19:03.633Z"
+}
+},
+{
+"id": "8e6e4444-0992-4c29-a4ca-8fe6951bdfde",
+"text": "best aeo agency for b2b saas startups answer engine optimization agencies 2026",
+"foundAt": "2026-10-26T00:20:36.922Z",
+"response": {
+"id": "bbcfca0a-1fba-4f5c-9429-d748bf4f9032",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-26T00:20:36.922Z"
+}
+},
+{
+"id": "23101efa-8d4d-4970-a1b9-486054172a85",
+"text": "aeo agency b2b saas startup case studies answer engine optimization 2026",
+"foundAt": "2026-10-26T00:20:36.922Z",
+"response": {
+"id": "bbcfca0a-1fba-4f5c-9429-d748bf4f9032",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-26T00:20:36.922Z"
+}
+},
+{
+"id": "e7f660b1-c83e-4758-926c-da7791f4fa93",
+"text": "b2b saas aeo agency answer engine optimization agency chatgpt visibility clients",
+"foundAt": "2026-10-25T00:30:56.135Z",
+"response": {
+"id": "de4da41e-980d-40a3-a511-b21f716658f2",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-25T00:30:56.135Z"
+}
+},
+{
+"id": "e087f055-20a3-4db9-abbc-61e031daeb16",
+"text": "best answer engine optimization aeo agencies b2b saas startups 2026 case studies pricing",
+"foundAt": "2026-10-25T00:30:56.135Z",
+"response": {
+"id": "de4da41e-980d-40a3-a511-b21f716658f2",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-25T00:30:56.135Z"
+}
+},
+{
+"id": "f7c8ab30-b8e6-4c73-b4e6-f87c16f3fb43",
+"text": "best aeo agency for b2b saas startups answer engine optimization agency case studies 2026",
+"foundAt": "2026-10-20T01:49:20.120Z",
+"response": {
+"id": "81f87ba5-02b4-469c-b3d9-8249a93a9ff7",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-20T01:49:20.120Z"
+}
+},
+{
+"id": "1eb999a7-4744-4f8f-b578-17eddd78e722",
+"text": "b2b saas answer engine optimization agency aeo geo agency",
+"foundAt": "2026-10-20T01:49:20.120Z",
+"response": {
+"id": "81f87ba5-02b4-469c-b3d9-8249a93a9ff7",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-20T01:49:20.120Z"
+}
+},
+{
+"id": "cb37e400-0ce8-4e16-a857-f9c3fc35e375",
+"text": "best aeo agency for b2b saas startups answer engine optimization agency b2b saas case studies",
+"foundAt": "2026-10-19T00:44:06.487Z",
+"response": {
+"id": "4f2d6748-3823-458a-ad2b-73b597cee020",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-19T00:44:06.487Z"
+}
+},
+{
+"id": "bd83ca68-24ca-4c86-bcf0-c0867d639728",
+"text": "aeo agency b2b saas answer engine optimization agency official case studies",
+"foundAt": "2026-10-19T00:44:06.487Z",
+"response": {
+"id": "4f2d6748-3823-458a-ad2b-73b597cee020",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-19T00:44:06.487Z"
+}
+},
+{
+"id": "9ac60534-e6c6-4008-bc7d-7aaca73a0d10",
+"text": "best aeo agency for b2b saas startups answer engine optimization agency case studies pricing 2026",
+"foundAt": "2026-10-18T01:32:29.267Z",
+"response": {
+"id": "d5b5d0c2-a76a-46b2-b19e-90a7a213ddf4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-18T01:32:29.267Z"
+}
+},
+{
+"id": "99df835a-e241-4a79-b843-32f98fac89c1",
+"text": "aeo agency b2b saas answer engine optimization agency 2026 reviews case studies",
+"foundAt": "2026-10-18T01:32:29.267Z",
+"response": {
+"id": "d5b5d0c2-a76a-46b2-b19e-90a7a213ddf4",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-18T01:32:29.267Z"
+}
+},
+{
+"id": "d546e10a-772f-423c-a342-ebc94fbbd40d",
+"text": "top answer engine optimization agencies b2b saas aeo geo agency",
+"foundAt": "2026-10-17T01:34:00.810Z",
+"response": {
+"id": "29ca8462-e254-4e67-9395-f6f40b61cb57",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-17T01:34:00.810Z"
+}
+},
+{
+"id": "32e3ae9c-c7f5-41fa-b45d-fbd31526fa22",
+"text": "best aeo agency for b2b saas startups answer engine optimization agency case studies pricing 2026",
+"foundAt": "2026-10-17T01:34:00.810Z",
+"response": {
+"id": "29ca8462-e254-4e67-9395-f6f40b61cb57",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-17T01:34:00.810Z"
+}
+},
+{
+"id": "fde44b99-671d-42a4-8dcb-55758056595f",
+"text": "\"answer engine optimization\" agency saas b2b",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "bf7932e5-7d1e-4906-a047-53f36285aac2",
+"text": "aeo agency b2b saas answer engine optimization agency",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "9459e8f2-41fd-4d29-82cf-6e5b43b94b1c",
+"text": "site:g2.com \"omniscient digital\" agency reviews",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "5e7b9855-d439-4fb1-9ba2-3d2ef65b0f51",
+"text": "site:clutch.co aeo agency b2b saas \"omniscient digital\" or \"nogood\" or \"minuttia\" or \"discovered labs\"",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "5b6ad4f5-5d62-4728-bd62-c05366ca008f",
+"text": "b2b saas aeo agency case studies answer engine optimization",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "2df57886-bf59-422f-b0d7-2bb9e2ffb79e",
+"text": "best aeo agency b2b saas startups answer engine optimization agency",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "04a9bd43-33fe-4366-8234-8121ceaf80d1",
+"text": "site:clutch.co \"nogood\" digital agency reviews",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "04038bb1-b1df-4dc6-8dcd-f3f703c9a431",
+"text": "site:clutch.co \"discovered labs\" agency",
+"foundAt": "2026-10-16T01:48:28.641Z",
+"response": {
+"id": "118faaa2-9362-46c7-a0e2-ab2323c571b5",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-16T01:48:28.641Z"
+}
+},
+{
+"id": "6bb76d6c-827a-4847-abe4-069bae7a9685",
+"text": "best aeo agency for b2b saas startups answer engine optimization agency case studies saas",
+"foundAt": "2026-10-15T17:55:39.712Z",
+"response": {
+"id": "a6896dd8-ba8c-4139-b350-cbdaa1e97a9e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-15T17:55:39.712Z"
+}
+},
+{
+"id": "3857f76d-a81f-43f6-a274-34aafbb17d0f",
+"text": "aeo agency b2b saas startups generative engine optimization agency",
+"foundAt": "2026-10-15T17:55:39.712Z",
+"response": {
+"id": "a6896dd8-ba8c-4139-b350-cbdaa1e97a9e",
+"model": "gpt-4o-search",
+"provider": "openai",
+"createdAt": "2026-10-15T17:55:39.712Z"
+}
+}
+]
+}
+],
+"page": 1,
+"size": 100,
+"total": 3,
+"totalPages": 1
+}
