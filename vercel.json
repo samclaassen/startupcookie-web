@@ -3,6 +3,17 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.startupcookie.com"
+        }
+      ],
+      "destination": "https://startupcookie.com/:path",
+      "statusCode": 301
+    },
+    {
       "source": "/services/content-agents/",
       "destination": "/services/gtm-agents/",
       "statusCode": 301
