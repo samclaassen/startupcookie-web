@@ -124,7 +124,10 @@ def amounts(prose):
         # company size, funding or results, not a price: "$5M-$50M ARR", "$2M raised", amounts of $1M or more
         if v >= 1e6 or NOT_PRICE_RE.search(tail):
             continue
-        out.append((v, bool(MONTHLY_RE.search(tail))))
+        mo = MONTHLY_RE.search(tail)
+        if mo and re.search(r"year|annual|/\s?yr", tail[:mo.end()], re.I):
+            mo = None
+        out.append((v, bool(mo)))
     return out
 
 
@@ -158,6 +161,11 @@ def load_domains(path):
 
 
 def is_list_page(c):
+    """A ranking or comparison page: never a homepage; otherwise Promptwatch's contentType says
+    LISTICLE or COMPARISON, or the URL or title reads as a list ("best", "top 10", "agencies")."""
+    path = re.sub(r"^https?://[^/]+", "", c["url"]).split("?")[0].split("#")[0]
+    if path in ("", "/"):
+        return False
     if c.get("contentType") in ("LISTICLE", "COMPARISON"):
         return True
     return bool(LIST_URL_RE.search(c["url"].split("?")[0])) or bool(LIST_TITLE_RE.search(c.get("title") or ""))
@@ -266,6 +274,24 @@ def main():
                     for n, k in sorted(cnt.items(), key=lambda t: (-t[1], t[0]))[:15]],
             "credit_only_mentions": sum(len(p["credit_only"]) for p in ps),
         }
+    # how often an answer naming an agency also cites that agency's own website
+    own = {}
+    for line in open(os.path.join(HERE, "rules", "agency_domains.txt"), encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            n, ds = line.split(" = ")
+            own[n] = set(d.strip() for d in ds.split("|"))
+    R["agency_own_site_cited"] = {}
+    for code in L.ENGINE_ORDER:
+        ps = sel(code)
+        R["agency_own_site_cited"][code] = []
+        for t in R["agencies"][code]["top"][:6]:
+            n = t["name"]
+            if n not in own:
+                continue
+            naming = [p for p in ps if n in p["agencies"]]
+            k = sum(1 for p in naming if own[n] & set(p["domains"]))
+            R["agency_own_site_cited"][code].append({"name": n, "answers_naming": len(naming), "also_cite_own_site": k})
     # per question, overall
     R["agencies_by_question"] = {}
     for qq in L.QUESTION_ORDER:
@@ -312,6 +338,10 @@ def main():
                               "share_of_citing_answers": pct(len(type_ans[t]), with_c)} for t, lab in SOURCE_TYPES],
         }
     R["citations"]["unlabelled_domains"] = dict(unknown)
+    page_type = {}
+    for r, c, t in cit_rows:
+        page_type.setdefault(L.normalise_url(c["url"]), t)
+    R["citations"]["top15_pages_by_type"] = dict(collections.Counter(page_type[t["url"]] for t in R["citations"]["all"]["top_pages"][:15]))
     lists = [(r, c) for r, c, t in cit_rows if t in ("agency_list", "independent_list")]
     R["citations"]["list_citations_share_all"] = pct(len(lists), len(cit_rows))
     # StartupCookie's own pages ever cited?
@@ -333,6 +363,7 @@ def main():
         other = [v for p in ps for v, m in p["amounts"] if not m]
         R["prices"][code] = {
             "answers": len(ps), "answers_with_price": len(withp), "share": pct(len(withp), len(ps)),
+            "amounts_total": len(monthly) + len(other),
             "answers_with_monthly_price": sum(1 for p in ps if any(m for _, m in p["amounts"])),
             "monthly_amounts": {"n": len(monthly), "min": min(monthly) if monthly else None, "p25": _q(monthly, .25),
                                 "median": _q(monthly, .5), "p75": _q(monthly, .75), "max": max(monthly) if monthly else None},

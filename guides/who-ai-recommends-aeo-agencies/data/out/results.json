@@ -658,6 +658,131 @@
    "credit_only_mentions": 1
   }
  },
+ "agency_own_site_cited": {
+  "claude_code": [
+   {
+    "name": "NoGood",
+    "answers_naming": 51,
+    "also_cite_own_site": 2
+   },
+   {
+    "name": "Optimist",
+    "answers_naming": 46,
+    "also_cite_own_site": 18
+   },
+   {
+    "name": "LoudFace",
+    "answers_naming": 38,
+    "also_cite_own_site": 36
+   },
+   {
+    "name": "Discovered Labs",
+    "answers_naming": 31,
+    "also_cite_own_site": 19
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 31,
+    "also_cite_own_site": 13
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 28,
+    "also_cite_own_site": 15
+   }
+  ],
+  "chatgpt": [
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 45,
+    "also_cite_own_site": 41
+   },
+   {
+    "name": "Discovered Labs",
+    "answers_naming": 39,
+    "also_cite_own_site": 37
+   },
+   {
+    "name": "NoGood",
+    "answers_naming": 37,
+    "also_cite_own_site": 29
+   },
+   {
+    "name": "iPullRank",
+    "answers_naming": 28,
+    "also_cite_own_site": 21
+   },
+   {
+    "name": "RevenueZen",
+    "answers_naming": 27,
+    "also_cite_own_site": 24
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 19,
+    "also_cite_own_site": 16
+   }
+  ],
+  "google_aio": [
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 27,
+    "also_cite_own_site": 2
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 22,
+    "also_cite_own_site": 5
+   },
+   {
+    "name": "Omnius",
+    "answers_naming": 16,
+    "also_cite_own_site": 1
+   },
+   {
+    "name": "Growth Sprints",
+    "answers_naming": 14,
+    "also_cite_own_site": 14
+   },
+   {
+    "name": "AEO Engine",
+    "answers_naming": 13,
+    "also_cite_own_site": 13
+   },
+   {
+    "name": "Optimist",
+    "answers_naming": 13,
+    "also_cite_own_site": 9
+   }
+  ],
+  "claude_chat": [
+   {
+    "name": "Single Grain",
+    "answers_naming": 24,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "First Page Sage",
+    "answers_naming": 12,
+    "also_cite_own_site": 7
+   },
+   {
+    "name": "Omniscient Digital",
+    "answers_naming": 10,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "Victorious",
+    "answers_naming": 7,
+    "also_cite_own_site": 0
+   },
+   {
+    "name": "Previsible",
+    "answers_naming": 5,
+    "also_cite_own_site": 0
+   }
+  ]
+ },
  "agencies_by_question": {
   "b2b_saas": {
    "answers": 79,
@@ -946,27 +1071,27 @@
     {
      "type": "agency_list",
      "label": "Agency-written list",
-     "citations": 1532,
-     "share_of_citations": 52.6,
-     "distinct_pages": 345,
+     "citations": 1458,
+     "share_of_citations": 50.1,
+     "distinct_pages": 332,
      "answers_citing": 215,
      "share_of_citing_answers": 96.0
     },
     {
      "type": "independent_list",
      "label": "List or directory not written by an agency",
-     "citations": 627,
+     "citations": 626,
      "share_of_citations": 21.5,
-     "distinct_pages": 137,
+     "distinct_pages": 136,
      "answers_citing": 180,
      "share_of_citing_answers": 80.4
     },
     {
      "type": "agency_site",
      "label": "Agency's own site (other pages)",
-     "citations": 517,
-     "share_of_citations": 17.8,
-     "distinct_pages": 179,
+     "citations": 591,
+     "share_of_citations": 20.3,
+     "distinct_pages": 192,
      "answers_citing": 137,
      "share_of_citing_answers": 61.2
     },
@@ -1009,9 +1134,9 @@
     {
      "type": "other",
      "label": "Other (software vendors' other pages, reference sites, unrelated)",
-     "citations": 74,
-     "share_of_citations": 2.5,
-     "distinct_pages": 38,
+     "citations": 75,
+     "share_of_citations": 2.6,
+     "distinct_pages": 39,
      "answers_citing": 49,
      "share_of_citing_answers": 21.9
     }
@@ -1418,9 +1543,9 @@
     {
      "type": "agency_list",
      "label": "Agency-written list",
-     "citations": 889,
-     "share_of_citations": 50.8,
-     "distinct_pages": 224,
+     "citations": 816,
+     "share_of_citations": 46.6,
+     "distinct_pages": 211,
      "answers_citing": 71,
      "share_of_citing_answers": 100.0
     },
@@ -1436,9 +1561,9 @@
     {
      "type": "agency_site",
      "label": "Agency's own site (other pages)",
-     "citations": 402,
-     "share_of_citations": 23.0,
-     "distinct_pages": 137,
+     "citations": 475,
+     "share_of_citations": 27.1,
+     "distinct_pages": 150,
      "answers_citing": 66,
      "share_of_citing_answers": 93.0
     },
@@ -1654,27 +1779,27 @@
     {
      "type": "agency_list",
      "label": "Agency-written list",
-     "citations": 191,
-     "share_of_citations": 37.7,
-     "distinct_pages": 77,
+     "citations": 190,
+     "share_of_citations": 37.5,
+     "distinct_pages": 76,
      "answers_citing": 59,
      "share_of_citing_answers": 86.8
     },
     {
      "type": "independent_list",
      "label": "List or directory not written by an agency",
-     "citations": 67,
-     "share_of_citations": 13.2,
-     "distinct_pages": 29,
+     "citations": 66,
+     "share_of_citations": 13.0,
+     "distinct_pages": 28,
      "answers_citing": 39,
      "share_of_citing_answers": 57.4
     },
     {
      "type": "agency_site",
      "label": "Agency's own site (other pages)",
-     "citations": 70,
-     "share_of_citations": 13.8,
-     "distinct_pages": 36,
+     "citations": 71,
+     "share_of_citations": 14.0,
+     "distinct_pages": 37,
      "answers_citing": 39,
      "share_of_citing_answers": 57.4
     },
@@ -1717,9 +1842,9 @@
     {
      "type": "other",
      "label": "Other (software vendors' other pages, reference sites, unrelated)",
-     "citations": 35,
-     "share_of_citations": 6.9,
-     "distinct_pages": 17,
+     "citations": 36,
+     "share_of_citations": 7.1,
+     "distinct_pages": 18,
      "answers_citing": 18,
      "share_of_citing_answers": 26.5
     }
@@ -1962,7 +2087,12 @@
    ]
   },
   "unlabelled_domains": {},
-  "list_citations_share_all": 74.1,
+  "top15_pages_by_type": {
+   "independent_list": 3,
+   "agency_list": 10,
+   "agency_site": 2
+  },
+  "list_citations_share_all": 71.6,
   "startupcookie_pages_cited": []
  },
  "warning": {
@@ -1997,17 +2127,18 @@
    "answers": 278,
    "answers_with_price": 167,
    "share": 60.1,
+   "amounts_total": 933,
    "answers_with_monthly_price": 158,
    "monthly_amounts": {
-    "n": 612,
+    "n": 611,
     "min": 29.0,
     "p25": 2500,
-    "median": 5000,
+    "median": 4999,
     "p75": 10000,
-    "max": 120000.0
+    "max": 30000.0
    },
    "other_amounts": {
-    "n": 321,
+    "n": 322,
     "min": 37.0,
     "median": 5000,
     "max": 120000.0
@@ -2017,19 +2148,20 @@
    "answers": 69,
    "answers_with_price": 66,
    "share": 95.7,
+   "amounts_total": 246,
    "answers_with_monthly_price": 63,
    "monthly_amounts": {
-    "n": 226,
+    "n": 225,
     "min": 129.0,
     "p25": 2500,
     "median": 4000,
     "p75": 12000,
-    "max": 120000.0
+    "max": 25000.0
    },
    "other_amounts": {
-    "n": 20,
+    "n": 21,
     "min": 37.0,
-    "median": 9250,
+    "median": 10000,
     "max": 120000.0
    }
   },
@@ -2037,6 +2169,7 @@
    "answers": 71,
    "answers_with_price": 66,
    "share": 93.0,
+   "amounts_total": 582,
    "answers_with_monthly_price": 61,
    "monthly_amounts": {
     "n": 287,
@@ -2057,6 +2190,7 @@
    "answers": 68,
    "answers_with_price": 34,
    "share": 50.0,
+   "amounts_total": 103,
    "answers_with_monthly_price": 33,
    "monthly_amounts": {
     "n": 97,
@@ -2077,6 +2211,7 @@
    "answers": 70,
    "answers_with_price": 1,
    "share": 1.4,
+   "amounts_total": 2,
    "answers_with_monthly_price": 1,
    "monthly_amounts": {
     "n": 2,

@@ -41,3 +41,9 @@ After the fixes the script's output agrees with my reading on all 20 answers
 Promptwatch's own `mentionedOurBrand` flag marks one answer (82f5709a, Claude without search,
 Nov 19). Its text does not contain "StartupCookie" or "Startup Cookie", and it cites nothing,
 so the study counts 0.
+
+## Later fixes, found while writing the page (Dec 5)
+
+- A homepage is never a list page (Promptwatch had marked discoveredlabs.com's homepage as a
+  listicle).
+- A dollar amount followed by "a year" before "per month" is not monthly.

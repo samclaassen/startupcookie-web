@@ -124,14 +124,14 @@
 
 | Type | Citations | Share of citations | Answers citing | Share of citing answers |
 |---|---|---|---|---|
-| Agency-written list | 1532 | 52.6% | 215 | 96.0% |
-| List or directory not written by an agency | 627 | 21.5% | 180 | 80.4% |
-| Agency's own site (other pages) | 517 | 17.8% | 137 | 61.2% |
+| Agency-written list | 1458 | 50.1% | 215 | 96.0% |
+| List or directory not written by an agency | 626 | 21.5% | 180 | 80.4% |
+| Agency's own site (other pages) | 591 | 20.3% | 137 | 61.2% |
 | Reddit | 54 | 1.9% | 51 | 22.8% |
 | YouTube | 63 | 2.2% | 40 | 17.9% |
 | LinkedIn | 35 | 1.2% | 28 | 12.5% |
 | News and media (other pages) | 10 | 0.3% | 10 | 4.5% |
-| Other (software vendors' other pages, reference sites, unrelated) | 74 | 2.5% | 49 | 21.9% |
+| Other (software vendors' other pages, reference sites, unrelated) | 75 | 2.6% | 49 | 21.9% |
 
 Top pages (All four engines):
 
@@ -202,9 +202,9 @@ Top domains (Claude (Claude Code, live search)):
 
 | Type | Citations | Share of citations | Answers citing | Share of citing answers |
 |---|---|---|---|---|
-| Agency-written list | 889 | 50.8% | 71 | 100.0% |
+| Agency-written list | 816 | 46.6% | 71 | 100.0% |
 | List or directory not written by an agency | 429 | 24.5% | 71 | 100.0% |
-| Agency's own site (other pages) | 402 | 23.0% | 66 | 93.0% |
+| Agency's own site (other pages) | 475 | 27.1% | 66 | 93.0% |
 | Reddit | 0 | 0.0% | 0 | 0.0% |
 | YouTube | 0 | 0.0% | 0 | 0.0% |
 | LinkedIn | 2 | 0.1% | 2 | 2.8% |
@@ -241,14 +241,14 @@ Top domains (ChatGPT (search)):
 
 | Type | Citations | Share of citations | Answers citing | Share of citing answers |
 |---|---|---|---|---|
-| Agency-written list | 191 | 37.7% | 59 | 86.8% |
-| List or directory not written by an agency | 67 | 13.2% | 39 | 57.4% |
-| Agency's own site (other pages) | 70 | 13.8% | 39 | 57.4% |
+| Agency-written list | 190 | 37.5% | 59 | 86.8% |
+| List or directory not written by an agency | 66 | 13.0% | 39 | 57.4% |
+| Agency's own site (other pages) | 71 | 14.0% | 39 | 57.4% |
 | Reddit | 48 | 9.5% | 45 | 66.2% |
 | YouTube | 63 | 12.4% | 40 | 58.8% |
 | LinkedIn | 26 | 5.1% | 19 | 27.9% |
 | News and media (other pages) | 7 | 1.4% | 7 | 10.3% |
-| Other (software vendors' other pages, reference sites, unrelated) | 35 | 6.9% | 18 | 26.5% |
+| Other (software vendors' other pages, reference sites, unrelated) | 36 | 7.1% | 18 | 26.5% |
 
 Top pages (Google AI Overviews):
 
@@ -337,8 +337,8 @@ Top domains (Claude (chat model, search off)):
 
 | Engine | Answers quoting a dollar amount | Answers quoting a monthly amount | Monthly amounts: min / p25 / median / p75 / max |
 |---|---|---|---|
-| All four engines | 167 of 278 (60.1%) | 158 | 29.0 / 2500 / 5000 / 10000 / 120000.0 (n=612) |
-| Claude (Claude Code, live search) | 66 of 69 (95.7%) | 63 | 129.0 / 2500 / 4000 / 12000 / 120000.0 (n=226) |
+| All four engines | 167 of 278 (60.1%) | 158 | 29.0 / 2500 / 4999 / 10000 / 30000.0 (n=611) |
+| Claude (Claude Code, live search) | 66 of 69 (95.7%) | 63 | 129.0 / 2500 / 4000 / 12000 / 25000.0 (n=225) |
 | ChatGPT (search) | 66 of 71 (93.0%) | 61 | 200.0 / 3000 / 5000 / 10000 / 30000.0 (n=287) |
 | Google AI Overviews | 34 of 68 (50.0%) | 33 | 29.0 / 1597 / 3000 / 7500 / 25000.0 (n=97) |
 | Claude (chat model, search off) | 1 of 70 (1.4%) | 1 | 29.0 / 46 / 64 / 82 / 99.0 (n=2) |
