@@ -75,7 +75,7 @@
     .article-body .table-scroll table { margin: 0; }
     .article-body table.price-table { font-size: 15px; }
     .article-body table.price-table th, .article-body table.price-table td { padding: 8px 10px; }
-    .article-body td a { overflow-wrap: anywhere; }
+    .article-body table.price-table td:last-child { min-width: 80px; }
   </style>
 <!-- Site-wide Organization schema (identical on every page) -->
   <script type="application/ld+json">
@@ -255,26 +255,26 @@
     <tr><th>Agency</th><th>Model</th><th>Starting price</th><th>Minimum term</th><th>Source</th></tr>
   </thead>
   <tbody>
-    <tr><td>AEO Engine</td><td>Monthly retainer, 3 tiers</td><td>$1,597/mo (Growth); Enterprise from $10,000/mo</td><td>90-day initial term, billed monthly</td><td><a href="https://aeoengine.ai/pricing">aeoengine.ai</a></td></tr>
-    <tr><td>Arobis AI</td><td>Monthly retainer; paid audit</td><td>$2,500/mo; single-domain audit $399</td><td>3 months, then month to month</td><td><a href="https://arobis.ai/pricing">arobis.ai</a></td></tr>
-    <tr><td>RevenueZen</td><td>Monthly retainer, tiered</td><td>$3,000/mo</td><td>Month to month (6- and 12-month discounts)</td><td><a href="https://revenuezen.com/pricing/">revenuezen.com</a></td></tr>
-    <tr><td>WebFX</td><td>AI SEO retainer, 7 tiers priced by prompts tracked</td><td>$3,000/mo (Bronze) up to $68,250/mo</td><td>6 months</td><td><a href="https://www.webfx.com/seo/pricing/ai-seo/">webfx.com</a></td></tr>
-    <tr><td>Optimist</td><td>Advisory or full-service retainer</td><td>$3,000/mo advisory; $4,000/mo full service</td><td>Month to month</td><td><a href="https://www.yesoptimist.com/seo-monthly-retainer/">yesoptimist.com</a></td></tr>
-    <tr><td>GrowPad</td><td>SEO and GEO in one retainer</td><td>$3,000/mo (EU €2,700 to €6,000/mo)</td><td>Not stated</td><td><a href="https://growpad.pro/saas-seo-geo-agency-pricing/">growpad.pro</a></td></tr>
-    <tr><td>LoudFace</td><td>Monthly retainer, 3 tiers</td><td>$5,000/mo</td><td>Not stated; fixed-scope work runs inside a 3-month minimum</td><td><a href="https://www.loudface.co/pricing">loudface.co</a></td></tr>
-    <tr><td>DerivateX</td><td>Monthly retainer, 3 tiers; diagnostic</td><td>$5,000/mo plus $1,000 to $1,200/mo off-site budget; $3,500 diagnostic</td><td>90-day pilot; 6 months on the $12,000 tier</td><td><a href="https://derivatex.agency/pricing/">derivatex.agency</a></td></tr>
-    <tr><td>Rock the Rankings</td><td>Monthly retainer, 3 tiers; audit options</td><td>$5,500/mo on the 90-day rate ($500/mo more month to month); $500 Power Hour; 30-day sprint from $10,000</td><td>Month to month available</td><td><a href="https://www.rocktherankings.com/pricing/">rocktherankings.com</a></td></tr>
-    <tr><td>First Page Sage</td><td>Monthly deliverable credits</td><td>$6,000 to $12,000/mo</td><td>Month to month</td><td><a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">firstpagesage.com</a></td></tr>
-    <tr><td>Discovered Labs</td><td>Monthly retainer, 3 tiers; diagnostic</td><td>€6,995/mo on a 6-month commitment (€1,000/mo more month to month); €4,370 diagnostic</td><td>Month to month by default, 30 days' notice</td><td><a href="https://discoveredlabs.com/pricing">discoveredlabs.com</a></td></tr>
-    <tr><td>Omniscient Digital</td><td>Custom full-service engagement</td><td>From $120,000/year</td><td>Not published</td><td><a href="https://beomniscient.com/ai-info/">beomniscient.com</a></td></tr>
-    <tr><td>iPullRank</td><td>Tiered programs (Emerging tier for early-stage companies)</td><td>$30,000 to $150,000 for the Emerging tier (period not stated)</td><td>Not stated; built around a 90-day action plan</td><td><a href="https://ipullrank.com/ai-search/emerging">ipullrank.com</a></td></tr>
-    <tr><td>Infrasity</td><td>Monthly retainer (developer-focused content and GEO)</td><td>Not published</td><td>Unclear: the page says "no upfront commitment" and also lists a 3- to 6-month minimum</td><td><a href="https://www.infrasity.com/pricing">infrasity.com</a></td></tr>
-    <tr><td>NoGood</td><td>Starts with an AI visibility audit</td><td>Not published (depends on prompts, markets and platforms)</td><td>Not published</td><td><a href="https://nogood.io/answer-engine-optimization-aeo/">nogood.io</a></td></tr>
-    <tr><td>Siege Media</td><td>GEO program</td><td>Not published</td><td>Not published</td><td><a href="https://www.siegemedia.com/services/geo">siegemedia.com</a></td></tr>
-    <tr><td>Omnius</td><td>GEO and SEO agency</td><td>Not published</td><td>Not published</td><td><a href="https://www.omnius.so/">omnius.so</a></td></tr>
-    <tr><td>Minuttia</td><td>GEO agency</td><td>Not published</td><td>Not published</td><td><a href="https://minuttia.com/geo-agency/">minuttia.com</a></td></tr>
-    <tr><td>Growth Sprints</td><td>Short marketing sprints (consultant)</td><td>Not published</td><td>Not published</td><td><a href="https://growthsprints.co/">growthsprints.co</a></td></tr>
-    <tr><td>StartupCookie (us)</td><td>Monthly program</td><td>From $5,000/mo</td><td>Month to month</td><td><a href="/#pricing">startupcookie.com</a></td></tr>
+    <tr><td>AEO Engine</td><td>Monthly retainer, 3 tiers</td><td>$1,597/mo (Growth); Enterprise from $10,000/mo</td><td>90-day initial term, billed monthly</td><td><a href="https://aeoengine.ai/pricing">Pricing page</a></td></tr>
+    <tr><td>Arobis AI</td><td>Monthly retainer; paid audit</td><td>$2,500/mo; single-domain audit $399</td><td>3 months, then month to month</td><td><a href="https://arobis.ai/pricing">Pricing page</a></td></tr>
+    <tr><td>RevenueZen</td><td>Monthly retainer, tiered</td><td>$3,000/mo</td><td>Month to month (6- and 12-month discounts)</td><td><a href="https://revenuezen.com/pricing/">Pricing page</a></td></tr>
+    <tr><td>WebFX</td><td>AI SEO retainer, 7 tiers priced by prompts tracked</td><td>$3,000/mo (Bronze) up to $68,250/mo</td><td>6 months</td><td><a href="https://www.webfx.com/seo/pricing/ai-seo/">Pricing page</a></td></tr>
+    <tr><td>Optimist</td><td>Advisory or full-service retainer</td><td>$3,000/mo advisory; $4,000/mo full service</td><td>Month to month</td><td><a href="https://www.yesoptimist.com/seo-monthly-retainer/">Source page</a></td></tr>
+    <tr><td>GrowPad</td><td>SEO and GEO in one retainer</td><td>$3,000/mo (EU €2,700 to €6,000/mo)</td><td>Not stated</td><td><a href="https://growpad.pro/saas-seo-geo-agency-pricing/">Pricing page</a></td></tr>
+    <tr><td>LoudFace</td><td>Monthly retainer, 3 tiers</td><td>$5,000/mo</td><td>Not stated; fixed-scope work runs inside a 3-month minimum</td><td><a href="https://www.loudface.co/pricing">Pricing page</a></td></tr>
+    <tr><td>DerivateX</td><td>Monthly retainer, 3 tiers; diagnostic</td><td>$5,000/mo plus $1,000 to $1,200/mo off-site budget; $3,500 diagnostic</td><td>90-day pilot; 6 months on the $12,000 tier</td><td><a href="https://derivatex.agency/pricing/">Pricing page</a></td></tr>
+    <tr><td>Rock the Rankings</td><td>Monthly retainer, 3 tiers; audit options</td><td>$5,500/mo on the 90-day rate ($500/mo more month to month); $500 Power Hour; 30-day sprint from $10,000</td><td>Month to month available</td><td><a href="https://www.rocktherankings.com/pricing/">Pricing page</a></td></tr>
+    <tr><td>First Page Sage</td><td>Monthly deliverable credits</td><td>$6,000 to $12,000/mo</td><td>Month to month</td><td><a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">Pricing page</a></td></tr>
+    <tr><td>Discovered Labs</td><td>Monthly retainer, 3 tiers; diagnostic</td><td>€6,995/mo on a 6-month commitment (€1,000/mo more month to month); €4,370 diagnostic</td><td>Month to month by default, 30 days' notice</td><td><a href="https://discoveredlabs.com/pricing">Pricing page</a></td></tr>
+    <tr><td>Omniscient Digital</td><td>Custom full-service engagement</td><td>From $120,000/year</td><td>Not published</td><td><a href="https://beomniscient.com/ai-info/">Source page</a></td></tr>
+    <tr><td>iPullRank</td><td>Tiered programs (Emerging tier for early-stage companies)</td><td>$30,000 to $150,000 for the Emerging tier (period not stated)</td><td>Not stated; built around a 90-day action plan</td><td><a href="https://ipullrank.com/ai-search/emerging">Source page</a></td></tr>
+    <tr><td>Infrasity</td><td>Monthly retainer (developer-focused content and GEO)</td><td>Not published</td><td>Unclear: the page says "no upfront commitment" and also lists a 3- to 6-month minimum</td><td><a href="https://www.infrasity.com/pricing">Pricing page</a></td></tr>
+    <tr><td>NoGood</td><td>Starts with an AI visibility audit</td><td>Not published (depends on prompts, markets and platforms)</td><td>Not published</td><td><a href="https://nogood.io/answer-engine-optimization-aeo/">Source page</a></td></tr>
+    <tr><td>Siege Media</td><td>GEO program</td><td>Not published</td><td>Not published</td><td><a href="https://www.siegemedia.com/services/geo">Source page</a></td></tr>
+    <tr><td>Omnius</td><td>GEO and SEO agency</td><td>Not published</td><td>Not published</td><td><a href="https://www.omnius.so/">Source page</a></td></tr>
+    <tr><td>Minuttia</td><td>GEO agency</td><td>Not published</td><td>Not published</td><td><a href="https://minuttia.com/geo-agency/">Source page</a></td></tr>
+    <tr><td>Growth Sprints</td><td>Short marketing sprints (consultant)</td><td>Not published</td><td>Not published</td><td><a href="https://growthsprints.co/">Source page</a></td></tr>
+    <tr><td>StartupCookie (us)</td><td>Monthly program</td><td>From $5,000/mo</td><td>Month to month</td><td><a href="/#pricing">Pricing page</a></td></tr>
   </tbody>
 </table>
 </div>
