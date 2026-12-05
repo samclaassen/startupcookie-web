@@ -77,6 +77,7 @@ is built from `sitemap.xml`. Change both in the same commit:
 1. Start a new page from a copy of a similar page, so it keeps the shared footer and its **All pages** link.
 2. Add (or remove) the page's `<url>` entry in `sitemap.xml`.
 3. Regenerate the list: `node scripts/build-all-pages.mjs` (Node 18+). Commit the updated `all-pages/index.html` with the page.
+4. If the page uses styling classes no other page uses, rebuild the stylesheet: `bash scripts/build-css.sh`. Commit `assets/tailwind.css` with the page (see **Styles** below).
 
 `node scripts/build-all-pages.mjs --check` changes nothing. It reports an out-of-date list,
 sitemap entries without a page, and pages missing from `sitemap.xml` or the footer link.
@@ -90,6 +91,20 @@ nothing to do when you edit text. They are not in the repo.
 
 If you add a page to `llms.txt`, list it like the others with its `(markdown: ….md)` link.
 `node scripts/build-markdown.mjs --check` reports pages it can't convert and changes nothing.
+
+### Styles (compiled Tailwind CSS)
+
+Every page loads one compiled stylesheet, `/assets/tailwind.css`. It's built from the
+`class="..."` values on every page (Tailwind 3.4.17; settings in `scripts/tailwind/`).
+Don't add the Tailwind CDN script back to any page.
+
+- **Editing sentences only:** nothing to do.
+- **New page, new layout or new classes:** run `bash scripts/build-css.sh` (Node 18+) and
+  commit `assets/tailwind.css` in the same commit.
+- `bash scripts/build-css.sh --check` changes nothing. It says whether the committed file
+  is out of date.
+- Vercel also rebuilds the stylesheet on every deploy, so a forgotten rebuild can't ship an
+  unstyled page. Still commit the rebuilt file, so the repo matches the live site.
 
 ---
 
