@@ -52,7 +52,6 @@ extra_css = '''  <style>
     .article-body table.bars td.bar-col, .article-body table.bars th.bar-col { width: 45%; }
     .article-body .bar { display: block; height: 14px; background: #4F69EB; border-radius: 3px; min-width: 2px; }
     .article-body .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .article-body .table-wrap table { min-width: 560px; }
     .article-body code { font-size: 15px; background: rgba(0,0,0,0.05); padding: 1px 5px; border-radius: 4px; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     @media (max-width: 640px) { .article-body table { font-size: 14px; } .article-body th, .article-body td { padding: 8px 8px; } .article-body table.bars td.bar-col, .article-body table.bars th.bar-col { width: 30%; } }

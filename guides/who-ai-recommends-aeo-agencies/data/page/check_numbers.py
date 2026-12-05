@@ -1,4 +1,4 @@
-"""List every number in the page body that is not a value in out/results.json, for review."""
+"""List every number in the page (pass guides/who-ai-recommends-aeo-agencies/index.html) that is not a value in out/results.json, for review."""
 import json, re, html, sys
 R = json.load(open(sys.argv[2]))
 vals = set()
