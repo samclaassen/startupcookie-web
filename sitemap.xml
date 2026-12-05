@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://startupcookie.com/press/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -115,8 +115,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://startupcookie.com/press/rob-hoffman-aeo-workflow/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://startupcookie.com/press/marketing-against-the-grain-founder-ghostwriter-skill/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://startupcookie.com/speaking/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

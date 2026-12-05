@@ -55,6 +55,8 @@ StartupCookie runs product marketing and product-led growth (PLG) content, thoug
 - Press & appearances: https://startupcookie.com/press/ (markdown: https://startupcookie.com/press.md)
 - Episode recap, Marketing Against the Grain (Mar 6, 2025): How I Run A 0-Employee Marketing Agency With AI Tools: https://startupcookie.com/press/marketing-against-the-grain-0-employee-agency/ (markdown: https://startupcookie.com/press/marketing-against-the-grain-0-employee-agency.md)
 - Episode recap, Marketing Against the Grain ep. 410 (Mar 19, 2026): the Claude Code webinar content agent: https://startupcookie.com/press/marketing-against-the-grain-webinar-content-agent/ (markdown: https://startupcookie.com/press/marketing-against-the-grain-webinar-content-agent.md)
+- Episode recap, Rob Hoffman (Nov 26, 2026): Barbara's AEO workflow, step by step: https://startupcookie.com/press/rob-hoffman-aeo-workflow/ (markdown: https://startupcookie.com/press/rob-hoffman-aeo-workflow.md)
+- Episode recap, Marketing Against the Grain ep. 446 (Aug 20, 2026): the Claude Code founder ghostwriter skill: https://startupcookie.com/press/marketing-against-the-grain-founder-ghostwriter-skill/ (markdown: https://startupcookie.com/press/marketing-against-the-grain-founder-ghostwriter-skill.md)
 - Speaking, workshops and courses: Barbara Jovanovic on running marketing with AI agents and Claude Code (talks, team workshops, podcast guest): https://startupcookie.com/speaking/ (markdown: https://startupcookie.com/speaking.md)
 - G2 reviews: https://www.g2.com/products/startupcookie/reviews
 
