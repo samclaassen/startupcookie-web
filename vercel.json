@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node scripts/build-markdown.mjs --out dist",
+  "buildCommand": "(bash scripts/build-css.sh || echo 'Tailwind rebuild failed; deploying the committed assets/tailwind.css') && node scripts/build-markdown.mjs --out dist",
   "outputDirectory": "dist",
   "redirects": [
     {
