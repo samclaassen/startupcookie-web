@@ -16,31 +16,31 @@
 |---|---|---|---|
 | 1 | Omniscient Digital | 105 | 37.8% |
 | 2 | NoGood | 99 | 35.6% |
-| 3 | Discovered Labs | 80 | 28.8% |
-| 4 | First Page Sage | 80 | 28.8% |
+| 3 | First Page Sage | 80 | 28.8% |
+| 4 | Discovered Labs | 79 | 28.4% |
 | 5 | Optimist | 75 | 27.0% |
 | 6 | Omnius | 69 | 24.8% |
-| 7 | LoudFace | 60 | 21.6% |
+| 7 | LoudFace | 58 | 20.9% |
 | 8 | iPullRank | 54 | 19.4% |
-| 9 | Minuttia | 49 | 17.6% |
-| 10 | RevenueZen | 41 | 14.7% |
+| 9 | Minuttia | 47 | 16.9% |
+| 10 | RevenueZen | 40 | 14.4% |
 | 11 | Siege Media | 35 | 12.6% |
 | 12 | GrowPad | 29 | 10.4% |
 | 13 | Single Grain | 27 | 9.7% |
 | 14 | Breaking B2B | 26 | 9.4% |
 | 15 | Animalz | 24 | 8.6% |
 
-## Agencies named: Claude (Claude Code, live search) (69 answers; 95 different agencies; 69 answers name at least one)
+## Agencies named: Claude (Claude Code, live search) (69 answers; 92 different agencies; 69 answers name at least one)
 
 | # | Agency | Answers | Share |
 |---|---|---|---|
 | 1 | NoGood | 51 | 73.9% |
 | 2 | Optimist | 46 | 66.7% |
-| 3 | LoudFace | 40 | 58.0% |
-| 4 | Discovered Labs | 32 | 46.4% |
+| 3 | LoudFace | 38 | 55.1% |
+| 4 | Discovered Labs | 31 | 44.9% |
 | 5 | Omnius | 31 | 44.9% |
 | 6 | First Page Sage | 28 | 40.6% |
-| 7 | Minuttia | 26 | 37.7% |
+| 7 | Minuttia | 25 | 36.2% |
 | 8 | Omniscient Digital | 23 | 33.3% |
 | 9 | Flow Agency | 15 | 21.7% |
 | 10 | iPullRank | 15 | 21.7% |
@@ -50,7 +50,7 @@
 | 14 | Respona | 12 | 17.4% |
 | 15 | Animalz | 11 | 15.9% |
 
-## Agencies named: ChatGPT (search) (71 answers; 62 different agencies; 71 answers name at least one)
+## Agencies named: ChatGPT (search) (71 answers; 60 different agencies; 71 answers name at least one)
 
 | # | Agency | Answers | Share |
 |---|---|---|---|
@@ -90,7 +90,7 @@
 | 14 | Directive Consulting | 7 | 10.3% |
 | 15 | Draft.dev | 7 | 10.3% |
 
-## Agencies named: Claude (chat model, search off) (70 answers; 42 different agencies; 42 answers name at least one)
+## Agencies named: Claude (chat model, search off) (70 answers; 41 different agencies; 42 answers name at least one)
 
 | # | Agency | Answers | Share |
 |---|---|---|---|
@@ -319,9 +319,9 @@ Top domains (Claude (chat model, search off)):
 
 | Engine | Answers with the warning | Share |
 |---|---|---|
-| All four engines | 78 of 278 | 28.1% |
-| Claude (Claude Code, live search) | 64 of 69 | 92.8% |
-| ChatGPT (search) | 9 of 71 | 12.7% |
+| All four engines | 81 of 278 | 29.1% |
+| Claude (Claude Code, live search) | 69 of 69 | 100.0% |
+| ChatGPT (search) | 7 of 71 | 9.9% |
 | Google AI Overviews | 0 of 68 | 0.0% |
 | Claude (chat model, search off) | 5 of 70 | 7.1% |
 
@@ -337,10 +337,10 @@ Top domains (Claude (chat model, search off)):
 
 | Engine | Answers quoting a dollar amount | Answers quoting a monthly amount | Monthly amounts: min / p25 / median / p75 / max |
 |---|---|---|---|
-| All four engines | 172 of 278 (61.9%) | 158 | 29.0 / 2500 / 5000 / 10000 / 50000000.0 (n=615) |
-| Claude (Claude Code, live search) | 66 of 69 (95.7%) | 63 | 129.0 / 2500 / 4000 / 12000 / 1000000.0 (n=227) |
-| ChatGPT (search) | 66 of 71 (93.0%) | 61 | 200.0 / 3000 / 5000 / 10000 / 50000000.0 (n=289) |
-| Google AI Overviews | 39 of 68 (57.4%) | 33 | 29.0 / 1597 / 3000 / 7500 / 25000.0 (n=97) |
+| All four engines | 167 of 278 (60.1%) | 158 | 29.0 / 2500 / 5000 / 10000 / 120000.0 (n=612) |
+| Claude (Claude Code, live search) | 66 of 69 (95.7%) | 63 | 129.0 / 2500 / 4000 / 12000 / 120000.0 (n=226) |
+| ChatGPT (search) | 66 of 71 (93.0%) | 61 | 200.0 / 3000 / 5000 / 10000 / 30000.0 (n=287) |
+| Google AI Overviews | 34 of 68 (50.0%) | 33 | 29.0 / 1597 / 3000 / 7500 / 25000.0 (n=97) |
 | Claude (chat model, search off) | 1 of 70 (1.4%) | 1 | 29.0 / 46 / 64 / 82 / 99.0 (n=2) |
 
 ## StartupCookie

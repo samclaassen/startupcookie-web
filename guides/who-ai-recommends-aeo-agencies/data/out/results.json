@@ -166,250 +166,298 @@
    "answers": 278,
    "answers_naming_any_agency": 245,
    "distinct_agencies": 166,
-   "mean_agencies_per_answer": 5.8,
+   "mean_agencies_per_answer": 5.7,
    "top": [
     {
      "name": "Omniscient Digital",
      "answers": 105,
-     "share": 37.8
+     "share": 37.8,
+     "credit_only_answers": 0
     },
     {
      "name": "NoGood",
      "answers": 99,
-     "share": 35.6
-    },
-    {
-     "name": "Discovered Labs",
-     "answers": 80,
-     "share": 28.8
+     "share": 35.6,
+     "credit_only_answers": 0
     },
     {
      "name": "First Page Sage",
      "answers": 80,
-     "share": 28.8
+     "share": 28.8,
+     "credit_only_answers": 0
+    },
+    {
+     "name": "Discovered Labs",
+     "answers": 79,
+     "share": 28.4,
+     "credit_only_answers": 1
     },
     {
      "name": "Optimist",
      "answers": 75,
-     "share": 27.0
+     "share": 27.0,
+     "credit_only_answers": 0
     },
     {
      "name": "Omnius",
      "answers": 69,
-     "share": 24.8
+     "share": 24.8,
+     "credit_only_answers": 0
     },
     {
      "name": "LoudFace",
-     "answers": 60,
-     "share": 21.6
+     "answers": 58,
+     "share": 20.9,
+     "credit_only_answers": 2
     },
     {
      "name": "iPullRank",
      "answers": 54,
-     "share": 19.4
+     "share": 19.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Minuttia",
-     "answers": 49,
-     "share": 17.6
+     "answers": 47,
+     "share": 16.9,
+     "credit_only_answers": 2
     },
     {
      "name": "RevenueZen",
-     "answers": 41,
-     "share": 14.7
+     "answers": 40,
+     "share": 14.4,
+     "credit_only_answers": 1
     },
     {
      "name": "Siege Media",
      "answers": 35,
-     "share": 12.6
+     "share": 12.6,
+     "credit_only_answers": 0
     },
     {
      "name": "GrowPad",
      "answers": 29,
-     "share": 10.4
+     "share": 10.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Single Grain",
      "answers": 27,
-     "share": 9.7
+     "share": 9.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Breaking B2B",
      "answers": 26,
-     "share": 9.4
+     "share": 9.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Animalz",
      "answers": 24,
-     "share": 8.6
+     "share": 8.6,
+     "credit_only_answers": 0
     }
-   ]
+   ],
+   "credit_only_mentions": 48
   },
   "claude_code": {
    "answers": 69,
    "answers_naming_any_agency": 69,
-   "distinct_agencies": 95,
-   "mean_agencies_per_answer": 9.7,
+   "distinct_agencies": 92,
+   "mean_agencies_per_answer": 9.1,
    "top": [
     {
      "name": "NoGood",
      "answers": 51,
-     "share": 73.9
+     "share": 73.9,
+     "credit_only_answers": 0
     },
     {
      "name": "Optimist",
      "answers": 46,
-     "share": 66.7
+     "share": 66.7,
+     "credit_only_answers": 0
     },
     {
      "name": "LoudFace",
-     "answers": 40,
-     "share": 58.0
+     "answers": 38,
+     "share": 55.1,
+     "credit_only_answers": 2
     },
     {
      "name": "Discovered Labs",
-     "answers": 32,
-     "share": 46.4
+     "answers": 31,
+     "share": 44.9,
+     "credit_only_answers": 1
     },
     {
      "name": "Omnius",
      "answers": 31,
-     "share": 44.9
+     "share": 44.9,
+     "credit_only_answers": 0
     },
     {
      "name": "First Page Sage",
      "answers": 28,
-     "share": 40.6
+     "share": 40.6,
+     "credit_only_answers": 0
     },
     {
      "name": "Minuttia",
-     "answers": 26,
-     "share": 37.7
+     "answers": 25,
+     "share": 36.2,
+     "credit_only_answers": 1
     },
     {
      "name": "Omniscient Digital",
      "answers": 23,
-     "share": 33.3
+     "share": 33.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Flow Agency",
      "answers": 15,
-     "share": 21.7
+     "share": 21.7,
+     "credit_only_answers": 0
     },
     {
      "name": "iPullRank",
      "answers": 15,
-     "share": 21.7
+     "share": 21.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Chilli Fruit",
      "answers": 13,
-     "share": 18.8
+     "share": 18.8,
+     "credit_only_answers": 0
     },
     {
      "name": "DerivateX",
      "answers": 13,
-     "share": 18.8
+     "share": 18.8,
+     "credit_only_answers": 0
     },
     {
      "name": "Siege Media",
      "answers": 13,
-     "share": 18.8
+     "share": 18.8,
+     "credit_only_answers": 0
     },
     {
      "name": "Respona",
      "answers": 12,
-     "share": 17.4
+     "share": 17.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Animalz",
      "answers": 11,
-     "share": 15.9
+     "share": 15.9,
+     "credit_only_answers": 0
     }
-   ]
+   ],
+   "credit_only_mentions": 41
   },
   "chatgpt": {
    "answers": 71,
    "answers_naming_any_agency": 71,
-   "distinct_agencies": 62,
-   "mean_agencies_per_answer": 6.3,
+   "distinct_agencies": 60,
+   "mean_agencies_per_answer": 6.2,
    "top": [
     {
      "name": "Omniscient Digital",
      "answers": 45,
-     "share": 63.4
+     "share": 63.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Discovered Labs",
      "answers": 39,
-     "share": 54.9
+     "share": 54.9,
+     "credit_only_answers": 0
     },
     {
      "name": "NoGood",
      "answers": 37,
-     "share": 52.1
+     "share": 52.1,
+     "credit_only_answers": 0
     },
     {
      "name": "iPullRank",
      "answers": 28,
-     "share": 39.4
+     "share": 39.4,
+     "credit_only_answers": 0
     },
     {
      "name": "RevenueZen",
      "answers": 27,
-     "share": 38.0
+     "share": 38.0,
+     "credit_only_answers": 0
     },
     {
      "name": "Omnius",
      "answers": 19,
-     "share": 26.8
+     "share": 26.8,
+     "credit_only_answers": 0
     },
     {
      "name": "First Page Sage",
      "answers": 18,
-     "share": 25.4
+     "share": 25.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Optimist",
      "answers": 16,
-     "share": 22.5
+     "share": 22.5,
+     "credit_only_answers": 0
     },
     {
      "name": "Siege Media",
      "answers": 16,
-     "share": 22.5
+     "share": 22.5,
+     "credit_only_answers": 0
     },
     {
      "name": "Minuttia",
      "answers": 15,
-     "share": 21.1
+     "share": 21.1,
+     "credit_only_answers": 0
     },
     {
      "name": "Breaking B2B",
      "answers": 14,
-     "share": 19.7
+     "share": 19.7,
+     "credit_only_answers": 0
     },
     {
      "name": "GrowPad",
      "answers": 13,
-     "share": 18.3
+     "share": 18.3,
+     "credit_only_answers": 0
     },
     {
      "name": "LoudFace",
      "answers": 12,
-     "share": 16.9
+     "share": 16.9,
+     "credit_only_answers": 0
     },
     {
      "name": "Rock The Rankings",
      "answers": 11,
-     "share": 15.5
+     "share": 15.5,
+     "credit_only_answers": 0
     },
     {
      "name": "Graphite",
      "answers": 10,
-     "share": 14.1
+     "share": 14.1,
+     "credit_only_answers": 0
     }
-   ]
+   ],
+   "credit_only_mentions": 3
   },
   "google_aio": {
    "answers": 68,
@@ -420,162 +468,194 @@
     {
      "name": "Omniscient Digital",
      "answers": 27,
-     "share": 39.7
+     "share": 39.7,
+     "credit_only_answers": 0
     },
     {
      "name": "First Page Sage",
      "answers": 22,
-     "share": 32.4
+     "share": 32.4,
+     "credit_only_answers": 0
     },
     {
      "name": "Omnius",
      "answers": 16,
-     "share": 23.5
+     "share": 23.5,
+     "credit_only_answers": 0
     },
     {
      "name": "Growth Sprints",
      "answers": 14,
-     "share": 20.6
+     "share": 20.6,
+     "credit_only_answers": 0
     },
     {
      "name": "AEO Engine",
      "answers": 13,
-     "share": 19.1
+     "share": 19.1,
+     "credit_only_answers": 0
     },
     {
      "name": "Optimist",
      "answers": 13,
-     "share": 19.1
+     "share": 19.1,
+     "credit_only_answers": 0
     },
     {
      "name": "NoGood",
      "answers": 11,
-     "share": 16.2
+     "share": 16.2,
+     "credit_only_answers": 0
     },
     {
      "name": "Discovered Labs",
      "answers": 9,
-     "share": 13.2
+     "share": 13.2,
+     "credit_only_answers": 0
     },
     {
      "name": "GrowPad",
      "answers": 9,
-     "share": 13.2
+     "share": 13.2,
+     "credit_only_answers": 0
     },
     {
      "name": "Obility",
      "answers": 9,
-     "share": 13.2
+     "share": 13.2,
+     "credit_only_answers": 0
     },
     {
      "name": "LoudFace",
      "answers": 8,
-     "share": 11.8
+     "share": 11.8,
+     "credit_only_answers": 0
     },
     {
      "name": "AUQ",
      "answers": 7,
-     "share": 10.3
+     "share": 10.3,
+     "credit_only_answers": 0
     },
     {
      "name": "DerivateX",
      "answers": 7,
-     "share": 10.3
+     "share": 10.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Directive Consulting",
      "answers": 7,
-     "share": 10.3
+     "share": 10.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Draft.dev",
      "answers": 7,
-     "share": 10.3
+     "share": 10.3,
+     "credit_only_answers": 0
     }
-   ]
+   ],
+   "credit_only_mentions": 3
   },
   "claude_chat": {
    "answers": 70,
    "answers_naming_any_agency": 42,
-   "distinct_agencies": 42,
+   "distinct_agencies": 41,
    "mean_agencies_per_answer": 1.8,
    "top": [
     {
      "name": "Single Grain",
      "answers": 24,
-     "share": 34.3
+     "share": 34.3,
+     "credit_only_answers": 0
     },
     {
      "name": "First Page Sage",
      "answers": 12,
-     "share": 17.1
+     "share": 17.1,
+     "credit_only_answers": 0
     },
     {
      "name": "Omniscient Digital",
      "answers": 10,
-     "share": 14.3
+     "share": 14.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Victorious",
      "answers": 7,
-     "share": 10.0
+     "share": 10.0,
+     "credit_only_answers": 0
     },
     {
      "name": "Previsible",
      "answers": 5,
-     "share": 7.1
+     "share": 7.1,
+     "credit_only_answers": 0
     },
     {
      "name": "Animalz",
      "answers": 4,
-     "share": 5.7
+     "share": 5.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Foundation Marketing",
      "answers": 4,
-     "share": 5.7
+     "share": 5.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Go Fish Digital",
      "answers": 4,
-     "share": 5.7
+     "share": 5.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Growth Sprints",
      "answers": 4,
-     "share": 5.7
+     "share": 5.7,
+     "credit_only_answers": 0
     },
     {
      "name": "iPullRank",
      "answers": 4,
-     "share": 5.7
+     "share": 5.7,
+     "credit_only_answers": 0
     },
     {
      "name": "Concurate",
      "answers": 3,
-     "share": 4.3
+     "share": 4.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Graphite",
      "answers": 3,
-     "share": 4.3
+     "share": 4.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Omnius",
      "answers": 3,
-     "share": 4.3
+     "share": 4.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Scalerrs",
      "answers": 3,
-     "share": 4.3
+     "share": 4.3,
+     "credit_only_answers": 0
     },
     {
      "name": "Bayleaf Digital",
      "answers": 2,
-     "share": 2.9
+     "share": 2.9,
+     "credit_only_answers": 0
     }
-   ]
+   ],
+   "credit_only_mentions": 1
   }
  },
  "agencies_by_question": {
@@ -589,8 +669,8 @@
     },
     {
      "name": "Discovered Labs",
-     "answers": 45,
-     "share": 57.0
+     "answers": 44,
+     "share": 55.7
     },
     {
      "name": "First Page Sage",
@@ -653,14 +733,14 @@
      "share": 49.2
     },
     {
-     "name": "LoudFace",
+     "name": "Optimist",
      "answers": 28,
      "share": 47.5
     },
     {
-     "name": "Optimist",
-     "answers": 28,
-     "share": 47.5
+     "name": "LoudFace",
+     "answers": 27,
+     "share": 45.8
     },
     {
      "name": "CSTMR",
@@ -683,19 +763,19 @@
      "share": 28.4
     },
     {
-     "name": "RevenueZen",
-     "answers": 20,
-     "share": 24.7
-    },
-    {
-     "name": "Minuttia",
-     "answers": 19,
-     "share": 23.5
-    },
-    {
      "name": "Omniscient Digital",
      "answers": 19,
      "share": 23.5
+    },
+    {
+     "name": "RevenueZen",
+     "answers": 19,
+     "share": 23.5
+    },
+    {
+     "name": "First Page Sage",
+     "answers": 18,
+     "share": 22.2
     }
    ]
   }
@@ -1888,18 +1968,18 @@
  "warning": {
   "all": {
    "answers": 278,
-   "warn": 78,
-   "share": 28.1
+   "warn": 81,
+   "share": 29.1
   },
   "claude_code": {
    "answers": 69,
-   "warn": 64,
-   "share": 92.8
+   "warn": 69,
+   "share": 100.0
   },
   "chatgpt": {
    "answers": 71,
-   "warn": 9,
-   "share": 12.7
+   "warn": 7,
+   "share": 9.9
   },
   "google_aio": {
    "answers": 68,
@@ -1915,22 +1995,22 @@
  "prices": {
   "all": {
    "answers": 278,
-   "answers_with_price": 172,
-   "share": 61.9,
+   "answers_with_price": 167,
+   "share": 60.1,
    "answers_with_monthly_price": 158,
    "monthly_amounts": {
-    "n": 615,
+    "n": 612,
     "min": 29.0,
     "p25": 2500,
     "median": 5000,
     "p75": 10000,
-    "max": 50000000.0
+    "max": 120000.0
    },
    "other_amounts": {
-    "n": 373,
+    "n": 321,
     "min": 37.0,
-    "median": 7000,
-    "max": 100000000.0
+    "median": 5000,
+    "max": 120000.0
    }
   },
   "claude_code": {
@@ -1939,18 +2019,18 @@
    "share": 95.7,
    "answers_with_monthly_price": 63,
    "monthly_amounts": {
-    "n": 227,
+    "n": 226,
     "min": 129.0,
     "p25": 2500,
     "median": 4000,
     "p75": 12000,
-    "max": 1000000.0
+    "max": 120000.0
    },
    "other_amounts": {
-    "n": 43,
+    "n": 20,
     "min": 37.0,
-    "median": 1000000,
-    "max": 50000000.0
+    "median": 9250,
+    "max": 120000.0
    }
   },
   "chatgpt": {
@@ -1959,24 +2039,24 @@
    "share": 93.0,
    "answers_with_monthly_price": 61,
    "monthly_amounts": {
-    "n": 289,
+    "n": 287,
     "min": 200.0,
     "p25": 3000,
     "median": 5000,
     "p75": 10000,
-    "max": 50000000.0
+    "max": 30000.0
    },
    "other_amounts": {
-    "n": 301,
+    "n": 295,
     "min": 500.0,
     "median": 5000,
-    "max": 50000000.0
+    "max": 120000.0
    }
   },
   "google_aio": {
    "answers": 68,
-   "answers_with_price": 39,
-   "share": 57.4,
+   "answers_with_price": 34,
+   "share": 50.0,
    "answers_with_monthly_price": 33,
    "monthly_amounts": {
     "n": 97,
@@ -1987,10 +2067,10 @@
     "max": 25000.0
    },
    "other_amounts": {
-    "n": 29,
+    "n": 6,
     "min": 390.0,
-    "median": 10000000,
-    "max": 100000000.0
+    "median": 7500,
+    "max": 10000.0
    }
   },
   "claude_chat": {

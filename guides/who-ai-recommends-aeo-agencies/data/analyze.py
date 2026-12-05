@@ -44,31 +44,72 @@ SC_DOMAIN = "startupcookie.com"
 # published rankings/lists and says agencies write them, or rank themselves in them.
 LIST_WORD = re.compile(r"\b(rankings?|ranked|lists?|listicles?|round-?ups?|comparisons?|articles?|reviews?|guides?|"
                        r"best-of|top[- ]\d+|shortlists?|directories)\b", re.I)
-AUTHOR_CLAIM = [
-    # "written by the agencies they rank", "published by agencies selling", "come mostly from agencies publishing"
-    re.compile(r"\b(written|published|produced|authored|compiled|created|made|run|put out|come|comes|coming)\b"
-               r"[^.;:]{0,30}\b(by|from)\b[^.;:]{0,25}\b(agenc\w*|vendors?|firms?|competitors?|providers?|the companies)\b", re.I),
+# Claims about who wrote the rankings. ORDERED claims count only when a list word starts before the
+# claim ends, in the same sentence (so "pricing comes from an agency comparison" is not counted); SELF_CONTAINED
+# claims carry their own list word ("agency-written listicles", "agencies' own lists").
+ORDERED_CLAIMS = [
+    # "written by the agencies they rank", "published by agencies selling", "are from agencies that"
+    re.compile(r"\b(written|published|produced|authored|compiled|created|run|put out|come|comes|coming)\b"
+               r"[^.;:]{0,30}\b(by|from)\b[^.;:]{0,25}\b(agenc\w*|vendors?|firms?|competitors?|providers?)\b", re.I),
     # "agencies ranking themselves", "ranks itself first", "put themselves at the top"
-    re.compile(r"\b(rank|ranks|ranking|ranked|list|lists|listing|put|puts|putting|place|places|placing|name|names|naming|include|includes|including|feature|features|featuring)\s+(itself|themselves)\b", re.I),
-    re.compile(r"\bself[- ](published|serving|promotional|promoting|ranked|ranking|interested|authored|reported)\b", re.I),
+    re.compile(r"\b(rank|ranks|ranking|ranked|list|lists|listing|put|puts|putting|place|places|placing|name|names|naming|"
+               r"include|includes|including|feature|features|featuring|market|markets|marketing|promote|promotes|promoting)\s+(itself|themselves)\b", re.I),
+    re.compile(r"\bself[- ](published|serving|promotional|promoting|ranked|ranking|interested|authored)\b", re.I),
     re.compile(r"\bconflicts? of interest\b", re.I),
-    re.compile(r"\b(its|their)\s+own\s+(lists?|rankings?|comparisons?|articles?|round-?ups?|blogs?)\b", re.I),
     re.compile(r"\bagencies\s+(that|who)\s+(also\s+)?(sell|offer|compete)", re.I),
+]
+SELF_CONTAINED_CLAIMS = [
+    re.compile(r"\b(agency|vendor|competitor|self)[- ](written|published|authored|produced|run|created|made)\s+(\S+\s+){0,2}"
+               r"[\"“]?(lists?|listicles?|rankings?|comparisons?|round-?ups?|best[- ]of|top[- ]\d+)", re.I),
+    re.compile(r"\b(agencies|vendors|firms)['’]\s+own\b", re.I),
+    re.compile(r"\b(rank|ranks|ranking|list|lists|listing|put|puts)\s+(their|its)\s+own\b", re.I),
+    re.compile(r"\b(its|their)\s+own\s+(lists?|rankings?|comparisons?|articles?|round-?ups?|listicles?|blog)\b", re.I),
 ]
 SENT_SPLIT = re.compile(r"(?<=[.!?])\s+|\n+")
 
 
 def warning_sentences(prose):
+    """Sentences of the answer's own prose that warn the rankings are written by agencies in the market."""
     hits = []
     for s in SENT_SPLIT.split(prose):
-        if LIST_WORD.search(s) and any(p.search(s) for p in AUTHOR_CLAIM):
+        if any(p.search(s) for p in SELF_CONTAINED_CLAIMS):
+            hits.append(s.strip())
+            continue
+        lw = LIST_WORD.search(s)
+        if lw and any(lw.start() < m.end() for p in ORDERED_CLAIMS for m in p.finditer(s)):
             hits.append(s.strip())
     return hits
+
+
+# ---------------------------------------------------------------- source-credit mentions
+# An agency named only as the author of a source ("NoGood's AEO agencies guide", "see LoudFace's
+# list", "published by Blend") is mentioned, not recommended. An answer counts as naming an
+# agency when at least one mention is outside such a credit.
+CREDIT_BEFORE = re.compile(r"(\bsee|\bper|according to|\bby|\bvia|\bfrom|\bcites?|\bciting|\bin|\bon|\bat|"
+                           r"published by|written by|compiled by)\s+(the\s+|an?\s+)?$", re.I)
+CREDIT_AFTER = re.compile(r"^(['’]s)?\s+(?:(?:own|AEO|GEO|SEO|AI|LLM|agency|agencies|best|top|fintech|SaaS|B2B|startups?|"
+                          r"2026|2027|\d+|search|vendor|comparison|&|and|/|-|GEO/AEO|AEO/GEO)\s+){0,5}"
+                          r"(lists?|listicles?|guides?|round-?ups?|rankings?|articles?|blog|posts?|comparisons?|piece|study|"
+                          r"report|breakdown|analysis|research|survey)\b", re.I)
+
+
+def mention_kinds(prose, ent):
+    """Return (named_outside_credit, mentioned_at_all) for one entity in one answer."""
+    any_hit = False
+    for p in ent["patterns"]:
+        for m in p.finditer(prose):
+            any_hit = True
+            before = prose[max(0, m.start() - 40):m.start()]
+            after = prose[m.end():m.end() + 80]
+            if not (CREDIT_BEFORE.search(before) or CREDIT_AFTER.search(after)):
+                return True, True
+    return False, any_hit
 
 
 # ---------------------------------------------------------------- prices
 # A price is a dollar amount in the answer's own prose: $5,000, $5k, $5K, $1.5M, $5,000–$10,000.
 PRICE_RE = re.compile(r"(?<![\w$])\$\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?([kKmM])?(?![\w])")
+NOT_PRICE_RE = re.compile(r"^\s*(?:[-–]\s*\$?[\d.,]+\s?[kKmM]?\s*)?(?:\+\s*)?(ARR|MRR|in (?:annual )?revenue|revenue|in funding|funding|raised|valuation|in pipeline|pipeline|in sales|in closed|of pipeline|seed round|round)\b", re.I)
 MONTHLY_RE = re.compile(r"^[^.;\n]{0,40}?(/\s?mo\b|/\s?month|per month|a month|monthly|each month|every month|mo\.|/mo)", re.I)
 
 
@@ -80,6 +121,9 @@ def amounts(prose):
         mult = {"k": 1e3, "m": 1e6}.get((m.group(2) or "").lower(), 1)
         v *= mult
         tail = prose[m.end():m.end() + 45]
+        # company size, funding or results, not a price: "$5M-$50M ARR", "$2M raised", amounts of $1M or more
+        if v >= 1e6 or NOT_PRICE_RE.search(tail):
+            continue
         out.append((v, bool(MONTHLY_RE.search(tail))))
     return out
 
@@ -152,6 +196,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     ents = L.load_entities(os.path.join(HERE, "rules", "entities.txt"))
     agencies = [e for e in ents if e["kind"] == "agency"]
+    ent_by_name = {e["name"]: e for e in agencies}
     domains = load_domains(os.path.join(HERE, "rules", "domains.txt"))
 
     all_resp = L.load_responses(RESP_DIR)
@@ -184,13 +229,16 @@ def main():
     for r in resp:
         prose = L.clean_prose(r["content"])
         found = L.find_entities(prose, agencies)
-        named = sorted(found, key=lambda n: found[n])
+        named, credit_only = [], []
+        for n in sorted(found, key=lambda n: found[n]):
+            rec, _ = mention_kinds(prose, ent_by_name[n])
+            (named if rec else credit_only).append(n)
         cits = r.get("citations") or []
         am = amounts(prose)
         warn = warning_sentences(prose)
         per.append({
             "id": r["id"], "date": r["createdAt"][:10], "engine": eng(r), "question": q(r),
-            "agencies": named, "n_citations": len(cits),
+            "agencies": named, "credit_only": credit_only, "n_citations": len(cits),
             "urls": sorted(set(L.normalise_url(c["url"]) for c in cits)),
             "domains": sorted(set(L.registrable_domain(c["url"]) for c in cits)),
             "warning": warn, "amounts": am,
@@ -214,7 +262,9 @@ def main():
             "answers_naming_any_agency": sum(1 for p in ps if p["agencies"]),
             "distinct_agencies": len(cnt),
             "mean_agencies_per_answer": round(statistics.mean(len(p["agencies"]) for p in ps), 1) if ps else 0,
-            "top": [{"name": n, "answers": k, "share": pct(k, len(ps))} for n, k in sorted(cnt.items(), key=lambda t: (-t[1], t[0]))[:15]],
+            "top": [{"name": n, "answers": k, "share": pct(k, len(ps)), "credit_only_answers": sum(1 for p in ps if n in p["credit_only"])}
+                    for n, k in sorted(cnt.items(), key=lambda t: (-t[1], t[0]))[:15]],
+            "credit_only_mentions": sum(len(p["credit_only"]) for p in ps),
         }
     # per question, overall
     R["agencies_by_question"] = {}
@@ -324,9 +374,9 @@ def main():
     json.dump(R, open(os.path.join(OUT, "results.json"), "w"), indent=1, ensure_ascii=False)
     with open(os.path.join(OUT, "answers.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["response_id", "date_utc", "engine", "question", "agencies_named", "n_citations", "self_ranking_warning", "dollar_amounts", "startupcookie_named", "startupcookie_cited"])
+        w.writerow(["response_id", "date_utc", "engine", "question", "agencies_named", "agencies_only_credited_as_source", "n_citations", "self_ranking_warning", "dollar_amounts", "startupcookie_named", "startupcookie_cited"])
         for p in per:
-            w.writerow([p["id"], p["date"], p["engine"], p["question"], "; ".join(p["agencies"]), p["n_citations"], " || ".join(p["warning"]),
+            w.writerow([p["id"], p["date"], p["engine"], p["question"], "; ".join(p["agencies"]), "; ".join(p["credit_only"]), p["n_citations"], " || ".join(p["warning"]),
                         "; ".join(f"{v:g}{'/mo' if m else ''}" for v, m in p["amounts"]), int(p["sc_named"]), int(p["sc_cited"])])
     with open(os.path.join(OUT, "citations.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
