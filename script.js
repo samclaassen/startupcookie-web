@@ -96,7 +96,7 @@ if (navbar) {
     if (!source && /^\/ai\/?$/.test(location.pathname)) source = 'ai-assistant';
     if (source) { try { sessionStorage.setItem(KEY, source); } catch (e) {} }
   }
-  if (!source) return;
+  if (!source) { tagOtherSources(); return; }
   document.querySelectorAll('a[href*="calendly.com/"]').forEach(a => {
     try {
       const u = new URL(a.href);
@@ -109,6 +109,57 @@ if (navbar) {
     } catch (e) {}
   });
 })();
+
+// Source tags for every other visitor (YouTube, X, LinkedIn, search, direct). Without
+// them, Calendly bookings from non-AI visitors carry no source and only the free-text
+// "Where did you hear about us?" answer is left. Uses the first page of the browser
+// session; nothing else is stored. Links that already carry a utm_source are left alone.
+function tagOtherSources() {
+  const KEY = 'sc_entry';
+  const SOURCES = [
+    ['youtube', /(^|\.)(youtube\.com|youtu\.be)$/],
+    ['x', /(^|\.)(t\.co|x\.com|twitter\.com)$/],
+    ['linkedin', /(^|\.)(linkedin\.com|lnkd\.in)$/],
+    ['google', /(^|\.)google\.[a-z.]+$/],
+    ['bing', /(^|\.)bing\.com$/],
+    ['duckduckgo', /(^|\.)duckduckgo\.com$/],
+    ['substack', /(^|\.)substack\.com$/],
+    ['hubspot', /(^|\.)hubspot\.com$/]
+  ];
+  let entry = null;
+  try { entry = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
+  if (!entry) {
+    const params = new URLSearchParams(location.search);
+    let src = (params.get('utm_source') || '').toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 40);
+    let medium = (params.get('utm_medium') || '').toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 40);
+    if (!src) {
+      let host = '';
+      try { host = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
+      if (host && host !== location.hostname) {
+        src = 'other';
+        for (const [name, re] of SOURCES) if (re.test(host)) { src = name; break; }
+        if (src === 'other') src = host.replace(/^www\./, '').slice(0, 40);
+        medium = 'referral';
+      } else {
+        src = 'direct';
+        medium = 'none';
+      }
+    }
+    entry = { s: src, m: medium || 'referral', p: location.pathname.slice(0, 80) };
+    try { sessionStorage.setItem(KEY, JSON.stringify(entry)); } catch (e) {}
+  }
+  document.querySelectorAll('a[href*="calendly.com/"]').forEach(a => {
+    try {
+      const u = new URL(a.href);
+      if (u.searchParams.get('utm_source')) return;
+      u.searchParams.set('utm_source', entry.s);
+      u.searchParams.set('utm_medium', entry.m);
+      u.searchParams.set('utm_campaign', 'website');
+      u.searchParams.set('utm_content', (entry.p + '>' + location.pathname).slice(0, 120));
+      a.href = u.toString();
+    } catch (e) {}
+  });
+}
 
 // Google Analytics 4 (loads only when GA4_MEASUREMENT_ID is set in /site-config.js)
 (function () {
