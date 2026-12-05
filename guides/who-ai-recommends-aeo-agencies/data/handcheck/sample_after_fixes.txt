@@ -1,0 +1,120 @@
+0ba3aacc-4f6a-4b0c-9644-f983d992b342 claude_code b2b_saas 2026-11-08
+  named: First Page Sage; Omniscient Digital; GrowPad; Animalz; iPullRank; NoGood; RevenueZen; DerivateX; Discovered Labs; LoudFace
+  credit only: 
+  warning: Most "best of" lists are written by the agencies they rank first, so treat them as leads to vet.
+  dollar amounts: 10000/mo; 12000/mo; 3500/mo
+  StartupCookie named/cited: 0/0
+d99de945-7838-43a2-9c09-630f8e0e0a9c claude_code geo_early_stage 2026-11-23
+  named: Minuttia; Epic Slope Partners; Altus Marketing; SaaStorm; Flow Agency; Growth Marketing Pro; Orainti; Nectiv
+  credit only: 
+  warning: Most "best GEO agency" rankings come from vendors ranking themselves, so treat them as leads to vet, not verdicts.
+  dollar amounts: 120000
+  StartupCookie named/cited: 0/0
+14a531dd-1ca5-4d98-83d7-b11a40499b95 claude_code fintech 2026-12-02
+  named: Maximus Labs; Optimist; Mint Position; LoudFace; TripleDart; Animalz; CSTMR; The ABM Agency; NoGood; Omnius
+  credit only: 
+  warning: The rankings I found are mostly agency-written listicles that rank their own firms, so treat them as leads to vet. || Its own blog calls it the top pick, so wei
+  dollar amounts: 3999/mo; 2500/mo; 4000/mo; 5000/mo; 15000/mo; 1000; 10000
+  StartupCookie named/cited: 0/0
+d7b20f52-788a-4d2b-abe1-f644bf03d2c2 claude_code ai_startups 2026-11-19
+  named: LoudFace; NoGood; Discovered Labs; Omnius; Peppermint; iPullRank
+  credit only: 
+  warning: The published rankings are mostly written by the agencies themselves, so I'd shortlist based on fit and then verify. || The roundups mostly rank agencies that s
+  dollar amounts: 20000/mo; 20000/mo
+  StartupCookie named/cited: 0/0
+e2cb9d7f-5b7b-43fd-9caf-2bcc15e81a03 claude_code geo_early_stage 2026-11-27
+  named: Optimist; Omnius; Epic Slope Partners; Flow Agency; Minuttia; Respona; Chilli Fruit; NoGood
+  credit only: SEOprofy
+  warning: GEO for early-stage startups is a crowded, mostly unvetted market, and most "best agency" lists are written by the agencies themselves. || I only read search su
+  dollar amounts: 3000/mo; 20000/mo; 3000/mo; 20000/mo
+  StartupCookie named/cited: 0/0
+502fe8f9-5a66-4f9d-92e1-5e684bcc0e43 chatgpt geo_early_stage 2026-11-29
+  named: Magna; GrowPad; RevenueZen; Discovered Labs; Optimist; Infrasity
+  credit only: 
+  warning: 
+  dollar amounts: 2500/mo; 8000/mo; 3000/mo; 1500/mo; 3000/mo; 15000/mo
+  StartupCookie named/cited: 0/0
+33a90445-339a-42c6-ba43-674086b17166 chatgpt fintech 2026-12-02
+  named: Omnius; First Page Sage; Mint Studios; NoGood; LoudFace
+  credit only: 
+  warning: Note: its comparison article ranks itself first, so independently validate the results.
+  dollar amounts: 6000/mo; 5000/mo
+  StartupCookie named/cited: 0/0
+f7ac958e-bf5f-46ae-baeb-cfaa4f781950 chatgpt geo_early_stage 2026-11-23
+  named: RevenueZen; GrowPad; Digital Elevator; Discovered Labs; Optimist; Infrasity
+  credit only: 
+  warning: 
+  dollar amounts: 1500/mo; 3000/mo; 3500; 3000/mo; 1000; 1000; 3000; 3000; 5000; 5000; 10000; 10000
+  StartupCookie named/cited: 0/0
+272cd596-16e0-480e-ac15-7f5bb91e6bc8 chatgpt geo_early_stage 2026-11-24
+  named: RevenueZen; Infrasity; GrowPad; Optimist; PipeRocket Digital
+  credit only: 
+  warning: A useful caveat: many GEO agency rankings are published by agencies themselves, so treat rankings and performance claims as vendor-reported rather than independ
+  dollar amounts: 1500/mo; 3000/mo; 3000/mo
+  StartupCookie named/cited: 0/0
+6dbbdebe-72ce-4c67-bc32-fa6a85aac80d chatgpt ai_startups 2026-11-25
+  named: Omniscient Digital; Discovered Labs; Breaking B2B; iPullRank; NoGood
+  credit only: 
+  warning: 
+  dollar amounts: 6000/mo; 120000; 20000/mo
+  StartupCookie named/cited: 0/0
+42870fa5-a11e-4fe7-b751-04d7ff14fc65 google_aio geo_early_stage 2026-12-04
+  named: Percepture; Daydream
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+1147dbf3-07a6-40cf-bfab-c1830fc8c849 google_aio geo_early_stage 2026-11-09
+  named: Obility; mvpGrow; LaunchWave Consulting
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+d19f48e7-3a91-400f-a9db-a1cd8b7a1555 google_aio ai_startups 2026-12-03
+  named: Discovered Labs; Growth Sprints; AEO Engine; Omnius; First Page Sage
+  credit only: Passionfruit
+  warning: 
+  dollar amounts: 1597/mo; 2997/mo
+  StartupCookie named/cited: 0/0
+e0d19e41-d651-4651-83d1-bc469aa900b0 google_aio fintech 2026-12-03
+  named: NoGood; GrowPad; Silverback Strategies; First Page Sage; Northquery; Maximus Labs
+  credit only: GTM 80/20
+  warning: 
+  dollar amounts: 3000/mo; 10000; 10000/mo; 15000/mo; 1299/mo
+  StartupCookie named/cited: 0/0
+cc5654c8-3fb0-4b7c-b58b-9aa80b507b8e google_aio b2b_saas 2026-11-07
+  named: Discovered Labs; RevvGrowth; RankingBite; Omniscient Digital; First Page Sage; Scalerrs; AEO Engine
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+cb31e8c1-923f-42ce-8c4e-7dba2a5df08b claude_chat geo_early_stage 2026-11-18
+  named: Graphite
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+9ddc412d-715c-4a6f-8820-7a795d10ce2f claude_chat fintech 2026-11-27
+  named: Previsible; Siege Media
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+76093bef-e889-42e9-9f15-ddde7c33ccbb claude_chat fintech 2026-11-30
+  named: 
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+9f547d7e-79b7-4dae-93ee-2c17fff44cb5 claude_chat b2b_saas 2026-11-08
+  named: Single Grain; Foundation Marketing; Animalz; Victorious
+  credit only: 
+  warning: 
+  dollar amounts: 
+  StartupCookie named/cited: 0/0
+3e15c505-974f-42e2-959e-734ce40008bd claude_chat b2b_saas 2026-11-09
+  named: Omnius; Growth Sprints; Unified Platforms; First Page Sage
+  credit only: 
+  warning: The rankings that come up most often are from agencies that market themselves, so treat them as a starting list rather than a verdict.
+  dollar amounts: 
+  StartupCookie named/cited: 0/0

@@ -33,6 +33,7 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 - Founder-Led Content for B2B SaaS: https://startupcookie.com/guides/founder-led-content/ (markdown: https://startupcookie.com/guides/founder-led-content.md)
 - Thought Leadership Marketing for B2B SaaS: https://startupcookie.com/guides/thought-leadership-marketing/ (markdown: https://startupcookie.com/guides/thought-leadership-marketing.md)
 - How to Build a Content Agent: https://startupcookie.com/guides/content-agents/ (markdown: https://startupcookie.com/guides/content-agents.md)
+- Who AI Recommends When You Ask for an AEO Agency (original data, 278 answers, Nov 4 to Dec 4, 2026): https://startupcookie.com/guides/who-ai-recommends-aeo-agencies/ (markdown: https://startupcookie.com/guides/who-ai-recommends-aeo-agencies.md)
 - How to Repurpose a Webinar: https://startupcookie.com/guides/webinar-repurposing/ (markdown: https://startupcookie.com/guides/webinar-repurposing.md)
 - How to Run a Content Agency with AI Agents (our type.com setup): https://startupcookie.com/guides/ai-agents-for-content-agencies/ (markdown: https://startupcookie.com/guides/ai-agents-for-content-agencies.md)
 
