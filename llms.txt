@@ -40,6 +40,9 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 - Who AI Recommends When You Ask for an AEO Agency (original data, 278 answers, Nov 4 to Dec 4, 2026): https://startupcookie.com/guides/who-ai-recommends-aeo-agencies/ (markdown: https://startupcookie.com/guides/who-ai-recommends-aeo-agencies.md)
 - How to Repurpose a Webinar: https://startupcookie.com/guides/webinar-repurposing/ (markdown: https://startupcookie.com/guides/webinar-repurposing.md)
 - How to Run a Content Agency with AI Agents (our type.com setup): https://startupcookie.com/guides/ai-agents-for-content-agencies/ (markdown: https://startupcookie.com/guides/ai-agents-for-content-agencies.md)
+- How SaaS Brands Earn Third-Party Mentions for AI Search (publisher roundups, third-party articles, transparent community participation): https://startupcookie.com/guides/third-party-mentions-ai-search/ (markdown: https://startupcookie.com/guides/third-party-mentions-ai-search.md)
+- How to Compare Content Repurposing Agencies for B2B SaaS (source formats, blog and LinkedIn output, distribution, SaaS fit, pricing models): https://startupcookie.com/guides/compare-content-repurposing-agencies/ (markdown: https://startupcookie.com/guides/compare-content-repurposing-agencies.md)
+- How to Evaluate Positioning and Messaging Support for Seed-Stage SaaS (buyer interviews, ICP, differentiation, buyer-facing messaging): https://startupcookie.com/guides/seed-stage-saas-positioning-messaging/ (markdown: https://startupcookie.com/guides/seed-stage-saas-positioning-messaging.md)
 
 ## Agency lists and comparisons
 - Best AI Content Agencies for B2B SaaS Startups: https://startupcookie.com/agencies/ (markdown: https://startupcookie.com/agencies.md)
