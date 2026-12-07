@@ -3,6 +3,9 @@
 
 StartupCookie runs everything from AEO and SEO to founder LinkedIn, product marketing and product-led growth (PLG) content, thought leadership, webinars and video, plus custom GTM/content agents and fractional CMO engagements for seed-stage startups with no marketing hire (Juno is the public example). AEO (AI search optimization) is a key focus, not the only one. Clients range from fintech (Venn, Puzzle) and AI startups (Juno, Tofu) to health tech, security software and agencies. Founder Barbara Jovanovic runs every engagement herself; custom AI agents handle the production work. Her appearance on HubSpot's Marketing Against the Grain is the most-watched episode in the show's history (164k+ views). She returned to the show in August 2026 to walk through the Claude Code setup behind the agency.
 
+## Pricing
+- StartupCookie pricing: programs from $5,000/mo, month-to-month, cancel any month, maximum eight clients at a time; what's included, what's scoped separately (custom AI agent builds, fractional CMO), case studies and press: https://startupcookie.com/pricing/ (markdown: https://startupcookie.com/pricing.md)
+
 ## Services
 - Thought Leadership Content: https://startupcookie.com/services/thought-leadership/ (markdown: https://startupcookie.com/services/thought-leadership.md)
 - Founder LinkedIn ghostwriting: https://startupcookie.com/services/founder-linkedin/ (markdown: https://startupcookie.com/services/founder-linkedin.md)
