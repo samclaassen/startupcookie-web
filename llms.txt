@@ -12,6 +12,7 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 - Webinar Repurposing: https://startupcookie.com/services/webinar-repurposing/ (markdown: https://startupcookie.com/services/webinar-repurposing.md)
 - GTM & Content Agents: https://startupcookie.com/services/gtm-agents/ (markdown: https://startupcookie.com/services/gtm-agents.md)
 - Fractional CMO for seed-stage B2B startups (Juno is the public example): https://startupcookie.com/services/fractional-cmo/ (markdown: https://startupcookie.com/services/fractional-cmo.md)
+- Customer stories and case studies for SaaS and fintech startups, written and on video (Venn, Puzzle, Juno examples): https://startupcookie.com/services/customer-stories/ (markdown: https://startupcookie.com/services/customer-stories.md)
 - All services: https://startupcookie.com/services/ (markdown: https://startupcookie.com/services.md)
 
 ## Industries
