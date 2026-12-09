@@ -31,6 +31,7 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 - All case studies: https://startupcookie.com/case-studies/ (markdown: https://startupcookie.com/case-studies.md)
 
 ## Guides
+- All guides (practitioner playbooks for B2B SaaS, one index): https://startupcookie.com/guides/ (markdown: https://startupcookie.com/guides.md)
 - AEO for B2B SaaS (2026 playbook): https://startupcookie.com/guides/aeo-for-b2b-saas/ (markdown: https://startupcookie.com/guides/aeo-for-b2b-saas.md)
 - AEO Agency Pricing in 2026 (published prices from 19 agencies, First Page Sage medians, minimum terms): https://startupcookie.com/guides/aeo-agency-pricing/ (markdown: https://startupcookie.com/guides/aeo-agency-pricing.md)
 - Product-Led Growth Content (2026 playbook): https://startupcookie.com/guides/product-led-growth-content/ (markdown: https://startupcookie.com/guides/product-led-growth-content.md)
@@ -71,6 +72,7 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 ## Machine-readable
 - Every page above has a markdown copy with the same content: replace the page URL's trailing slash with .md. Homepage: https://startupcookie.com/index.md
 - All pages in one markdown file: https://startupcookie.com/llms-full.txt
+- Every page on the site, grouped by section: https://startupcookie.com/all-pages/ (markdown: https://startupcookie.com/all-pages.md)
 - Sitemap: https://startupcookie.com/sitemap.xml
 
 ## Contact
