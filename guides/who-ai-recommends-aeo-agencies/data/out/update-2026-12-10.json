@@ -1,0 +1,103 @@
+{
+ "window": {
+  "start": "2026-12-05",
+  "end": "2026-12-10",
+  "basis": "UTC date of each answer's createdAt"
+ },
+ "pulled": "2026-12-10T23:20Z",
+ "run_days": [
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
+ ],
+ "all": {
+  "answers": 72,
+  "named": 3,
+  "cited": 1
+ },
+ "by_engine": {
+  "claude_code": {
+   "answers": 18,
+   "named": 3,
+   "cited": 1
+  },
+  "chatgpt": {
+   "answers": 18,
+   "named": 0,
+   "cited": 0
+  },
+  "google_aio": {
+   "answers": 18,
+   "named": 0,
+   "cited": 0
+  },
+  "claude_chat": {
+   "answers": 18,
+   "named": 0,
+   "cited": 0
+  }
+ },
+ "by_question": {
+  "b2b_saas": {
+   "answers": 24,
+   "named": 0,
+   "cited": 0
+  },
+  "ai_startups": {
+   "answers": 24,
+   "named": 3,
+   "cited": 1
+  },
+  "fintech": {
+   "answers": 0,
+   "named": 0,
+   "cited": 0
+  },
+  "geo_early_stage": {
+   "answers": 24,
+   "named": 0,
+   "cited": 0
+  }
+ },
+ "named_or_cited_answers": [
+  {
+   "id": "8bd18bbb-7cb5-4355-a127-9939f1f3a66f",
+   "date": "2026-12-05",
+   "engine": "claude_code",
+   "question": "ai_startups",
+   "sc_named": true,
+   "sc_in_raw_text": true,
+   "sc_cited": false,
+   "sc_urls": [],
+   "pw_mentioned_our_brand": true
+  },
+  {
+   "id": "3738ed3e-4198-48e5-94ca-881c9b1152a3",
+   "date": "2026-12-07",
+   "engine": "claude_code",
+   "question": "ai_startups",
+   "sc_named": true,
+   "sc_in_raw_text": true,
+   "sc_cited": true,
+   "sc_urls": [
+    "startupcookie.com/agencies/best-aeo-agencies"
+   ],
+   "pw_mentioned_our_brand": true
+  },
+  {
+   "id": "b9826c60-fdb9-4f34-9136-81cce8c2408a",
+   "date": "2026-12-08",
+   "engine": "claude_code",
+   "question": "ai_startups",
+   "sc_named": true,
+   "sc_in_raw_text": true,
+   "sc_cited": false,
+   "sc_urls": [],
+   "pw_mentioned_our_brand": true
+  }
+ ],
+ "promptwatch_flag_disagreements": []
+}
