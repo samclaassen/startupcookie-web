@@ -30,3 +30,15 @@ Writes `out/results.json` (every figure), `out/tables.md` (the tables), and thre
 Answers whose `createdAt` falls on Nov 4 to Dec 4, 2026 (UTC dates, both inclusive).
 Promptwatch has no runs on Nov 10 to 17 and Nov 20 to 21. Claude (live search) starts
 Nov 5. The AI-startups and fintech questions start Nov 18.
+
+## Follow-up: Dec 5 to Dec 10, 2026
+
+    python3 -I update_dec10.py
+
+- `raw/pull-2026-12-10T2320Z/responses_*.json`: Promptwatch `GET /responses` for the same four
+  questions, answers created Dec 5 to Dec 10, 2026 (UTC), pulled Dec 10, 2026 23:20 UTC. The
+  fintech question has no answers after Dec 4.
+- `update_dec10.py` counts only StartupCookie's own result (named, cited), with the same name
+  rule and citation rule as `analyze.py`. It doesn't re-run the agency tables.
+- Writes `out/update-2026-12-10.json` and `out/update-2026-12-10.md`: 72 answers, StartupCookie
+  named in 3 and cited in 1, all on Claude with live search.
