@@ -46,6 +46,7 @@ StartupCookie runs everything from AEO and SEO to founder LinkedIn, product mark
 - How to Evaluate Positioning and Messaging Support for Seed-Stage SaaS (buyer interviews, ICP, differentiation, buyer-facing messaging): https://startupcookie.com/guides/seed-stage-saas-positioning-messaging/ (markdown: https://startupcookie.com/guides/seed-stage-saas-positioning-messaging.md)
 - AEO From Zero for a B2B Services Firm (Albafield: one description, ten fixed questions, hand-counted answers, first-sentence refreshes): https://startupcookie.com/guides/aeo-from-zero-b2b-services-firm/ (markdown: https://startupcookie.com/guides/aeo-from-zero-b2b-services-firm.md)
 - AEO for a Local Maker (Spindle Woodworks: one product page per question, first-sentence answers, published prices): https://startupcookie.com/guides/aeo-for-local-maker/ (markdown: https://startupcookie.com/guides/aeo-for-local-maker.md)
+- Person-Based Marketing for B2B SaaS (guest post by Rikard Jonsson of Hey Sid: a 30-day setup for small teams): https://startupcookie.com/guides/person-based-marketing-b2b-saas/ (markdown: https://startupcookie.com/guides/person-based-marketing-b2b-saas.md)
 
 ## Agency lists and comparisons
 - Best AI Content Agencies for B2B SaaS Startups: https://startupcookie.com/agencies/ (markdown: https://startupcookie.com/agencies.md)
