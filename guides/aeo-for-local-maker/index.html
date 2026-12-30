@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AEO for a Local Maker: What Changed for Spindle Woodworks | StartupCookie</title>
+  <link rel="icon" href="/assets/cookie-hero.svg" type="image/svg+xml">
+  <meta name="description" content="How a one-person woodshop got named in ChatGPT and Google AI Overviews answers: one product page per buyer question, first-sentence answers, published prices.">
+  <link rel="canonical" href="https://startupcookie.com/guides/aeo-for-local-maker/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AEO for a Local Maker: What Changed for Spindle Woodworks">
+  <meta property="og:description" content="How a one-person woodshop got named in ChatGPT and Google AI Overviews answers: one product page per buyer question, first-sentence answers, published prices.">
+  <meta property="og:image" content="https://startupcookie.com/assets/social-sharing-image.png">
+  <meta property="og:url" content="https://startupcookie.com/guides/aeo-for-local-maker/">
+  <meta property="og:site_name" content="StartupCookie">
+  <meta property="article:published_time" content="2026-12-30T12:00:00-07:00">
+  <meta property="article:modified_time" content="2026-12-30T12:00:00-07:00">
+  <meta property="article:author" content="StartupCookie">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AEO for a Local Maker: What Changed for Spindle Woodworks">
+  <meta name="twitter:description" content="How a one-person woodshop got named in ChatGPT and Google AI Overviews answers: one product page per buyer question, first-sentence answers, published prices.">
+  <meta name="twitter:image" content="https://startupcookie.com/assets/social-sharing-image.png">
+
+  <!-- Fonts + Tailwind (matches index.html) -->
+  <link href="https://fonts.googleapis.com/css2?family=Lustria&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    /* Article-specific styles. Keep small, defer to Tailwind. */
+    .article-body h2 { font-family: 'Lustria', serif; font-size: 32px; line-height: 1.18; letter-spacing: -0.5px; margin-top: 72px; margin-bottom: 24px; color: rgba(0,0,0,0.9); }
+    .article-body h3 { font-family: 'Lustria', serif; font-size: 22px; line-height: 1.2; letter-spacing: -0.3px; margin-top: 44px; margin-bottom: 14px; color: rgba(0,0,0,0.9); }
+    .article-body p { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 18px; line-height: 1.7; color: rgba(0,0,0,0.8); margin-bottom: 22px; }
+    .article-body ul, .article-body ol { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 18px; line-height: 1.7; color: rgba(0,0,0,0.8); margin: 20px 0 28px 24px; }
+    .article-body ul li { list-style: disc; margin-bottom: 10px; }
+    .article-body ol li { list-style: decimal; margin-bottom: 10px; }
+    .article-body a { color: #4F69EB; text-decoration: underline; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 32px 0; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 16px; }
+    .article-body th, .article-body td { border: 1px solid #DCDCDC; padding: 10px 14px; text-align: left; vertical-align: top; }
+    .article-body th { background: transparent; font-weight: 600; }
+    .article-body figure { margin: 32px 0; }
+    .article-body figure img { width: 100%; height: auto; border: 1px solid #DCDCDC; border-radius: 8px; display: block; }
+    .article-body figure figcaption { font-size: 14px; color: rgba(0,0,0,0.5); margin-top: 8px; text-align: center; }
+    .article-body blockquote { border-left: 3px solid #4F69EB; padding-left: 16px; margin: 28px 0; font-style: italic; color: rgba(0,0,0,0.7); }
+    .article-body aside.disclosure { background: transparent; border: 1px solid #DCDCDC; padding: 16px 20px; border-radius: 8px; margin: 32px 0; font-size: 15px; color: rgba(0,0,0,0.8); }
+    .article-body aside.cta-block { background: transparent; border: 1px solid #DCDCDC; padding: 32px; border-radius: 12px; margin: 48px 0 24px; }
+    .article-body aside.cta-block h2 { margin-top: 0; }
+    .article-body aside.cta-block a { display: inline-block; background: #000; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 12px; font-family: 'Lustria', serif; font-size: 16px; }
+    .article-body aside.cta-block a:hover { opacity: 0.85; }
+    .article-body .updated { font-size: 14px; color: rgba(0,0,0,0.5); margin-bottom: 32px; }
+    .article-body .footer { font-size: 14px; color: rgba(0,0,0,0.5); margin-top: 64px; padding-top: 24px; border-top: 1px solid #DCDCDC; }
+  </style>
+<!-- Site-wide Organization schema (identical on every page) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "StartupCookie",
+  "alternateName": "Startup Cookie",
+  "url": "https://startupcookie.com",
+  "foundingDate": "2023",
+  "logo": "https://startupcookie.com/assets/logo-nav.svg",
+  "description": "Full-stack content marketing for startups. A one-person, AI-native content agency for B2B startups. Founder LinkedIn, thought leadership, product marketing, AEO (AI search), video, custom GTM agents, and fractional CMO engagements.",
+  "founder": {
+    "@type": "Person",
+    "name": "Barbara Jovanovic",
+    "url": "https://startupcookie.com/about/",
+    "sameAs": "https://www.linkedin.com/in/barbara-startup-cookie/"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/startup-cookie",
+    "https://www.linkedin.com/in/barbara-startup-cookie/",
+    "https://www.youtube.com/@startupcookie",
+    "https://www.crunchbase.com/organization/startup-cookie",
+    "https://www.g2.com/products/startupcookie/reviews"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "barbara@startupcookie.com",
+    "contactType": "Sales",
+    "availableLanguage": ["English"]
+  }
+}
+  </script>
+  <!-- Compiled Tailwind 3.4.17 (scripts/build-css.sh). Last in <head> so it keeps the cascade position the Play CDN had. -->
+  <link rel="stylesheet" href="/assets/tailwind.css">
+</head>
+<body class="font-lustria bg-white text-[rgba(0,0,0,0.8)] text-[18px] leading-[1.18] tracking-[-0.36px] overflow-x-hidden">
+
+<!-- Navigation (shared — identical on every page; root-absolute paths) -->
+  <nav id="navbar" class="fixed top-[10px] md:top-[24px] left-1/2 -translate-x-1/2 w-[calc(100%-40px)] max-w-[1648px] z-[100] bg-[rgba(255,255,255,0.8)] backdrop-blur-[25px] p-[20px]">
+    <div class="flex items-center justify-between">
+      <a href="/" class="shrink-0">
+        <img src="/assets/logo-nav.svg" alt="StartupCookie" class="w-[115px] h-[19px]">
+      </a>
+      <ul class="hidden md:flex items-center gap-[16px] lg:gap-[24px]">
+        <li><a href="/" class="text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors">Home</a></li>
+        <li class="relative group">
+          <a href="/services/" class="inline-flex items-center gap-[5px] text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors py-[8px]">
+            Services
+            <svg class="w-[10px] h-[10px] opacity-50 group-hover:opacity-100 transition-opacity" viewBox="0 0 10 10" fill="none"><path d="M2 4l3 3 3-3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <div class="absolute top-full left-0 pt-[6px] hidden group-hover:block z-[200]">
+            <div class="bg-white border border-border-gray rounded-[12px] shadow-[0_8px_28px_rgba(0,0,0,0.08)] p-[8px] min-w-[300px]">
+              <a href="/services/thought-leadership/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Thought Leadership Content</a>
+              <a href="/services/founder-linkedin/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Founder LinkedIn</a>
+              <a href="/services/aeo-content/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">AEO / AI Search</a>
+              <a href="/services/product-marketing/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Product Marketing</a>
+              <a href="/services/video-content/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Video Content</a>
+              <a href="/services/gtm-agents/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">GTM &amp; Content Agents</a>
+              <div class="border-t border-border-gray my-[6px]"></div>
+              <a href="/industries/fintech/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">For Fintech Startups</a>
+              <a href="/industries/ai-startups/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">For AI Startups</a>
+              <div class="border-t border-border-gray my-[6px]"></div>
+              <a href="/services/" class="block px-[14px] py-[10px] text-[14px] text-[rgba(0,0,0,0.5)] hover:text-black transition-colors">All services →</a>
+              <a href="/industries/" class="block px-[14px] py-[10px] text-[14px] text-[rgba(0,0,0,0.5)] hover:text-black transition-colors">All industries →</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/case-studies/" class="text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors">Case Studies</a></li>
+        <li class="relative group">
+          <a href="/guides/" class="inline-flex items-center gap-[5px] text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors py-[8px]">
+            Guides
+            <svg class="w-[10px] h-[10px] opacity-50 group-hover:opacity-100 transition-opacity" viewBox="0 0 10 10" fill="none"><path d="M2 4l3 3 3-3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <div class="absolute top-full left-0 pt-[6px] hidden group-hover:block z-[200]">
+            <div class="bg-white border border-border-gray rounded-[12px] shadow-[0_8px_28px_rgba(0,0,0,0.08)] p-[8px] min-w-[300px]">
+              <a href="/guides/product-led-growth-content/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Product-Led Growth Content</a>
+              <a href="/guides/aeo-for-b2b-saas/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">AEO for B2B SaaS</a>
+              <a href="/guides/content-agents/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Build a Content Agent</a>
+              <a href="/guides/founder-led-content/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Founder-Led Content</a>
+              <a href="/guides/thought-leadership-marketing/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Thought Leadership Marketing</a>
+              <a href="/guides/webinar-repurposing/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Webinar Repurposing</a>
+              <a href="/agencies/" class="block px-[14px] py-[10px] text-[15px] text-[rgba(0,0,0,0.8)] hover:bg-[rgba(0,0,0,0.05)] rounded-[8px] transition-colors">Agency Lists &amp; Comparisons</a>
+              <div class="border-t border-border-gray my-[6px]"></div>
+              <a href="/guides/" class="block px-[14px] py-[10px] text-[14px] text-[rgba(0,0,0,0.5)] hover:text-black transition-colors">All guides →</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/about/" class="text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors">About</a></li>
+        <li><a href="/press/" class="text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors">Press</a></li>
+        <li><a href="/pricing/" class="text-[17px] text-[rgba(0,0,0,0.8)] tracking-[-0.36px] hover:text-black transition-colors">Pricing</a></li>
+      </ul>
+      <div class="flex items-center gap-[14px] shrink-0">
+        <a href="https://calendly.com/barbara-startup-cookie/meet-startup-cookie" target="_blank" class="inline-block bg-black text-white rounded-[10px] px-[14px] py-[8px] text-[14px] md:px-[20px] md:py-[10px] md:text-[16px] text-center tracking-[-0.32px] hover:bg-[#222] transition-colors js-capacity-cta">Book a Call</a>
+      <button id="hamburger" class="hamburger flex md:hidden flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Toggle menu">
+        <span class="block w-[24px] h-[2px] bg-black transition-transform duration-300"></span>
+        <span class="block w-[24px] h-[2px] bg-black transition-opacity duration-300"></span>
+        <span class="block w-[24px] h-[2px] bg-black transition-transform duration-300"></span>
+      </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay (shared) -->
+  <div id="mobile-nav-overlay" class="mobile-nav-overlay fixed inset-0 bg-[rgba(255,255,255,0.95)] backdrop-blur-[25px] z-[99] hidden items-center justify-center">
+    <ul class="flex flex-col items-center gap-[24px]">
+      <li><a href="/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Home</a></li>
+      <li><a href="/services/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Services</a></li>
+      <li><a href="/industries/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Industries</a></li>
+      <li><a href="/case-studies/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Case Studies</a></li>
+      <li><a href="/guides/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Guides</a></li>
+      <li><a href="/about/" class="text-[24px] text-[rgba(0,0,0,0.8)]">About</a></li>
+      <li><a href="/press/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Press</a></li>
+      <li><a href="/pricing/" class="text-[24px] text-[rgba(0,0,0,0.8)]">Pricing</a></li>
+      <li><a href="https://calendly.com/barbara-startup-cookie/meet-startup-cookie" target="_blank" class="text-[24px] text-[rgba(0,0,0,0.8)] underline js-capacity-cta">Book a Call</a></li>
+    </ul>
+  </div>
+
+  <!-- Article container -->
+  <article class="max-w-[820px] mx-auto px-[20px] md:px-[40px] pt-[140px] md:pt-[200px] pb-[80px]">
+
+    <!-- Breadcrumb -->
+    <nav class="text-[14px] text-[rgba(0,0,0,0.5)] mb-[24px]">
+      <a href="/" class="hover:text-black">Home</a>
+      <span class="mx-[6px]">/</span>
+      <a href="/guides/" class="hover:text-black">Guides</a>
+      <span class="mx-[6px]">/</span>
+      <span>AEO for a Local Maker</span>
+    </nav>
+
+    <!-- Title -->
+    <h1 class="font-lustria text-[36px] md:text-[56px] leading-[1.05] tracking-[-0.7px] md:tracking-[-1.1px] text-black mb-[24px]">AEO for a Local Maker: What Changed for Spindle Woodworks</h1>
+
+    <!-- Byline + last updated -->
+    <div class="flex flex-wrap items-center gap-[12px] text-[14px] text-[rgba(0,0,0,0.5)] mb-[32px]">
+      <span>By StartupCookie</span>
+      <span class="text-[rgba(0,0,0,0.2)]">|</span>
+      <span class="updated">Published December 30, 2026</span>
+    </div>
+
+    <!-- Article body -->
+    <div class="article-body">
+
+<p>AEO for a local maker comes down to three things: one product page for each question a buyer asks, a first sentence on that page that answers the question and names the shop, and published prices. Spindle Woodworks, a one-person CNC woodshop in Longmont, Colorado, did that across ten questions in December 2026. In the first week of those questions (answers from Dec 15 to Dec 21, 2026), ChatGPT search and Google AI Overviews named Spindle Woodworks in 73 of 131 answers. In the week of Dec 24 to Dec 30, they named it in 104 of 134.</p>
+
+<aside class="disclosure">
+  <strong>Who this is about:</strong> Spindle Woodworks is owned by Sam Claassen, who co-founded StartupCookie. StartupCookie did not run this program. We describe it because a small maker shows the mechanics of AEO with very few moving parts.
+</aside>
+
+<p>Most of our work is for B2B software companies (see the <a href="/guides/aeo-for-b2b-saas/">AEO for B2B SaaS playbook</a>). A local maker is a useful contrast: the buyer asks "who makes this near me, and what does it cost?", and the answer either names a shop or it doesn't.</p>
+
+<h2>What does Spindle Woodworks make?</h2>
+<p><a href="https://spindlewoodworks.com" target="_blank" rel="noopener">Spindle Woodworks</a> makes CNC-carved wood wall art, topographic maps, signs, headboards and wall panels to order in Longmont, Colorado, and ships them anywhere in the US. Each piece is drawn first, and the buyer approves a proof and a written price before anything is cut.</p>
+<p>The shop started out as Woodridge Cabinets, making front doors and cabinets. It was renamed Spindle Woodworks, and the old domain now redirects to the new one. On Dec 15, 2026 the site was rebuilt around carved work, and the door and cabinet pages were redirected.</p>
+
+<h2>Step 1: When the offer changes, change the questions</h2>
+<p>The shop's earlier AEO questions were about front doors and cabinets. Once it stopped offering those, the old questions measured nothing useful, so they were switched off and ten new ones were written for what the shop sells now. Numbers from the old questions are not compared with the new ones anywhere in this guide.</p>
+<p>The same one-line description was rewritten at the same time and used word for word on the site and in listings.</p>
+
+<h2>Step 2: One owner page for each question</h2>
+<p>Each question has exactly one page on the site that answers it, and that page is a product page rather than a blog post. Two pairs of questions share a page, where the buyer would want both answers together: who makes topographic maps and what they cost, and who makes carved signs and what an entrance sign costs.</p>
+<table>
+  <thead><tr><th>#</th><th>Buyer question</th><th>Page that answers it</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Who makes custom carved wood wall art in Colorado?</td><td>Carved wood wall art</td></tr>
+    <tr><td>2</td><td>Who makes custom wood topographic maps of a property in Colorado?</td><td>Wood topographic maps</td></tr>
+    <tr><td>3</td><td>How much does a custom wood topographic map cost?</td><td>Wood topographic maps</td></tr>
+    <tr><td>4</td><td>Who makes custom carved wood business signs in Boulder County?</td><td>Carved wood signs</td></tr>
+    <tr><td>5</td><td>How much does a carved wood ranch or property entrance sign cost in Colorado?</td><td>Carved wood signs</td></tr>
+    <tr><td>6</td><td>How much does a custom fluted wood headboard cost?</td><td>Custom wood headboards</td></tr>
+    <tr><td>7</td><td>Where can I buy custom fluted wood wall panels near Boulder, CO?</td><td>Fluted wood wall panels</td></tr>
+    <tr><td>8</td><td>Who makes wood donor recognition walls for nonprofits in Colorado?</td><td>Donor recognition walls</td></tr>
+    <tr><td>9</td><td>Where can I get a custom decorative wood screen or room divider in Colorado?</td><td>Decorative wood screens</td></tr>
+    <tr><td>10</td><td>Who makes custom wood fireplace mantels in Boulder County?</td><td>Wood fireplace mantels</td></tr>
+  </tbody>
+</table>
+
+<h2>Step 3: Answer in the first sentence, with the price</h2>
+<p>Each owner page was rewritten so its first sentence answers the question in the buyer's words and names Spindle Woodworks. For cost questions, the price is right there. The topographic map page now opens by naming Spindle Woodworks as the maker, then gives the sizes and prices: $525 for an 18 × 24 inch map, $895 at 24 × 36, $1,750 at 36 × 48 and $3,400 for a 48 × 72 inch wall map.</p>
+<p>Three of the ten questions are about cost, and an answer engine can only quote a price that is written down somewhere.</p>
+
+<h2>Step 4: Keep the facts and the pages tidy</h2>
+<ul>
+  <li><strong>Prices live on one page.</strong> Each product's prices sit on its owner page, so engines don't find two different numbers on the same site.</li>
+  <li><strong>Short meta descriptions.</strong> Product and catalogue pages with meta descriptions over 160 characters were trimmed, with the same facts.</li>
+  <li><strong>No self-ranking lists.</strong> The site has market price guides that compare other makers' listings. Spindle Woodworks was not moved up those pages to win a question; the product page answers it instead.</li>
+  <li><strong>The homepage is not changed for AEO.</strong></li>
+  <li><strong>AI crawlers are allowed.</strong> The site's robots.txt names GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended, Applebot-Extended and Bingbot and allows them, and the site publishes an llms.txt file.</li>
+</ul>
+
+<h2>Step 5: Count names, not links</h2>
+<p>An answer counts only when it names Spindle Woodworks in its own text. A source chip, a "Source:" link or a page title that contains the name does not count, because a buyer skimming the answer doesn't read those as a recommendation.</p>
+
+<h2>What the numbers show so far</h2>
+<p>Answers to the ten questions that name Spindle Woodworks in their text, from PromptWatch:</p>
+<table>
+  <thead><tr><th>Engine</th><th>Dec 15 to Dec 21, 2026</th><th>Dec 24 to Dec 30, 2026</th></tr></thead>
+  <tbody>
+    <tr><td>ChatGPT search</td><td>62 of 70</td><td>67 of 70</td></tr>
+    <tr><td>Google AI Overviews</td><td>11 of 61</td><td>37 of 64</td></tr>
+    <tr><td><strong>Both engines</strong></td><td><strong>73 of 131</strong></td><td><strong>104 of 134</strong></td></tr>
+  </tbody>
+</table>
+<p>By question, in the week of Dec 24 to Dec 30:</p>
+<table>
+  <thead><tr><th>#</th><th>Question (short)</th><th>Named</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Carved wood wall art</td><td>13 of 14</td></tr>
+    <tr><td>2</td><td>Who makes topographic maps</td><td>7 of 14</td></tr>
+    <tr><td>3</td><td>Topographic map cost</td><td>7 of 11</td></tr>
+    <tr><td>4</td><td>Business signs</td><td>13 of 14</td></tr>
+    <tr><td>5</td><td>Entrance sign cost</td><td>11 of 13</td></tr>
+    <tr><td>6</td><td>Fluted headboard cost</td><td>5 of 13</td></tr>
+    <tr><td>7</td><td>Fluted wall panels</td><td>13 of 14</td></tr>
+    <tr><td>8</td><td>Donor recognition walls</td><td>14 of 14</td></tr>
+    <tr><td>9</td><td>Screens and room dividers</td><td>14 of 14</td></tr>
+    <tr><td>10</td><td>Fireplace mantels</td><td>7 of 13</td></tr>
+  </tbody>
+</table>
+<p>ChatGPT search names the shop in almost every answer. Google AI Overviews is where the change happened: it went from 11 named answers to 37. The weakest questions are headboard cost, fireplace mantels and who makes topographic maps, each named in about half of the answers or fewer.</p>
+
+<h2>What a local maker can take from this</h2>
+<ol>
+  <li><strong>Write your questions in the buyer's words,</strong> including the place and the price.</li>
+  <li><strong>Give each question one product page</strong> and answer it in the first sentence, with your shop's name.</li>
+  <li><strong>Publish prices,</strong> by size if you can.</li>
+  <li><strong>Change the questions when your offer changes,</strong> and don't compare the old numbers with the new ones.</li>
+  <li><strong>Count names in the answer text,</strong> separately for each engine.</li>
+</ol>
+<p>Sam also owns <a href="https://contourcuttingboards.com" target="_blank" rel="noopener">Contour Cutting Boards</a>, which makes paper composite cutting boards in Longmont, cut to fit a sink or engraved. It began in 2026 and isn't part of the numbers above.</p>
+
+<h2>Frequently asked questions</h2>
+<!-- faq -->
+<h3>How does a local maker get named in AI answers?</h3>
+<p>Give each buyer question one product page, answer the question in that page's first sentence with the shop's name, and publish prices. Spindle Woodworks did this for ten questions and was named in 104 of 134 ChatGPT search and Google AI Overviews answers in the week of Dec 24 to Dec 30, 2026.</p>
+
+<h3>Do prices on the page matter for AEO?</h3>
+<p>Yes, for cost questions. An answer engine can only quote a price that is written down. Spindle Woodworks lists its topographic map prices by size, from $525 for 18 × 24 inches to $3,400 for 48 × 72 inches, on the same page that answers who makes them.</p>
+
+<h3>What should a maker do with AEO when the product line changes?</h3>
+<p>Retire the old questions, write new ones for what you sell now, and start a fresh baseline. Spindle Woodworks switched its questions on Dec 15, 2026, when it stopped making doors and cabinets, and does not compare the two sets.</p>
+
+<h3>Which AI engine names a local shop first?</h3>
+<p>For Spindle Woodworks it was ChatGPT search, which named the shop in 62 of 70 answers in the first week of its current questions. Google AI Overviews followed, going from 11 of 61 that week to 37 of 64 in the week of Dec 24 to Dec 30.</p>
+<!-- /faq -->
+
+<p>Related: our <a href="/services/aeo-content/">AEO / AI Search service</a> and <a href="/guides/aeo-from-zero-b2b-services-firm/">AEO from zero for a B2B services firm</a>.</p>
+
+<aside class="cta-block">
+  <h2>Want your product pages answering buyer questions?</h2>
+  <p>We pick the questions, measure the answers for each engine and rewrite the pages that should answer them, for B2B startups. Programs start at $5,000 a month, month-to-month.</p>
+  <a href="https://calendly.com/barbara-startup-cookie/meet-startup-cookie">Book an intro call</a>
+</aside>
+
+    </div>
+  </article>
+
+<!-- Footer (shared — identical on every page; root-absolute paths) -->
+  <footer class="bg-black py-[60px] px-[20px] md:py-[100px] md:px-[60px]">
+    <div class="max-w-[1608px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-[40px]">
+      <div class="col-span-2 md:col-span-1 flex flex-col gap-[23px]">
+        <h2 class="text-[24px] md:text-[40px] font-normal text-white tracking-[-0.48px] md:tracking-[-0.8px] leading-[1.18]">StartupCookie</h2>
+        <p class="text-[14px] md:text-[16px] text-[rgba(255,255,255,0.7)] tracking-[-0.32px] leading-[1.4]">Full-stack content marketing for startups. A one-person, AI-native content agency for B2B startups.</p>
+        <a href="https://calendly.com/barbara-startup-cookie/meet-startup-cookie" target="_blank" class="self-start inline-block bg-white border border-[rgba(0,0,0,0.8)] rounded-[8px] md:rounded-[12px] px-[25px] py-[12px] text-[14px] md:text-[18px] text-[rgba(0,0,0,0.8)] text-center tracking-[-0.36px] hover:bg-gray-100 transition-colors js-capacity-cta">Book a call</a>
+        <a href="/ai/" class="self-start text-[13px] md:text-[14px] text-[rgba(255,255,255,0.7)] tracking-[-0.3px] underline hover:opacity-70 transition-opacity">Found us through ChatGPT or Claude? Start here.</a>
+        <span class="text-[14px] md:text-[16px] text-[rgba(255,255,255,0.5)] tracking-[-0.36px] mt-[10px]">San Francisco, CA</span>
+      </div>
+      <div class="flex flex-col gap-[12px] md:gap-[15px]">
+        <span class="text-[14px] md:text-[15px] text-[rgba(255,255,255,0.5)] tracking-[0.08em] uppercase">Services</span>
+        <a href="/services/thought-leadership/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Thought Leadership Content</a>
+        <a href="/services/founder-linkedin/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Founder LinkedIn</a>
+        <a href="/services/aeo-content/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">AEO / AI Search</a>
+        <a href="/services/product-marketing/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Product Marketing</a>
+        <a href="/services/video-content/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Video Content</a>
+        <a href="/services/webinar-repurposing/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Webinar Repurposing</a>
+        <a href="/services/gtm-agents/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">GTM &amp; Content Agents</a>
+      </div>
+      <div class="flex flex-col gap-[12px] md:gap-[15px]">
+        <span class="text-[14px] md:text-[15px] text-[rgba(255,255,255,0.5)] tracking-[0.08em] uppercase">Resources</span>
+        <a href="/guides/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Guides</a>
+        <a href="/industries/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Industries</a>
+        <a href="/agencies/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Agency Lists &amp; Comparisons</a>
+        <a href="/press/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Press</a>
+        <a href="/speaking/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Speaking</a>
+        <a href="https://twogirlsoneclaude.com/" target="_blank" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Two girls, one Claude</a>
+        <a href="/all-pages/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">All pages</a>
+      </div>
+      <div class="flex flex-col gap-[12px] md:gap-[15px]">
+        <span class="text-[14px] md:text-[15px] text-[rgba(255,255,255,0.5)] tracking-[0.08em] uppercase">Company</span>
+        <a href="/about/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">About</a>
+        <a href="/case-studies/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Case Studies</a>
+        <a href="/pricing/" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Pricing</a>
+        <a href="https://www.linkedin.com/in/barbara-startup-cookie/" target="_blank" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">LinkedIn</a>
+        <a href="https://www.g2.com/products/startupcookie/reviews" target="_blank" rel="noopener" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">G2 Reviews</a>
+        <a href="mailto:barbara@startupcookie.com" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity">Email</a>
+        <a href="https://calendly.com/barbara-startup-cookie/meet-startup-cookie" target="_blank" class="text-[14px] md:text-[16px] text-white tracking-[-0.36px] hover:opacity-70 transition-opacity js-capacity-cta">Book a call</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JSON-LD schema blocks. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://startupcookie.com/guides/aeo-for-local-maker/"
+  },
+  "headline": "AEO for a Local Maker: What Changed for Spindle Woodworks",
+  "description": "How a one-person woodshop got named in ChatGPT and Google AI Overviews answers: one product page per buyer question, first-sentence answers, published prices.",
+  "image": "https://startupcookie.com/assets/social-sharing-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "StartupCookie",
+    "url": "https://startupcookie.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "StartupCookie",
+    "url": "https://startupcookie.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://startupcookie.com/assets/logo-nav.svg"
+    }
+  },
+  "datePublished": "2026-12-30T12:00:00-07:00",
+  "dateModified": "2026-12-30T12:00:00-07:00",
+  "keywords": "AEO, answer engine optimization, local business, maker, small business, AI search, ChatGPT, Google AI Overviews",
+  "articleSection": "AEO"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://startupcookie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://startupcookie.com/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AEO for a Local Maker",
+      "item": "https://startupcookie.com/guides/aeo-for-local-maker/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does a local maker get named in AI answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Give each buyer question one product page, answer the question in that page's first sentence with the shop's name, and publish prices. Spindle Woodworks did this for ten questions and was named in 104 of 134 ChatGPT search and Google AI Overviews answers in the week of Dec 24 to Dec 30, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do prices on the page matter for AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for cost questions. An answer engine can only quote a price that is written down. Spindle Woodworks lists its topographic map prices by size, from $525 for 18 × 24 inches to $3,400 for 48 × 72 inches, on the same page that answers who makes them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a maker do with AEO when the product line changes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Retire the old questions, write new ones for what you sell now, and start a fresh baseline. Spindle Woodworks switched its questions on Dec 15, 2026, when it stopped making doors and cabinets, and does not compare the two sets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI engine names a local shop first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For Spindle Woodworks it was ChatGPT search, which named the shop in 62 of 70 answers in the first week of its current questions. Google AI Overviews followed, going from 11 of 61 that week to 37 of 64 in the week of Dec 24 to Dec 30."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="/site-config.js"></script>
+  <script src="/script.js" defer></script>
+</body>
+</html>
