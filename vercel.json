@@ -3,6 +3,11 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/:dir*/hero.png",
+      "destination": "/:dir*/hero.jpg",
+      "statusCode": 301
+    },
+    {
       "source": "/:path(.*)",
       "has": [
         {
